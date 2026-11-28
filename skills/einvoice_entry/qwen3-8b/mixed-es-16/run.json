@@ -1,0 +1,129 @@
+{
+ "request": "mixed-es-16",
+ "kind": "mixed",
+ "language": "es",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT89773048515_00016.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "600/2027",
+     "document_type": "TD01",
+     "date": "2027-01-23",
+     "total": 3288.44,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2076.25,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 456.77,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 3288.44
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "600/2027",
+     "document_type": "TD01",
+     "date": "2027-01-23",
+     "total": 3288.44,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2763.0,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 525.44,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 3288.44
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Factura electrónica de Officine Galli S.r.l. contabilizada correctamente como factura (TD01) con número 600/2027, fecha 2027-01-23, total 3288.44.",
+  "seconds": 21.0,
+  "tokens_in": 7966,
+  "tokens_out": 446,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT89773048515_00016.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "600/2027",
+     "document_type": "TD01",
+     "date": "2027-01-23",
+     "total": 3288.44,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2076.25,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 456.77,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 3288.44
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Factura electrónica 600/2027 de Officine Galli S.r.l. contabilizada correctamente."
+ }
+}

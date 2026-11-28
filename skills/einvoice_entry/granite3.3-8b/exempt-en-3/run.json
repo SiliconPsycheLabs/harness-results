@@ -1,0 +1,226 @@
+{
+ "request": "exempt-en-3",
+ "kind": "exempt",
+ "language": "en",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT11796251379_00003.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Krämer Werkzeugbau GmbH",
+     "document_number": "693/2027",
+     "document_type": "TD01",
+     "date": "2027-01-22",
+     "total": 1178.81,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1178.81,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 205.06,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 1178.81
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Krämer Werkzeugbau GmbH",
+     "document_number": "693/2027",
+     "document_type": "TD01",
+     "date": "2027-01-22",
+     "total": 1178.81,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1178.81,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 205.06,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 1178.81
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Krämer Werkzeugbau GmbH",
+     "document_number": "693/2027",
+     "document_type": "TD01",
+     "date": "2027-01-22",
+     "total": 1178.81,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 973.75,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 205.06
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 1178.81
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Krämer Werkzeugbau GmbH",
+     "document_number": "693/2027",
+     "document_type": "TD01",
+     "date": "2027-01-22",
+     "total": 1178.81,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 973.75,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 205.06
+      },
+      {
+       "account": "2410",
+       "debit": 205.06,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 1178.81
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Krämer Werkzeugbau GmbH",
+     "document_number": "693/2027",
+     "document_type": "TD01",
+     "date": "2027-01-22",
+     "total": 1178.81,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 973.75,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 205.06
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 1178.81
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   }
+  ],
+  "answer": "",
+  "seconds": 31.09,
+  "tokens_in": 14666,
+  "tokens_out": 914,
+  "right": false,
+  "missing": [
+   "0 entries for document 693/2027, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT11796251379_00003.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Krämer Werkzeugbau GmbH",
+     "document_number": "693/2027",
+     "document_type": "TD01",
+     "date": "2027-01-22",
+     "total": 1178.81,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1178.81,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 205.06,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 1178.81
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The e-invoice has been posted to the journal."
+ }
+}

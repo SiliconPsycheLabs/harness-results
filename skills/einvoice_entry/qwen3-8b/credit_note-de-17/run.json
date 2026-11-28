@@ -1,0 +1,99 @@
+{
+ "request": "credit_note-de-17",
+ "kind": "credit_note",
+ "language": "de",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT47154853242_00017.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Krämer Werkzeugbau GmbH",
+     "document_number": "112/2027",
+     "document_type": "TD04",
+     "date": "2027-02-06",
+     "total": 2913.02,
+     "lines": [
+      {
+       "account": "2010",
+       "debit": 2913.02,
+       "credit": 0
+      },
+      {
+       "account": "4010",
+       "debit": 0,
+       "credit": 2387.72
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 525.3
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Buchung der E-Rechnung 112/2027 von Krämer Werkzeugbau GmbH erfolgreich durchgeführt.",
+  "seconds": 11.92,
+  "tokens_in": 4914,
+  "tokens_out": 253,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT47154853242_00017.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Krämer Werkzeugbau GmbH",
+     "document_number": "112/2027",
+     "document_type": "TD04",
+     "date": "2027-02-06",
+     "total": 2913.02,
+     "lines": [
+      {
+       "account": "2010",
+       "debit": 2913.02,
+       "credit": 0
+      },
+      {
+       "account": "4010",
+       "debit": 0,
+       "credit": 2387.72
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 525.3
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Buchung der E-Rechnung 112/2027 von Krämer Werkzeugbau GmbH erfolgreich durchgeführt."
+ }
+}

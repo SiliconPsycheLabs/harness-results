@@ -1,0 +1,129 @@
+{
+ "request": "exempt-it-6",
+ "kind": "exempt",
+ "language": "it",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT68243704902_00006.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "185/2027",
+     "document_type": "TD01",
+     "date": "2027-01-14",
+     "total": 1838.12,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1406.9,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 309.52,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 1838.12
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "185/2027",
+     "document_type": "TD01",
+     "date": "2027-01-14",
+     "total": 1838.12,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1528.6,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 309.52,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 1838.12
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Fattura registrata con numero 185/2027 da Northwind Bearings Ltd del 2027-01-14.",
+  "seconds": 14.17,
+  "tokens_in": 7938,
+  "tokens_out": 415,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT68243704902_00006.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "185/2027",
+     "document_type": "TD01",
+     "date": "2027-01-14",
+     "total": 1838.12,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1406.9,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 309.52,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 1838.12
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Fattura registrata con numero 185/2027 da Northwind Bearings Ltd del 2027-01-14."
+ }
+}

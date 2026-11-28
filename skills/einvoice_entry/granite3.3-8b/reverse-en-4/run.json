@@ -1,0 +1,241 @@
+{
+ "request": "reverse-en-4",
+ "kind": "reverse",
+ "language": "en",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT60978465904_00004.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "676/2027",
+     "document_type": "TD01",
+     "date": "2027-02-09",
+     "total": 576.9,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 318.45,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 57.55
+      },
+      {
+       "account": "2010",
+       "debit": 576.9,
+       "credit": 0
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "676/2027",
+     "document_type": "TD01",
+     "date": "2027-02-09",
+     "total": 576.9,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 318.45,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 126.92
+      },
+      {
+       "account": "2010",
+       "debit": 576.9,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 126.92
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "676/2027",
+     "document_type": "TD01",
+     "date": "2027-02-09",
+     "total": 576.9,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 318.45,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 126.92
+      },
+      {
+       "account": "2010",
+       "debit": 576.9,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 126.92
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "676/2027",
+     "document_type": "TD01",
+     "date": "2027-02-09",
+     "total": 576.9,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 318.45,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 126.92
+      },
+      {
+       "account": "2010",
+       "debit": 576.9,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 126.92
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "676/2027",
+     "document_type": "TD01",
+     "date": "2027-02-09",
+     "total": 576.9,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 318.45,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 126.92
+      },
+      {
+       "account": "2010",
+       "debit": 576.9,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 126.92
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   }
+  ],
+  "answer": "",
+  "seconds": 33.79,
+  "tokens_in": 14964,
+  "tokens_out": 969,
+  "right": false,
+  "missing": [
+   "0 entries for document 676/2027, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT60978465904_00004.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "676/2027",
+     "document_type": "TD01",
+     "date": "2027-02-09",
+     "total": 576.9,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 318.45,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 57.54
+      },
+      {
+       "account": "2010",
+       "debit": 576.9,
+       "credit": 0
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The invoice has been posted to the journal."
+ }
+}

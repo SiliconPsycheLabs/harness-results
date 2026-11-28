@@ -1,0 +1,129 @@
+{
+ "request": "exempt-de-20",
+ "kind": "exempt",
+ "language": "de",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT82619059392_00020.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "877/2027",
+     "document_type": "TD01",
+     "date": "2027-02-04",
+     "total": 2362.7,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1921.6,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 422.75,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2362.7
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "877/2027",
+     "document_type": "TD01",
+     "date": "2027-02-04",
+     "total": 2362.7,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1939.95,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 422.75,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2362.7
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Buchung der E-Rechnung IT82619059392_00020 von Atelier Dumont SARL mit der Nummer 877/2027 vom 2027-02-04 wurde erfolgreich durchgeführt.",
+  "seconds": 20.64,
+  "tokens_in": 7924,
+  "tokens_out": 448,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT82619059392_00020.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "877/2027",
+     "document_type": "TD01",
+     "date": "2027-02-04",
+     "total": 2362.7,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1921.6,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 422.75,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2362.7
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Buchung der E-Rechnung 877/2027 von Atelier Dumont SARL erfolgreich durchgeführt."
+ }
+}

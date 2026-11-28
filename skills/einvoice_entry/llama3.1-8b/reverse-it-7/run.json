@@ -1,0 +1,145 @@
+{
+ "request": "reverse-it-7",
+ "kind": "reverse",
+ "language": "it",
+ "model": "llama3.1-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Lindner Maschinenbau AG",
+     "document_number": "226/2027",
+     "document_type": "TD01",
+     "date": "2027-01-10",
+     "total": 2306.75,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2306.75,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 0
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   }
+  ],
+  "answer": "",
+  "seconds": 11.2,
+  "tokens_in": 17515,
+  "tokens_out": 425,
+  "right": false,
+  "missing": [
+   "0 entries for document 226/2027, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Lindner Maschinenbau AG",
+     "document_number": "226/2027",
+     "document_type": "TD01",
+     "date": "2027-01-10",
+     "total": 2306.75,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2306.75,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 0
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": ""
+ }
+}

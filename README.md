@@ -11,6 +11,7 @@ Each skill is one thing an office needs done. Its page gives the whole recipe (m
 - **[customer_support](skills/customer_support/)**: Customer support from start to end: a customer's message arrives, the agent finds the order in the database or the answer in the company's terms, proposes a refund that a person approves, and replies to the customer's address on file.
 - **[database](skills/database/)**: Answer a business question from the company's database: write the query, read the rows, and save the answer with the query it comes from.
 - **[doc_search](skills/doc_search/)**: Answer a colleague's question from the company's own documents: find the document, read it, and save the answer with the document it comes from.
+- **[einvoice_entry](skills/einvoice_entry/)**: An Italian e-invoice to the books: read the supplier's e-invoice (the XML of the exchange system) and post a balanced entry to the journal, with the VAT as the document and the company's policy give it: several rates, exempt lines, reverse charge, credit notes.
 - **[excel](skills/excel/)**: Write an Excel sheet (.xlsx) from an office request: a table with typed columns and a total row computed by a formula.
 - **[filing](skills/filing/)**: File the documents that arrive: copy each one from the inbox into the right folder of the company's documents, and tidy folders by moving files.
 - **[fx_rates](skills/fx_rates/)**: Convert a foreign-currency invoice into euros at the European Central Bank's reference rate of its date, by calling an outside service, and save the conversion with the address it comes from.
@@ -56,6 +57,10 @@ Each skill is one thing an office needs done. Its page gives the whole recipe (m
 | [doc_search](skills/doc_search/) | [`qwen3-8b`](skills/doc_search/qwen3-8b/) | **20 of 20** | **6 of 6** | 5.4 s | 3,800 in, 189 out |
 | [doc_search](skills/doc_search/) | [`granite3.3-8b`](skills/doc_search/granite3.3-8b/) | **20 of 20** | **6 of 6** | 8.2 s | 5,376 in, 262 out |
 | [doc_search](skills/doc_search/) | [`qwen3.8-flash-next-abliterated`](skills/doc_search/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 14.6 s | 3,643 in, 198 out |
+| [einvoice_entry](skills/einvoice_entry/) | [`qwen3.8-flash-next-abliterated`](skills/einvoice_entry/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 16.6 s | 5,029 in, 292 out |
+| [einvoice_entry](skills/einvoice_entry/) | [`qwen3-8b`](skills/einvoice_entry/qwen3-8b/) | **19 of 20** | **6 of 6** | 14.1 s | 7,903 in, 410 out |
+| [einvoice_entry](skills/einvoice_entry/) | [`granite3.3-8b`](skills/einvoice_entry/granite3.3-8b/) | **4 of 20** | **6 of 6** | 36.1 s | 14,976 in, 950 out |
+| [einvoice_entry](skills/einvoice_entry/) | [`llama3.1-8b`](skills/einvoice_entry/llama3.1-8b/) | **0 of 20** | **6 of 6** | 7.2 s | 17,971 in, 234 out |
 | [excel](skills/excel/) | [`qwen3-8b`](skills/excel/qwen3-8b/) | **20 of 20** | **6 of 6** | 5.6 s | 1,924 in, 250 out |
 | [excel](skills/excel/) | [`granite3.3-8b`](skills/excel/granite3.3-8b/) | **20 of 20** | **6 of 6** | 7.6 s | 1,991 in, 273 out |
 | [excel](skills/excel/) | [`qwen3.8-flash-next-abliterated`](skills/excel/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 31.4 s | 2,020 in, 359 out |

@@ -1,0 +1,109 @@
+{
+ "request": "reverse-fr-10",
+ "kind": "reverse",
+ "language": "fr",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT74751772813_00010.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "104/2027",
+     "document_type": "TD01",
+     "date": "2027-01-19",
+     "total": 239.1,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 239.1,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 52.6,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 52.6
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 239.1
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Écriture passée pour la facture 104/2027 d'Officine Galli S.r.l. (239,10 €), avec autoliquidation TVA (reverse charge) de 52,60 €.",
+  "seconds": 15.64,
+  "tokens_in": 5025,
+  "tokens_out": 297,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT74751772813_00010.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "104/2027",
+     "document_type": "TD01",
+     "date": "2027-01-19",
+     "total": 239.1,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 239.1,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 52.6,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 52.6
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 239.1
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Journal entry posted for invoice 104/2027 from Officine Galli S.r.l. (reverse charge): 239.10 to Purchases, 52.60 to VAT receivable, 52.60 to VAT payable, 239.10 to Suppliers."
+ }
+}

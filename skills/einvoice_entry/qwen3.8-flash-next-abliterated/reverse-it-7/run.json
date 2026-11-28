@@ -1,0 +1,109 @@
+{
+ "request": "reverse-it-7",
+ "kind": "reverse",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Lindner Maschinenbau AG",
+     "document_number": "226/2027",
+     "document_type": "TD01",
+     "date": "2027-01-10",
+     "total": 2306.75,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2306.75,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 507.49,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 507.49
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2306.75
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Fattura 226/2027 di Lindner Maschinenbau AG registrata: debito 4010 per 2306.75, debito 1410 per 507.49, credito 2410 per 507.49, credito 2010 per 2306.75.",
+  "seconds": 18.71,
+  "tokens_in": 5033,
+  "tokens_out": 332,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Lindner Maschinenbau AG",
+     "document_number": "226/2027",
+     "document_type": "TD01",
+     "date": "2027-01-10",
+     "total": 2306.75,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2306.75,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 507.48,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 507.48
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2306.75
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Fattura 226/2027 di Lindner Maschinenbau AG registrata: debito 4010 per 2306,75, debito 1410 per 507,48 (reverse charge 22%), credito 2410 per 507,48, credito 2010 per 2306,75."
+ }
+}

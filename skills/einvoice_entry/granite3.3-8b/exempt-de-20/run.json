@@ -1,0 +1,231 @@
+{
+ "request": "exempt-de-20",
+ "kind": "exempt",
+ "language": "de",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT82619059392_00020.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "877/2027",
+     "document_type": "TD01",
+     "date": "2027-02-04",
+     "total": 2362.7,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1083.6,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 422.75
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2362.7
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "877/2027",
+     "document_type": "TD01",
+     "date": "2027-02-04",
+     "total": 2362.7,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1083.6,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 422.75
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2362.7
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "877/2027",
+     "document_type": "TD01",
+     "date": "2027-02-04",
+     "total": 2362.7,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1939.95,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 422.75
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2362.7
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "877/2027",
+     "document_type": "TD01",
+     "date": "2027-02-04",
+     "total": 2362.7,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1939.95,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 422.75
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 422.75
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2362.7
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "877/2027",
+     "document_type": "TD01",
+     "date": "2027-02-04",
+     "total": 2362.7,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1939.95,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 422.75
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 422.75
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2362.7
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   }
+  ],
+  "answer": "",
+  "seconds": 36.45,
+  "tokens_in": 15047,
+  "tokens_out": 931,
+  "right": false,
+  "missing": [
+   "0 entries for document 877/2027, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT82619059392_00020.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Atelier Dumont SARL",
+     "document_number": "877/2027",
+     "document_type": "TD01",
+     "date": "2027-02-04",
+     "total": 2362.7,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1083.6,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 422.75
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2362.7
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The e-invoice has been successfully posted."
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "request": "reverse-es-13",
+ "kind": "reverse",
+ "language": "es",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT73770920837_00013.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "330/2027",
+     "document_type": "TD01",
+     "date": "2027-01-28",
+     "total": 254.65,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 254.65,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 56.02,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 56.02
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 254.65
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Contabilizada la factura 330/2027 de Northwind Bearings Ltd (reverse charge N6.3): débito 4010 por 254,65 y 1410 por 56,02; crédito 2410 por 56,02 y 2010 por 254,65.",
+  "seconds": 16.24,
+  "tokens_in": 5006,
+  "tokens_out": 325,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT73770920837_00013.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "330/2027",
+     "document_type": "TD01",
+     "date": "2027-01-28",
+     "total": 254.65,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 254.65,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 56.02,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 56.02
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 254.65
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Factura 330/2027 de Northwind Bearings Ltd contabilizada en el diario."
+ }
+}

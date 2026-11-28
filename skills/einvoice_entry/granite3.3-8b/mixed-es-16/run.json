@@ -1,0 +1,226 @@
+{
+ "request": "mixed-es-16",
+ "kind": "mixed",
+ "language": "es",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT89773048515_00016.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "600/2027",
+     "document_type": "TD01",
+     "date": "2027-01-23",
+     "total": 3288.44,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1344.22,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 456.77
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 3288.44
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "600/2027",
+     "document_type": "TD01",
+     "date": "2027-01-23",
+     "total": 3288.44,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1344.22,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 456.77
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 3288.44
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "600/2027",
+     "document_type": "TD01",
+     "date": "2027-01-23",
+     "total": 3288.44,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2763.0,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 456.77
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 3288.44
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "600/2027",
+     "document_type": "TD01",
+     "date": "2027-01-23",
+     "total": 3288.44,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2763.0,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 525.44,
+       "credit": 456.77
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 525.44
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 3288.44
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "600/2027",
+     "document_type": "TD01",
+     "date": "2027-01-23",
+     "total": 3288.44,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2763.0,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 525.44,
+       "credit": 456.77
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 3288.44
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   }
+  ],
+  "answer": "",
+  "seconds": 36.42,
+  "tokens_in": 14983,
+  "tokens_out": 927,
+  "right": false,
+  "missing": [
+   "0 entries for document 600/2027, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT89773048515_00016.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Officine Galli S.r.l.",
+     "document_number": "600/2027",
+     "document_type": "TD01",
+     "date": "2027-01-23",
+     "total": 3288.44,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1344.22,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 456.77
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 3288.44
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The invoice from Officine Galli S.r.l. number 600/2027 has been posted."
+ }
+}

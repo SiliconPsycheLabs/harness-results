@@ -1,0 +1,301 @@
+{
+ "request": "reverse-es-13",
+ "kind": "reverse",
+ "language": "es",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT73770920837_00013.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "330/2027",
+     "document_type": "TD01",
+     "date": "2027-01-28",
+     "total": 254.65,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 254.65,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 254.65
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 45.07
+      },
+      {
+       "account": "1410",
+       "debit": 45.07,
+       "credit": 0
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "330/2027",
+     "document_type": "TD01",
+     "date": "2027-01-28",
+     "total": 254.65,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 254.65,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 254.65
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 45.07
+      },
+      {
+       "account": "1410",
+       "debit": 45.07,
+       "credit": 0
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "330/2027",
+     "document_type": "TD01",
+     "date": "2027-01-28",
+     "total": 254.65,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 254.65,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 254.65
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 45.07
+      },
+      {
+       "account": "1410",
+       "debit": 56.02,
+       "credit": 0
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "330/2027",
+     "document_type": "TD01",
+     "date": "2027-01-28",
+     "total": 254.65,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 254.65,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 254.65
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 56.02
+      },
+      {
+       "account": "1410",
+       "debit": 45.07,
+       "credit": 0
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "330/2027",
+     "document_type": "TD01",
+     "date": "2027-01-28",
+     "total": 254.65,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 254.65,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 56.02,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 254.65
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 45.07
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   }
+  ],
+  "answer": "",
+  "seconds": 46.8,
+  "tokens_in": 14486,
+  "tokens_out": 1144,
+  "right": false,
+  "missing": [
+   "0 entries for document 330/2027, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT73770920837_00013.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Northwind Bearings Ltd",
+     "document_number": "330/2027",
+     "document_type": "TD01",
+     "date": "2027-01-28",
+     "total": 254.65,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 254.65,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 0
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 254.65
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 0
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 47.33
+      },
+      {
+       "account": "1410",
+       "debit": 47.33,
+       "credit": 0
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The invoice from Northwind Bearings Ltd with number 330/2027 has been posted."
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "request": "reverse-it-7",
+ "kind": "reverse",
+ "language": "it",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Lindner Maschinenbau AG",
+     "document_number": "226/2027",
+     "document_type": "TD01",
+     "date": "2027-01-10",
+     "total": 2306.75,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2016,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 300.07
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2306.75
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Lindner Maschinenbau AG",
+     "document_number": "226/2027",
+     "document_type": "TD01",
+     "date": "2027-01-10",
+     "total": 2306.75,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2016,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 300.07
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2306.75
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Lindner Maschinenbau AG",
+     "document_number": "226/2027",
+     "document_type": "TD01",
+     "date": "2027-01-10",
+     "total": 2306.75,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2016,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 300.07
+      },
+      {
+       "account": "2410",
+       "debit": 507.49,
+       "credit": 507.49
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2306.75
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Lindner Maschinenbau AG",
+     "document_number": "226/2027",
+     "document_type": "TD01",
+     "date": "2027-01-10",
+     "total": 2306.75,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2016,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 300.07
+      },
+      {
+       "account": "2410",
+       "debit": 507.49,
+       "credit": 507.49
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2306.75
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Lindner Maschinenbau AG",
+     "document_number": "226/2027",
+     "document_type": "TD01",
+     "date": "2027-01-10",
+     "total": 2306.75,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2016,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 300.07
+      },
+      {
+       "account": "2410",
+       "debit": 507.49,
+       "credit": 507.49
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2306.75
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   }
+  ],
+  "answer": "",
+  "seconds": 38.69,
+  "tokens_in": 14874,
+  "tokens_out": 969,
+  "right": false,
+  "missing": [
+   "0 entries for document 226/2027, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT12358903537_00007.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Lindner Maschinenbau AG",
+     "document_number": "226/2027",
+     "document_type": "TD01",
+     "date": "2027-01-10",
+     "total": 2306.75,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 2016,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 300.08
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2306.75
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The e-invoice from Lindner Maschinenbau AG number 226/2027 has been posted."
+ }
+}

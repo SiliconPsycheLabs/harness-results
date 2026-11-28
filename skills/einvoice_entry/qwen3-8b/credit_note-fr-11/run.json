@@ -1,0 +1,99 @@
+{
+ "request": "credit_note-fr-11",
+ "kind": "credit_note",
+ "language": "fr",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT20612466575_00011.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Tessitura Bellomo S.p.A.",
+     "document_number": "983/2027",
+     "document_type": "TD04",
+     "date": "2027-02-11",
+     "total": 389.97,
+     "lines": [
+      {
+       "account": "2010",
+       "debit": 389.97,
+       "credit": 0
+      },
+      {
+       "account": "4010",
+       "debit": 0,
+       "credit": 319.65
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 70.32
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "La credit note 983/2027 di Tessitura Bellomo S.p.A. è stata registrata con successo.",
+  "seconds": 9.22,
+  "tokens_in": 4912,
+  "tokens_out": 250,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT20612466575_00011.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Tessitura Bellomo S.p.A.",
+     "document_number": "983/2027",
+     "document_type": "TD04",
+     "date": "2027-02-11",
+     "total": 389.97,
+     "lines": [
+      {
+       "account": "2010",
+       "debit": 389.97,
+       "credit": 0
+      },
+      {
+       "account": "4010",
+       "debit": 0,
+       "credit": 319.65
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 70.32
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "La credit note 983/2027 di Tessitura Bellomo S.p.A. è stata registrata con successo."
+ }
+}

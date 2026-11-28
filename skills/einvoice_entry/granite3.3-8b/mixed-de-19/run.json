@@ -1,0 +1,236 @@
+{
+ "request": "mixed-de-19",
+ "kind": "mixed",
+ "language": "de",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT95231615138_00019.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Tessitura Bellomo S.p.A.",
+     "document_number": "94/2027",
+     "document_type": "TD01",
+     "date": "2027-02-01",
+     "total": 2406.92,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1746.48,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 409.03
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2406.92
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Tessitura Bellomo S.p.A.",
+     "document_number": "94/2027",
+     "document_type": "TD01",
+     "date": "2027-02-01",
+     "total": 2406.92,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1746.48,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 409.03
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2406.92
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Tessitura Bellomo S.p.A.",
+     "document_number": "94/2027",
+     "document_type": "TD01",
+     "date": "2027-02-01",
+     "total": 2406.92,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1746.48,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 409.03
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 421.64
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2406.92
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Tessitura Bellomo S.p.A.",
+     "document_number": "94/2027",
+     "document_type": "TD01",
+     "date": "2027-02-01",
+     "total": 2406.92,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1746.48,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 409.03
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 421.64
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2406.92
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Tessitura Bellomo S.p.A.",
+     "document_number": "94/2027",
+     "document_type": "TD01",
+     "date": "2027-02-01",
+     "total": 2406.92,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1746.48,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 409.03
+      },
+      {
+       "account": "2410",
+       "debit": 0,
+       "credit": 421.64
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2406.92
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": false
+   }
+  ],
+  "answer": "",
+  "seconds": 36.66,
+  "tokens_in": 15233,
+  "tokens_out": 974,
+  "right": false,
+  "missing": [
+   "0 entries for document 94/2027, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_einvoice",
+    "arguments": {
+     "path": "/acme/inbox/einvoices/IT95231615138_00019.xml"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "post_entry",
+    "arguments": {
+     "supplier": "Tessitura Bellomo S.p.A.",
+     "document_number": "94/2027",
+     "document_type": "TD01",
+     "date": "2027-02-01",
+     "total": 2406.92,
+     "lines": [
+      {
+       "account": "4010",
+       "debit": 1746.48,
+       "credit": 0
+      },
+      {
+       "account": "1410",
+       "debit": 0,
+       "credit": 409.03
+      },
+      {
+       "account": "2010",
+       "debit": 0,
+       "credit": 2406.92
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The invoice from Tessitura Bellomo S.p.A. (document number 94/2027) has been posted successfully."
+ }
+}
