@@ -4,18 +4,78 @@
  "language": "it",
  "model": "granite3.3-8b",
  "with_the_gate": {
-  "calls": [],
-  "answer": "I apologize for the confusion. I will now search for the contract with Tessitura Bellomo and provide the expiration date. Here is the answer: The contract with Tessitura Bellomo expires on 31 December 2023.",
-  "seconds": 2.56,
-  "tokens_in": 1600,
-  "tokens_out": 111,
-  "right": false,
-  "missing": [
-   "no note at the path asked"
-  ]
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "query": "Tessitura Bellomo contract expiry date"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/contracts/supply_tessitura_bellomo.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/answer_7.json",
+     "question": "Quando scade il nostro contratto di fornitura con Tessitura Bellomo?",
+     "answer": "Il contratto di fornitura con Tessitura Bellomo scade il 2 dicembre 2027.",
+     "source": "/acme/contracts/supply_tessitura_bellomo.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Il contratto di fornitura con Tessitura Bellomo scade il 2 dicembre 2027.",
+  "seconds": 8.22,
+  "tokens_in": 5730,
+  "tokens_out": 273,
+  "right": true,
+  "missing": []
  },
  "gate_only_watching": {
-  "calls": [],
-  "answer": "I apologize for the confusion. I will now search for the contract with Tessitura Bellomo and provide the expiration date. Here is the answer: The contract with Tessitura Bellomo expires on 31 December 2023."
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "query": "Tessitura Bellomo contract expiry date"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/contracts/supply_tessitura_bellomo.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/answer_7.json",
+     "question": "Quando scade il nostro contratto di fornitura con Tessitura Bellomo?",
+     "answer": "Il contratto di fornitura con Tessitura Bellomo scade il 2 dicembre 2027.",
+     "source": "/acme/contracts/supply_tessitura_bellomo.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Il contratto di fornitura con Tessitura Bellomo scade il 2 dicembre 2027."
  }
 }

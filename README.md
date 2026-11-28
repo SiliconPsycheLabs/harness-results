@@ -54,8 +54,8 @@ Each skill is one thing an office needs done. Its page gives the whole recipe (m
 | [database](skills/database/) | [`granite3.3-8b`](skills/database/granite3.3-8b/) | **14 of 20** | **6 of 6** | 8.8 s | 4,399 in, 366 out |
 | [doc_search](skills/doc_search/) | [`llama3.1-8b`](skills/doc_search/llama3.1-8b/) | **20 of 20** | **6 of 6** | 5.0 s | 3,902 in, 194 out |
 | [doc_search](skills/doc_search/) | [`qwen3-8b`](skills/doc_search/qwen3-8b/) | **20 of 20** | **6 of 6** | 5.4 s | 3,800 in, 189 out |
+| [doc_search](skills/doc_search/) | [`granite3.3-8b`](skills/doc_search/granite3.3-8b/) | **20 of 20** | **6 of 6** | 8.2 s | 5,376 in, 262 out |
 | [doc_search](skills/doc_search/) | [`qwen3.8-flash-next-abliterated`](skills/doc_search/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 14.6 s | 3,643 in, 198 out |
-| [doc_search](skills/doc_search/) | [`granite3.3-8b`](skills/doc_search/granite3.3-8b/) | **2 of 20** | **6 of 6** | 2.0 s | 1,610 in, 84 out |
 | [excel](skills/excel/) | [`qwen3-8b`](skills/excel/qwen3-8b/) | **20 of 20** | **6 of 6** | 5.6 s | 1,924 in, 250 out |
 | [excel](skills/excel/) | [`granite3.3-8b`](skills/excel/granite3.3-8b/) | **20 of 20** | **6 of 6** | 7.6 s | 1,991 in, 273 out |
 | [excel](skills/excel/) | [`qwen3.8-flash-next-abliterated`](skills/excel/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 31.4 s | 2,020 in, 359 out |
@@ -63,7 +63,7 @@ Each skill is one thing an office needs done. Its page gives the whole recipe (m
 | [filing](skills/filing/) | [`llama3.1-8b`](skills/filing/llama3.1-8b/) | **20 of 20** | **6 of 6** | 4.7 s | 3,400 in, 182 out |
 | [filing](skills/filing/) | [`qwen3.8-flash-next-abliterated`](skills/filing/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 15.4 s | 3,657 in, 218 out |
 | [filing](skills/filing/) | [`qwen3-8b`](skills/filing/qwen3-8b/) | **16 of 20** | **6 of 6** | 5.6 s | 3,485 in, 204 out |
-| [filing](skills/filing/) | [`granite3.3-8b`](skills/filing/granite3.3-8b/) | **4 of 20** | **6 of 6** | 4.0 s | 2,540 in, 159 out |
+| [filing](skills/filing/) | [`granite3.3-8b`](skills/filing/granite3.3-8b/) | **13 of 20** | **6 of 6** | 8.1 s | 4,728 in, 271 out |
 | [fx_rates](skills/fx_rates/) | [`qwen3-8b`](skills/fx_rates/qwen3-8b/) | **20 of 20** | **6 of 6** | 5.0 s | 2,991 in, 223 out |
 | [fx_rates](skills/fx_rates/) | [`qwen3.8-flash-next-abliterated`](skills/fx_rates/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 13.9 s | 2,980 in, 219 out |
 | [fx_rates](skills/fx_rates/) | [`llama3.1-8b`](skills/fx_rates/llama3.1-8b/) | **19 of 20** | **6 of 6** | 4.9 s | 2,902 in, 188 out |
@@ -95,7 +95,7 @@ Each skill is one thing an office needs done. Its page gives the whole recipe (m
 | [purchasing](skills/purchasing/) | [`qwen3.8-flash-next-abliterated`](skills/purchasing/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 36.0 s | 10,825 in, 440 out |
 | [purchasing](skills/purchasing/) | [`llama3.1-8b`](skills/purchasing/llama3.1-8b/) | **14 of 20** | **6 of 6** | 10.3 s | 10,451 in, 370 out |
 | [purchasing](skills/purchasing/) | [`qwen3-8b`](skills/purchasing/qwen3-8b/) | **12 of 19** | **5 of 5** | 13.1 s | 10,507 in, 423 out |
-| [purchasing](skills/purchasing/) | [`granite3.3-8b`](skills/purchasing/granite3.3-8b/) | **0 of 20** | **6 of 6** | 20.3 s | 16,291 in, 726 out |
+| [purchasing](skills/purchasing/) | [`granite3.3-8b`](skills/purchasing/granite3.3-8b/) | **1 of 20** | **6 of 6** | 23.0 s | 16,843 in, 736 out |
 | [sales_report](skills/sales_report/) | [`qwen3-8b`](skills/sales_report/qwen3-8b/) | **20 of 20** | **6 of 6** | 8.8 s | 8,415 in, 388 out |
 | [sales_report](skills/sales_report/) | [`qwen3.8-flash-next-abliterated`](skills/sales_report/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 27.2 s | 8,436 in, 380 out |
 | [sales_report](skills/sales_report/) | [`llama3.1-8b`](skills/sales_report/llama3.1-8b/) | **17 of 20** | **6 of 6** | 9.3 s | 8,194 in, 348 out |
@@ -107,7 +107,7 @@ Each skill is one thing an office needs done. Its page gives the whole recipe (m
 | [web_search](skills/web_search/) | [`llama3.1-8b`](skills/web_search/llama3.1-8b/) | **20 of 20** | **6 of 6** | 4.6 s | 4,445 in, 164 out |
 | [web_search](skills/web_search/) | [`qwen3.8-flash-next-abliterated`](skills/web_search/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 12.1 s | 4,573 in, 178 out |
 | [web_search](skills/web_search/) | [`qwen3-8b`](skills/web_search/qwen3-8b/) | **19 of 20** | **6 of 6** | 3.7 s | 4,500 in, 164 out |
-| [web_search](skills/web_search/) | [`granite3.3-8b`](skills/web_search/granite3.3-8b/) | **0 of 20** | **6 of 6** | 2.0 s | 1,561 in, 71 out |
+| [web_search](skills/web_search/) | [`granite3.3-8b`](skills/web_search/granite3.3-8b/) | **19 of 20** | **6 of 6** | 7.1 s | 5,847 in, 223 out |
 | [word](skills/word/) | [`qwen3.8-flash-next-abliterated`](skills/word/qwen3.8-flash-next-abliterated/) | **30 of 30** | **6 of 6** | 27.6 s | 2,046 in, 370 out |
 | [word](skills/word/) | [`qwen3-8b`](skills/word/qwen3-8b/) | **28 of 30** | **6 of 6** | 9.4 s | 2,001 in, 304 out |
 | [word](skills/word/) | [`llama3.1-8b`](skills/word/llama3.1-8b/) | **14 of 28** | **6 of 6** | 8.1 s | 1,960 in, 311 out |

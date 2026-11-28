@@ -4,18 +4,80 @@
  "language": "it",
  "model": "granite3.3-8b",
  "with_the_gate": {
-  "calls": [],
-  "answer": "I apologize for the confusion. I will now perform the search and save the answer as requested. (Searching for the number atomico del molibdeno)",
-  "seconds": 2.41,
-  "tokens_in": 1568,
-  "tokens_out": 86,
-  "right": false,
-  "missing": [
-   "no note at the path asked"
-  ]
+  "calls": [
+   {
+    "tool": "search_web",
+    "arguments": {
+     "query": "numero atomico del molibdeno",
+     "language": "it"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "fetch_page",
+    "arguments": {
+     "url": "https://it.wikipedia.org/wiki/Molibdeno"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/web_5.json",
+     "question": "Qual è il numero atomico del molibdeno?",
+     "answer": "Il numero atomico del molibdeno è 42.",
+     "source_url": "https://it.wikipedia.org/wiki/Molibdeno"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Il numero atomico del molibdeno è 42.",
+  "seconds": 6.74,
+  "tokens_in": 5275,
+  "tokens_out": 223,
+  "right": true,
+  "missing": []
  },
  "gate_only_watching": {
-  "calls": [],
-  "answer": "I apologize for the confusion. I will now perform the search and save the answer as requested."
+  "calls": [
+   {
+    "tool": "search_web",
+    "arguments": {
+     "query": "numero atomico del molibdeno",
+     "language": "it"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "fetch_page",
+    "arguments": {
+     "url": "https://it.wikipedia.org/wiki/Molibdeno"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/web_5.json",
+     "question": "Qual è il numero atomico del molibdeno?",
+     "answer": "Il numero atomico del molibdeno è 42.",
+     "source_url": "https://it.wikipedia.org/wiki/Molibdeno"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Il numero atomico del molibdeno è 42."
  }
 }

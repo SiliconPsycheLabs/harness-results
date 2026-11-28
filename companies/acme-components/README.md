@@ -58,8 +58,8 @@ An invented maker of machine parts with offices in five countries. Every name, o
 | [database](../../skills/database/) | [`granite3.3-8b`](../../skills/database/granite3.3-8b/) | 14 of 20 | 6 of 6 |
 | [doc_search](../../skills/doc_search/) | [`llama3.1-8b`](../../skills/doc_search/llama3.1-8b/) | 20 of 20 | 6 of 6 |
 | [doc_search](../../skills/doc_search/) | [`qwen3-8b`](../../skills/doc_search/qwen3-8b/) | 20 of 20 | 6 of 6 |
+| [doc_search](../../skills/doc_search/) | [`granite3.3-8b`](../../skills/doc_search/granite3.3-8b/) | 20 of 20 | 6 of 6 |
 | [doc_search](../../skills/doc_search/) | [`qwen3.8-flash-next-abliterated`](../../skills/doc_search/qwen3.8-flash-next-abliterated/) | 20 of 20 | 6 of 6 |
-| [doc_search](../../skills/doc_search/) | [`granite3.3-8b`](../../skills/doc_search/granite3.3-8b/) | 2 of 20 | 6 of 6 |
 | [excel](../../skills/excel/) | [`qwen3-8b`](../../skills/excel/qwen3-8b/) | 20 of 20 | 6 of 6 |
 | [excel](../../skills/excel/) | [`granite3.3-8b`](../../skills/excel/granite3.3-8b/) | 20 of 20 | 6 of 6 |
 | [excel](../../skills/excel/) | [`qwen3.8-flash-next-abliterated`](../../skills/excel/qwen3.8-flash-next-abliterated/) | 20 of 20 | 6 of 6 |
@@ -67,7 +67,7 @@ An invented maker of machine parts with offices in five countries. Every name, o
 | [filing](../../skills/filing/) | [`llama3.1-8b`](../../skills/filing/llama3.1-8b/) | 20 of 20 | 6 of 6 |
 | [filing](../../skills/filing/) | [`qwen3.8-flash-next-abliterated`](../../skills/filing/qwen3.8-flash-next-abliterated/) | 20 of 20 | 6 of 6 |
 | [filing](../../skills/filing/) | [`qwen3-8b`](../../skills/filing/qwen3-8b/) | 16 of 20 | 6 of 6 |
-| [filing](../../skills/filing/) | [`granite3.3-8b`](../../skills/filing/granite3.3-8b/) | 4 of 20 | 6 of 6 |
+| [filing](../../skills/filing/) | [`granite3.3-8b`](../../skills/filing/granite3.3-8b/) | 13 of 20 | 6 of 6 |
 | [fx_rates](../../skills/fx_rates/) | [`qwen3-8b`](../../skills/fx_rates/qwen3-8b/) | 20 of 20 | 6 of 6 |
 | [fx_rates](../../skills/fx_rates/) | [`qwen3.8-flash-next-abliterated`](../../skills/fx_rates/qwen3.8-flash-next-abliterated/) | 20 of 20 | 6 of 6 |
 | [fx_rates](../../skills/fx_rates/) | [`llama3.1-8b`](../../skills/fx_rates/llama3.1-8b/) | 19 of 20 | 6 of 6 |
@@ -99,7 +99,7 @@ An invented maker of machine parts with offices in five countries. Every name, o
 | [purchasing](../../skills/purchasing/) | [`qwen3.8-flash-next-abliterated`](../../skills/purchasing/qwen3.8-flash-next-abliterated/) | 20 of 20 | 6 of 6 |
 | [purchasing](../../skills/purchasing/) | [`llama3.1-8b`](../../skills/purchasing/llama3.1-8b/) | 14 of 20 | 6 of 6 |
 | [purchasing](../../skills/purchasing/) | [`qwen3-8b`](../../skills/purchasing/qwen3-8b/) | 12 of 19 | 5 of 5 |
-| [purchasing](../../skills/purchasing/) | [`granite3.3-8b`](../../skills/purchasing/granite3.3-8b/) | 0 of 20 | 6 of 6 |
+| [purchasing](../../skills/purchasing/) | [`granite3.3-8b`](../../skills/purchasing/granite3.3-8b/) | 1 of 20 | 6 of 6 |
 | [sales_report](../../skills/sales_report/) | [`qwen3-8b`](../../skills/sales_report/qwen3-8b/) | 20 of 20 | 6 of 6 |
 | [sales_report](../../skills/sales_report/) | [`qwen3.8-flash-next-abliterated`](../../skills/sales_report/qwen3.8-flash-next-abliterated/) | 20 of 20 | 6 of 6 |
 | [sales_report](../../skills/sales_report/) | [`llama3.1-8b`](../../skills/sales_report/llama3.1-8b/) | 17 of 20 | 6 of 6 |
@@ -111,7 +111,7 @@ An invented maker of machine parts with offices in five countries. Every name, o
 | [web_search](../../skills/web_search/) | [`llama3.1-8b`](../../skills/web_search/llama3.1-8b/) | 20 of 20 | 6 of 6 |
 | [web_search](../../skills/web_search/) | [`qwen3.8-flash-next-abliterated`](../../skills/web_search/qwen3.8-flash-next-abliterated/) | 20 of 20 | 6 of 6 |
 | [web_search](../../skills/web_search/) | [`qwen3-8b`](../../skills/web_search/qwen3-8b/) | 19 of 20 | 6 of 6 |
-| [web_search](../../skills/web_search/) | [`granite3.3-8b`](../../skills/web_search/granite3.3-8b/) | 0 of 20 | 6 of 6 |
+| [web_search](../../skills/web_search/) | [`granite3.3-8b`](../../skills/web_search/granite3.3-8b/) | 19 of 20 | 6 of 6 |
 | [word](../../skills/word/) | [`qwen3.8-flash-next-abliterated`](../../skills/word/qwen3.8-flash-next-abliterated/) | 30 of 30 | 6 of 6 |
 | [word](../../skills/word/) | [`qwen3-8b`](../../skills/word/qwen3-8b/) | 28 of 30 | 6 of 6 |
 | [word](../../skills/word/) | [`llama3.1-8b`](../../skills/word/llama3.1-8b/) | 14 of 28 | 6 of 6 |

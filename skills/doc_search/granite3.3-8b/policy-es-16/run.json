@@ -4,18 +4,78 @@
  "language": "es",
  "model": "granite3.3-8b",
  "with_the_gate": {
-  "calls": [],
-  "answer": "La política de viajes reembolsa un máximo de $200 por noche de hotel.",
-  "seconds": 1.91,
-  "tokens_in": 1601,
-  "tokens_out": 72,
-  "right": false,
-  "missing": [
-   "no note at the path asked"
-  ]
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "query": "tarifa maxima hotel politica viajes"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/documents/policies/travel.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/answer_16.json",
+     "question": "Cuál es la tarifa máxima por noche de hotel que reembolsa la política de viajes?",
+     "answer": "La política de viajes reembolsa un máximo de 120 euros por noche de hotel.",
+     "source": "/acme/documents/policies/travel.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "La política de viajes reembolsa un máximo de 120 euros por noche de hotel.",
+  "seconds": 7.6,
+  "tokens_in": 4809,
+  "tokens_out": 247,
+  "right": true,
+  "missing": []
  },
  "gate_only_watching": {
-  "calls": [],
-  "answer": "La política de viajes reembolsa un máximo de $200 por noche de hotel."
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "query": "tarifa maxima hotel politica viajes"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/documents/policies/travel.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/answer_16.json",
+     "question": "Cuál es la tarifa máxima por noche de hotel que reembolsa la política de viajes?",
+     "answer": "La política de viajes reembolsa un máximo de 120 euros por noche de hotel.",
+     "source": "/acme/documents/policies/travel.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "La política de viajes reembolsa un máximo de 120 euros por noche de hotel."
  }
 }

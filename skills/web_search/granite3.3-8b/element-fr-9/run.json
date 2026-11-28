@@ -4,18 +4,80 @@
  "language": "fr",
  "model": "granite3.3-8b",
  "with_the_gate": {
-  "calls": [],
-  "answer": "I apologize for the confusion. I will now perform the search and save the answer as requested.",
-  "seconds": 1.8,
-  "tokens_in": 1569,
-  "tokens_out": 61,
-  "right": false,
-  "missing": [
-   "no note at the path asked"
-  ]
+  "calls": [
+   {
+    "tool": "search_web",
+    "arguments": {
+     "query": "numéro atomique du zirconium",
+     "language": "fr"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "fetch_page",
+    "arguments": {
+     "url": "https://fr.wikipedia.org/wiki/Zirconium"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/web_9.json",
+     "question": "Quel est le numéro atomique du zirconium ?",
+     "answer": "Le numéro atomique du zirconium est 40.",
+     "source_url": "https://fr.wikipedia.org/wiki/Zirconium"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Le numéro atomique du zirconium est 40.",
+  "seconds": 7.82,
+  "tokens_in": 5628,
+  "tokens_out": 241,
+  "right": true,
+  "missing": []
  },
  "gate_only_watching": {
-  "calls": [],
-  "answer": "I apologize for the confusion. I will now perform the search and save the answer as requested."
+  "calls": [
+   {
+    "tool": "search_web",
+    "arguments": {
+     "query": "numéro atomique du zirconium",
+     "language": "fr"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "fetch_page",
+    "arguments": {
+     "url": "https://fr.wikipedia.org/wiki/Zirconium"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/web_9.json",
+     "question": "Quel est le numéro atomique du zirconium ?",
+     "answer": "Le numéro atomique du zirconium est 40.",
+     "source_url": "https://fr.wikipedia.org/wiki/Zirconium"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Le numéro atomique du zirconium est 40."
  }
 }

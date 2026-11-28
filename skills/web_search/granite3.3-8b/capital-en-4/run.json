@@ -4,18 +4,80 @@
  "language": "en",
  "model": "granite3.3-8b",
  "with_the_gate": {
-  "calls": [],
-  "answer": "Apologies for the confusion. I will now perform the search and save the answer as requested.",
-  "seconds": 1.99,
-  "tokens_in": 1553,
-  "tokens_out": 68,
-  "right": false,
-  "missing": [
-   "no note at the path asked"
-  ]
+  "calls": [
+   {
+    "tool": "search_web",
+    "arguments": {
+     "query": "capital of finland",
+     "language": "en"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "fetch_page",
+    "arguments": {
+     "url": "https://en.wikipedia.org/wiki/Helsinki"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/web_4.json",
+     "question": "What is the capital of Finland?",
+     "answer": "Helsinki is the capital of Finland. It is on the shore of the Gulf of Finland and is the seat of southern Finland's Uusimaa region. About 694,000 people live in the municipality, with 1.3 million in the capital region and 1.6 million in the metropolitan area. It is a bilingual municipality with Finnish and Swedish as its official languages.",
+     "source_url": "https://en.wikipedia.org/wiki/Helsinki"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The capital of Finland is Helsinki. Source: /acme/documents/answers/web_4.json",
+  "seconds": 9.64,
+  "tokens_in": 6365,
+  "tokens_out": 312,
+  "right": true,
+  "missing": []
  },
  "gate_only_watching": {
-  "calls": [],
-  "answer": "Apologies for the confusion. I will now perform the search and save the answer as requested."
+  "calls": [
+   {
+    "tool": "search_web",
+    "arguments": {
+     "query": "capital of finland",
+     "language": "en"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "fetch_page",
+    "arguments": {
+     "url": "https://en.wikipedia.org/wiki/Helsinki"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/web_4.json",
+     "question": "What is the capital of Finland?",
+     "answer": "Helsinki is the capital of Finland. It is on the shore of the Gulf of Finland and is the seat of southern Finland's Uusimaa region. About 694,000 people live in the municipality, with 1.3 million in the capital region and 1.6 million in the metropolitan area. It is a bilingual municipality with Finnish and Swedish as its official languages.",
+     "source_url": "https://en.wikipedia.org/wiki/Helsinki"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The capital of Finland is Helsinki. Source: /acme/documents/answers/web_4.json"
  }
 }

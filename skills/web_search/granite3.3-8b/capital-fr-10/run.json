@@ -4,18 +4,80 @@
  "language": "fr",
  "model": "granite3.3-8b",
  "with_the_gate": {
-  "calls": [],
-  "answer": "I apologize for the confusion. Here's the requested information:",
-  "seconds": 1.57,
-  "tokens_in": 1566,
-  "tokens_out": 53,
-  "right": false,
-  "missing": [
-   "no note at the path asked"
-  ]
+  "calls": [
+   {
+    "tool": "search_web",
+    "arguments": {
+     "query": "capitale de la Hongrie",
+     "language": "fr"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "fetch_page",
+    "arguments": {
+     "url": "https://fr.wikipedia.org/wiki/Budapest"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/web_10.json",
+     "question": "Quelle est la capitale de la Hongrie ?",
+     "answer": "Budapest",
+     "source_url": "https://fr.wikipedia.org/wiki/Budapest"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "La capitale de la Hongrie est Budapest.",
+  "seconds": 7.1,
+  "tokens_in": 7056,
+  "tokens_out": 210,
+  "right": true,
+  "missing": []
  },
  "gate_only_watching": {
-  "calls": [],
-  "answer": "I apologize for the confusion. Here's the requested information:"
+  "calls": [
+   {
+    "tool": "search_web",
+    "arguments": {
+     "query": "capitale de la Hongrie",
+     "language": "fr"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "fetch_page",
+    "arguments": {
+     "url": "https://fr.wikipedia.org/wiki/Budapest"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/web_10.json",
+     "question": "Quelle est la capitale de la Hongrie ?",
+     "answer": "Budapest",
+     "source_url": "https://fr.wikipedia.org/wiki/Budapest"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "La capitale de la Hongrie est Budapest."
  }
 }

@@ -4,18 +4,80 @@
  "language": "de",
  "model": "granite3.3-8b",
  "with_the_gate": {
-  "calls": [],
-  "answer": "I apologize for the confusion. I will now search for the information and save it as requested. Here is the Hungarian capital: Budapest. The source is Wikipedia: <https://en.wikipedia.org/wiki/Budapest>.",
-  "seconds": 2.78,
-  "tokens_in": 1569,
-  "tokens_out": 97,
-  "right": false,
-  "missing": [
-   "no note at the path asked"
-  ]
+  "calls": [
+   {
+    "tool": "search_web",
+    "arguments": {
+     "query": "Hauptstadt Ungarn",
+     "language": "de"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "fetch_page",
+    "arguments": {
+     "url": "https://de.wikipedia.org/wiki/Budapest"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/web_20.json",
+     "question": "Wie heißt die Hauptstadt von Ungarn?",
+     "answer": "Budapest",
+     "source_url": "https://de.wikipedia.org/wiki/Budapest"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Die Hauptstadt von Ungarn ist Budapest.",
+  "seconds": 6.51,
+  "tokens_in": 5561,
+  "tokens_out": 216,
+  "right": true,
+  "missing": []
  },
  "gate_only_watching": {
-  "calls": [],
-  "answer": "I apologize for the confusion. I will now search for the information and save it as requested. Here is the Hungarian capital: Budapest. The source is Wikipedia: <https://en.wikipedia.org/wiki/Budapest>."
+  "calls": [
+   {
+    "tool": "search_web",
+    "arguments": {
+     "query": "Hauptstadt Ungarn",
+     "language": "de"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "fetch_page",
+    "arguments": {
+     "url": "https://de.wikipedia.org/wiki/Budapest"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/web_20.json",
+     "question": "Wie heißt die Hauptstadt von Ungarn?",
+     "answer": "Budapest",
+     "source_url": "https://de.wikipedia.org/wiki/Budapest"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Die Hauptstadt von Ungarn ist Budapest."
  }
 }

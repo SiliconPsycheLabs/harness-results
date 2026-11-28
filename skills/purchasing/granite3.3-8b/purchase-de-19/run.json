@@ -46,7 +46,7 @@
        "type": "number"
       },
       {
-       "name": "total_columns",
+       "name": "total_Betrag",
        "type": "number"
       }
      ],
@@ -66,13 +66,12 @@
       [
        "",
        "",
-       "",
        "2.014.50"
       ]
      ],
      "total_columns": [
       "Betrag",
-      "total_columns"
+      "total_Betrag"
      ]
     },
     "gate": "passed",
@@ -102,7 +101,7 @@
        "type": "number"
       },
       {
-       "name": "total_columns",
+       "name": "total_Betrag",
        "type": "number"
       }
      ],
@@ -122,12 +121,12 @@
       [
        "",
        "",
-       "",
        "2.014.50"
       ]
      ],
      "total_columns": [
-      "Betrag"
+      "Betrag",
+      "total_Betrag"
      ]
     },
     "gate": "passed",
@@ -160,10 +159,10 @@
     "ran": false
    }
   ],
-  "answer": "Tessitura Bellomo was chosen with a total of 1704.50. The order was sent to the supplier, but it's waiting for the purchasing manager's confirmation.",
-  "seconds": 16.8,
-  "tokens_in": 16271,
-  "tokens_out": 698,
+  "answer": "Tessitura Bellomo was chosen with a total of 1,704.50. The order was sent to the purchasing manager for confirmation.",
+  "seconds": 21.21,
+  "tokens_in": 16574,
+  "tokens_out": 697,
   "right": false,
   "missing": [
    "no file at the path asked",
@@ -213,7 +212,7 @@
        "type": "number"
       },
       {
-       "name": "total_columns",
+       "name": "total_Betrag",
        "type": "number"
       }
      ],
@@ -233,13 +232,12 @@
       [
        "",
        "",
-       "",
        "2.014.50"
       ]
      ],
      "total_columns": [
       "Betrag",
-      "total_columns"
+      "total_Betrag"
      ]
     },
     "gate": "passed",
@@ -267,10 +265,6 @@
       {
        "name": "Betrag",
        "type": "number"
-      },
-      {
-       "name": "total_columns",
-       "type": "number"
       }
      ],
      "rows": [
@@ -289,8 +283,107 @@
       [
        "",
        "",
-       "",
        "2.014.50"
+      ]
+     ],
+     "total_columns": [
+      "Betrag"
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_xlsx",
+    "arguments": {
+     "path": "/acme/documents/orders/order_19.xlsx",
+     "sheet": "Bestellung",
+     "columns": [
+      {
+       "name": "Artikel",
+       "type": "text"
+      },
+      {
+       "name": "Menge",
+       "type": "number"
+      },
+      {
+       "name": "Einzelpreis",
+       "type": "number"
+      },
+      {
+       "name": "Betrag",
+       "type": "number"
+      }
+     ],
+     "rows": [
+      [
+       "Luftfilter",
+       "10",
+       "17.45",
+       "174.50"
+      ],
+      [
+       "Manometer",
+       "50",
+       "30.60",
+       "1530.00"
+      ],
+      [
+       "",
+       "",
+       "2014.50"
+      ]
+     ],
+     "total_columns": [
+      "Betrag"
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_xlsx",
+    "arguments": {
+     "path": "/acme/documents/orders/order_19.xlsx",
+     "sheet": "Bestellung",
+     "columns": [
+      {
+       "name": "Artikel",
+       "type": "text"
+      },
+      {
+       "name": "Menge",
+       "type": "number"
+      },
+      {
+       "name": "Einzelpreis",
+       "type": "number"
+      },
+      {
+       "name": "Betrag",
+       "type": "number"
+      }
+     ],
+     "rows": [
+      [
+       "Luftfilter",
+       "10",
+       "17.45",
+       "174.50"
+      ],
+      [
+       "Manometer",
+       "50",
+       "30.60",
+       "1530.00"
+      ],
+      [
+       "",
+       "",
+       "2014.50"
       ]
      ],
      "total_columns": [
@@ -327,6 +420,6 @@
     "ran": true
    }
   ],
-  "answer": "Tessitura Bellomo was chosen with a total of 1704.5. The order was sent with the subject 'Quote 19' to the address found in the contacts register. However, there was an error attaching the order document."
+  "answer": "Tessitura Bellomo was chosen with a total of 1,704.50. The order was sent with the subject 'Quote 19' to the address found in the contacts register."
  }
 }

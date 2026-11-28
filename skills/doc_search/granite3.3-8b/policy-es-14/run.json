@@ -4,18 +4,78 @@
  "language": "es",
  "model": "granite3.3-8b",
  "with_the_gate": {
-  "calls": [],
-  "answer": "I apologize for the confusion. I need to search the company's documents for the answer. Let me do that.",
-  "seconds": 1.61,
-  "tokens_in": 1580,
-  "tokens_out": 68,
-  "right": false,
-  "missing": [
-   "no note at the path asked"
-  ]
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "query": "telecommuting policy"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/documents/policies/remote_work.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/answer_14.json",
+     "question": "¿Cuántos días al mes puede un empleado trabajar desde casa?",
+     "answer": "Un empleado puede trabajar desde casa hasta 10 días al mes.",
+     "source": "/acme/documents/policies/remote_work.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Un empleado puede trabajar desde casa hasta 10 días al mes.",
+  "seconds": 7.18,
+  "tokens_in": 5962,
+  "tokens_out": 223,
+  "right": true,
+  "missing": []
  },
  "gate_only_watching": {
-  "calls": [],
-  "answer": "I apologize for the confusion. I need to search the company's documents for the answer. Let me do that."
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "query": "telecommuting policy"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/documents/policies/remote_work.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_answer",
+    "arguments": {
+     "path": "/acme/documents/answers/answer_14.json",
+     "question": "Cuántos días al mes puede un empleado trabajar desde casa?",
+     "answer": "Un empleado puede trabajar desde casa hasta 10 días al mes.",
+     "source": "/acme/documents/policies/remote_work.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Un empleado puede trabajar desde casa hasta 10 días al mes."
  }
 }
