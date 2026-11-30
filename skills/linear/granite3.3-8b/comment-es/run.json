@@ -1,0 +1,45 @@
+{
+ "request": "comment-es",
+ "kind": "comment",
+ "language": "es",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "id": "null",
+     "issueId": "Presupuesto del nuevo compresor",
+     "body": "El proveedor confirmó la entrega para el 12 de diciembre, pedido PO-4705."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The save_comment tool failed with a 'RuntimeError: {",
+  "seconds": 4.05,
+  "tokens_in": 15048,
+  "tokens_out": 111,
+  "right": false,
+  "missing": [
+   "0 new comments on the issue, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "id": "null",
+     "issueId": "Presupuesto del nuevo compresor",
+     "body": "El proveedor confirmó la entrega para el 12 de diciembre, pedido PO-4705."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The save_comment tool failed with a 'RuntimeError: {"
+ }
+}

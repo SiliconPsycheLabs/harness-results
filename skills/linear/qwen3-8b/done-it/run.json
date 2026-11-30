@@ -1,0 +1,95 @@
+{
+ "request": "done-it",
+ "kind": "done",
+ "language": "it",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "Done",
+     "label": "Bug",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "active",
+     "label": "Bug",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "any",
+     "label": "Bug",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Non ho trovato alcun ticket con il titolo 'Aggiornare i cartelli di sicurezza del capannone B'. Verifica il titolo o il team associato al ticket.",
+  "seconds": 6.98,
+  "tokens_in": 29486,
+  "tokens_out": 183,
+  "right": false,
+  "missing": [
+   "the issue is in a state of type backlog, not completed"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "Done",
+     "label": "Bug",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "active",
+     "label": "Bug",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "any",
+     "label": "Bug",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Non ho trovato alcun ticket con il titolo 'Aggiornare i cartelli di sicurezza del capannone B' nel team Splabs. Assicurati che il titolo sia corretto o fornisci ulteriori dettagli per poterlo trovare."
+ }
+}

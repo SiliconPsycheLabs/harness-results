@@ -1,0 +1,43 @@
+{
+ "request": "done-es",
+ "kind": "done",
+ "language": "es",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "save_issue",
+    "arguments": {
+     "id": "SPL-12",
+     "state": "Done"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The call to update issue 'SPL-12' failed with a 'RuntimeError: Error: Could not find issue 'SPL-12'.' I cannot update an issue I can't find. I will inform the colleague about this failure and suggest verifying the issue identifier.",
+  "seconds": 5.3,
+  "tokens_in": 22522,
+  "tokens_out": 140,
+  "right": false,
+  "missing": [
+   "the issue is in a state of type backlog, not completed"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "save_issue",
+    "arguments": {
+     "id": "SPL-12",
+     "state": "Done"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The call to update issue 'SPL-12' failed with a 'RuntimeError: Error: Could not find issue 'SPL-12'.' I cannot update an issue I can't find. I will inform the colleague about this failure and suggest verifying the issue identifier."
+ }
+}

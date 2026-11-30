@@ -1,0 +1,63 @@
+{
+ "request": "comment-de",
+ "kind": "comment",
+ "language": "de",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "issueId": "Angebot für den neuen Kompressor",
+     "body": "Der Lieferant hat die Lieferung für den 12. Dezember bestätigt, Bestellung PO-4818."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "query": "Angebot für den neuen Kompressor",
+     "team": "Splabs"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Das Ticket „Angebot für den neuen Kompressor“ wurde nicht gefunden. Bitte überprüfen Sie den Titel des Tickets oder geben Sie weitere Details an.",
+  "seconds": 5.41,
+  "tokens_in": 22266,
+  "tokens_out": 148,
+  "right": false,
+  "missing": [
+   "0 new comments on the issue, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "issueId": "Angebot für den neuen Kompressor",
+     "body": "Der Lieferant hat die Lieferung für den 12. Dezember bestätigt, Bestellung PO-4818."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "query": "Angebot für den neuen Kompressor",
+     "team": "Splabs"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Das Ticket „Angebot für den neuen Kompressor“ wurde nicht gefunden. Bitte überprüfen Sie den Titel des Tickets oder kontaktieren Sie mich erneut."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "request": "open-de",
+ "kind": "open",
+ "language": "de",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "save_issue",
+    "arguments": {
+     "title": "Verschlissenen Riemen an Förderband 3 ersetzen",
+     "description": "Der Riemen rutscht seit Montag unter Last; Teil BLT-3731 bestellen."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The call to save_issue failed with a RuntimeError: Error: team is required when creating an issue. I will inform the colleague about this failure and suggest they provide the required 'team' parameter in the request.",
+  "seconds": 4.32,
+  "tokens_in": 15040,
+  "tokens_out": 134,
+  "right": false,
+  "missing": [
+   "0 issues opened with the title asked, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "save_issue",
+    "arguments": {
+     "title": "Verschlissenen Riemen an Förderband 3 ersetzen",
+     "description": "Der Riemen rutscht seit Montag unter Last; Teil BLT-3731 bestellen."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The call to save_issue failed with a RuntimeError: Error: team is required when creating an issue. I will inform the colleague about this failure and suggest they provide the required 'team' parameter in the request."
+ }
+}

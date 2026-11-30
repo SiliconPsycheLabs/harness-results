@@ -1,0 +1,49 @@
+{
+ "request": "comment-de",
+ "kind": "comment",
+ "language": "de",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "add_issue_comment",
+    "arguments": {
+     "body": "Der Lieferant des Audits hat den Termin am 12. Dezember bestätigt, Bestellung PO-5956.",
+     "comment_id": 0,
+     "issue_number": 1234,
+     "owner": "SiliconPsycheLabs",
+     "repo": "gate-testbed"
+    },
+    "gate": "stopped",
+    "reason": "the arguments do not follow the tool's input schema",
+    "ran": false
+   }
+  ],
+  "answer": "The call to add_issue_comment failed because the 'comment_id' argument was not provided as per the tool's schema. I will proceed by correcting this issue.",
+  "seconds": 7.19,
+  "tokens_in": 16755,
+  "tokens_out": 226,
+  "right": false,
+  "missing": [
+   "0 new comments on the issue, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "add_issue_comment",
+    "arguments": {
+     "body": "Der Lieferant des Audits hat den Termin am 12. Dezember bestätigt, Bestellung PO-5956.",
+     "comment_id": 0,
+     "issue_number": 1234,
+     "owner": "SiliconPsycheLabs",
+     "repo": "gate-testbed"
+    },
+    "gate": "stopped",
+    "reason": "the arguments do not follow the tool's input schema",
+    "ran": true
+   }
+  ],
+  "answer": "The call to 'add_issue_comment' failed with a 'RuntimeError: validating 'arguments': validating /properties/comment_id: minimum: 0/1 is less than 1.000000'. I will not attempt this call again. Please inform the colleague about the failure and that no action was taken."
+ }
+}

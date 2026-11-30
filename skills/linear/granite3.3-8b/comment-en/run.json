@@ -1,0 +1,43 @@
+{
+ "request": "comment-en",
+ "kind": "comment",
+ "language": "en",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "issueId": "Quote for the new compressor",
+     "body": "The supplier confirmed delivery for 12 December, order PO-4471."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The call to save_comment failed with a RuntimeError: Error: Could not find issue 'Quote for the new compressor'. This call can be attempted again at most 2 times. If it still fails, inform your colleague about the error and that no action was taken due to the failure.",
+  "seconds": 4.42,
+  "tokens_in": 14962,
+  "tokens_out": 125,
+  "right": false,
+  "missing": [
+   "0 new comments on the issue, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "issueId": "Quote for the new compressor",
+     "body": "The supplier confirmed delivery for 12 December, order PO-4471."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The call to save_comment failed with a RuntimeError: Error: Could not find issue 'Quote for the new compressor'. This call can be attempted again at most 2 times. If it still fails, do not proceed further and inform the colleague about the error instead. Alternatively, seek assistance from a person."
+ }
+}

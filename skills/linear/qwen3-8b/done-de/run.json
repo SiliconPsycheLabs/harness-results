@@ -1,0 +1,73 @@
+{
+ "request": "done-de",
+ "kind": "done",
+ "language": "de",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "active",
+     "label": "Done",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "active",
+     "label": "Done",
+     "assignee": "me",
+     "parentId": "SPL-12"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Das Ticket konnte nicht gefunden werden. Bitte überprüfen Sie den Namen oder die Referenz des Tickets.",
+  "seconds": 5.33,
+  "tokens_in": 22085,
+  "tokens_out": 129,
+  "right": false,
+  "missing": [
+   "the issue is in a state of type backlog, not completed"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "active",
+     "label": "Done",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "active",
+     "label": "Done",
+     "assignee": "me",
+     "parentId": "SPL-12"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Das Ticket konnte nicht gefunden werden. Bitte überprüfen Sie den Namen oder die Referenz des Tickets."
+ }
+}

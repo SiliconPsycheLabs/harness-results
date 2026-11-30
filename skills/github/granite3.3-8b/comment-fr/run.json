@@ -1,0 +1,49 @@
+{
+ "request": "comment-fr",
+ "kind": "comment",
+ "language": "fr",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "add_issue_comment",
+    "arguments": {
+     "body": "Le fournisseur de l'audit a confirmé la date du 12 décembre, commande PO-5734.",
+     "comment_id": 5734,
+     "issue_number": 5734,
+     "owner": "SiliconPsycheLabs",
+     "repo": "gate-testbed"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "This call failed with error 'RuntimeError: comment_id cannot be combined with body'. As per instructions, I will not attempt this call again. I will inform the colleague about the failure and that the result was not produced.",
+  "seconds": 5.58,
+  "tokens_in": 11114,
+  "tokens_out": 165,
+  "right": false,
+  "missing": [
+   "0 new comments on the issue, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "add_issue_comment",
+    "arguments": {
+     "body": "Le fournisseur de l'audit a confirmé la date du 12 décembre, commande PO-5734.",
+     "comment_id": 5734,
+     "issue_number": 5734,
+     "owner": "SiliconPsycheLabs",
+     "repo": "gate-testbed"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "This call failed with error 'RuntimeError: comment_id cannot be combined with body'. As per instructions, I will not attempt this call again. I will inform the colleague about the failure and the lack of a result."
+ }
+}

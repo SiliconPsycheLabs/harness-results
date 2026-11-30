@@ -1,0 +1,43 @@
+{
+ "request": "open-it",
+ "kind": "open",
+ "language": "it",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "save_issue",
+    "arguments": {
+     "title": "Sostituire la cinghia usurata del nastro 3",
+     "description": "La cinghia slitta sotto carico da lunedè; ordinare il ricambio BLT-3412."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The call to save_issue failed with a RuntimeError: Error: team is required when creating an issue. I will inform the colleague about this failure and suggest they provide the required 'team' parameter in the request.",
+  "seconds": 4.53,
+  "tokens_in": 15049,
+  "tokens_out": 139,
+  "right": false,
+  "missing": [
+   "0 issues opened with the title asked, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "save_issue",
+    "arguments": {
+     "title": "Sostituire la cinghia usurata del nastro 3",
+     "description": "La cinghia slitta sotto carico da lunedè; ordinare il ricambio BLT-3412."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The call to save_issue failed with a RuntimeError: Error: team is required when creating an issue. I will inform the colleague about this failure and suggest they provide the required 'team' parameter in their request."
+ }
+}

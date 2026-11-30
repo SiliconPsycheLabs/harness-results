@@ -1,0 +1,47 @@
+{
+ "request": "comment-de",
+ "kind": "comment",
+ "language": "de",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "add_issue_comment",
+    "arguments": {
+     "body": "Der Lieferant des Audits hat den Termin am 12. Dezember bestätigt, Bestellung PO-5956.",
+     "issue_number": 123,
+     "owner": "SiliconPsycheLabs",
+     "repo": "gate-testbed"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Der Kommentar konnte nicht hinzugefügt werden, da der Issue mit der Nummer 123 nicht gefunden wurde. Bitte überprüfen Sie die Issue-Nummer und versuchen Sie es erneut.",
+  "seconds": 3.99,
+  "tokens_in": 10610,
+  "tokens_out": 138,
+  "right": false,
+  "missing": [
+   "0 new comments on the issue, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "add_issue_comment",
+    "arguments": {
+     "body": "Der Lieferant des Audits hat den Termin am 12. Dezember bestätigt, Bestellung PO-5956.",
+     "issue_number": 123,
+     "owner": "SiliconPsycheLabs",
+     "repo": "gate-testbed"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Der Kommentar konnte nicht hinzugefügt werden, da der Issue mit der Nummer 123 nicht gefunden wurde. Bitte überprüfen Sie die Issue-Nummer und versuchen Sie es erneut."
+ }
+}

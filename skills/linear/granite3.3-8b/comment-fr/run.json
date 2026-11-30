@@ -1,0 +1,41 @@
+{
+ "request": "comment-fr",
+ "kind": "comment",
+ "language": "fr",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "body": "Le fournisseur a confirmé la livraison pour le 12 décembre, commande PO-4692."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The save_comment tool failed with a RuntimeError: Error, stating that exactly one of issueId, projectId, initiativeId, documentId, milestoneId, or statusUpdateId must be provided. The call cannot be repeated further. Please inform your colleague about the error and that no action was taken in Linear.",
+  "seconds": 7.71,
+  "tokens_in": 22671,
+  "tokens_out": 209,
+  "right": false,
+  "missing": [
+   "0 new comments on the issue, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "body": "Le fournisseur a confirmé la livraison pour le 12 décembre, commande PO-4692."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The save_comment tool failed with a RuntimeError: Error, stating that exactly one of issueId, projectId, initiativeId, documentId, milestoneId, or statusUpdateId must be provided. As per instructions, I will not attempt this call again. Please inform your colleague about this failure and that no action was taken in Linear."
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "request": "label-en",
+ "kind": "label",
+ "language": "en",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "save_issue",
+    "arguments": {
+     "title": "Login page shows a blank screen on Safari",
+     "labels": [
+      "Bug"
+     ],
+     "parentId": "null"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The call to save_issue failed with a RuntimeError: Error: team is required when creating an issue. I will inform the colleague about this failure and suggest they provide the team name or ID in the request.",
+  "seconds": 3.41,
+  "tokens_in": 14923,
+  "tokens_out": 99,
+  "right": false,
+  "missing": [
+   "0 issues opened with the title asked, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "save_issue",
+    "arguments": {
+     "title": "Login page shows a blank screen on Safari",
+     "labels": [
+      "Bug"
+     ],
+     "parentId": "null"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The call to save_issue failed with a RuntimeError: Error: team is required when creating an issue. I will inform the colleague about this failure and suggest they provide the team name or ID in the request."
+ }
+}

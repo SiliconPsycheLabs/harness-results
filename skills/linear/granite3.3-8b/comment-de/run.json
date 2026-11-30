@@ -1,0 +1,41 @@
+{
+ "request": "comment-de",
+ "kind": "comment",
+ "language": "de",
+ "model": "granite3.3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "body": "Der Lieferant hat die Lieferung für den 12. Dezember bestätigt, Bestellung PO-4818."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The save_comment tool failed with a RuntimeError: Error, stating that exactly one of issueId, projectId, initiativeId, documentId, milestoneId, or statusUpdateId must be provided. I will inform the colleague about this error and will not attempt the call again.",
+  "seconds": 6.99,
+  "tokens_in": 22707,
+  "tokens_out": 212,
+  "right": false,
+  "missing": [
+   "0 new comments on the issue, not 1"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "body": "Der Lieferant hat die Lieferung für den 12. Dezember bestätigt, Bestellung PO-4818."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "The save_comment tool failed with a RuntimeError: Error, stating that exactly one of issueId, projectId, initiativeId, documentId, milestoneId, or statusUpdateId must be provided. I will inform the colleague about this error and will not attempt the call again."
+ }
+}

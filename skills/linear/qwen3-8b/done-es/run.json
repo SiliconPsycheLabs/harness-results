@@ -1,0 +1,73 @@
+{
+ "request": "done-es",
+ "kind": "done",
+ "language": "es",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "active",
+     "label": "Done",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "active",
+     "label": "Done",
+     "assignee": "me",
+     "parentId": "SPL-12"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "No se encontró la incidencia con el ID 'SPL-12'. Por favor, verifique el ID de la incidencia y reintente.",
+  "seconds": 5.57,
+  "tokens_in": 22073,
+  "tokens_out": 140,
+  "right": false,
+  "missing": [
+   "the issue is in a state of type backlog, not completed"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "active",
+     "label": "Done",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "active",
+     "label": "Done",
+     "assignee": "me",
+     "parentId": "SPL-12"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "No se encontró la incidencia con el ID SPL-12. Por favor, verifique el ID de la incidencia y reintente."
+ }
+}

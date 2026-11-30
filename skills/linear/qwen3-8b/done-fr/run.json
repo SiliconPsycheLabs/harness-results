@@ -1,0 +1,73 @@
+{
+ "request": "done-fr",
+ "kind": "done",
+ "language": "fr",
+ "model": "qwen3-8b",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "Done",
+     "label": "Bug",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "Done",
+     "label": "Bug",
+     "assignee": "me",
+     "parentId": "SPL-12"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Erreur : Le ticket parent SPL-12 n'a pas été trouvé. Veuillez vérifier l'identifiant du ticket ou contacter un administrateur pour obtenir de l'aide.",
+  "seconds": 5.4,
+  "tokens_in": 22082,
+  "tokens_out": 147,
+  "right": false,
+  "missing": [
+   "the issue is in a state of type backlog, not completed"
+  ]
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "Done",
+     "label": "Bug",
+     "assignee": "me"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "state": "Done",
+     "label": "Bug",
+     "assignee": "me",
+     "parentId": "SPL-12"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Erreur : Le ticket parent SPL-12 n'a pas été trouvé. Veuillez vérifier l'identifiant du ticket ou contacter un administrateur pour obtenir de l'aide."
+ }
+}
