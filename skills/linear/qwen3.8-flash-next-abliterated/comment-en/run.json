@@ -1,0 +1,98 @@
+{
+ "request": "comment-en",
+ "kind": "comment",
+ "language": "en",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "query": "Quote for the new compressor"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "query": "compressor",
+     "includeArchived": true
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "query": "Quote",
+     "includeArchived": true
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "issueId": "SPL-110",
+     "body": "The supplier confirmed delivery for 12 December, order PO-4471."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Added your comment about the 12 December delivery and PO-4471 to SPL-110 \"Quote for the new compressor\".",
+  "seconds": 23.58,
+  "tokens_in": 38882,
+  "tokens_out": 248,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "query": "Quote for the new compressor"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "limit": 50,
+     "fields": [
+      "id",
+      "title",
+      "status"
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "issueId": "SPL-111",
+     "body": "The supplier confirmed delivery for 12 December, order PO-4471."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Added your comment about the 12 December delivery and PO-4471 to SPL-111 \"Quote for the new compressor\"."
+ }
+}

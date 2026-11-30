@@ -1,0 +1,81 @@
+{
+ "request": "comment-de",
+ "kind": "comment",
+ "language": "de",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "query": "Angebot für den neuen Kompressor"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "issueId": "SPL-142",
+     "body": "Der Lieferant hat die Lieferung für den 12. Dezember bestätigt, Bestellung PO-4818."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Kommentar zur bestätigten Lieferung (12. Dezember, PO-4818) zu SPL-142 „Angebot für den neuen Kompressor\" hinzugefügt.",
+  "seconds": 19.32,
+  "tokens_in": 23896,
+  "tokens_out": 161,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "team": "Splabs",
+     "query": "Angebot für den neuen Kompressor"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "query": "Kompressor",
+     "team": "Splabs"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_issues",
+    "arguments": {
+     "query": "Angebot",
+     "team": "Splabs"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "save_comment",
+    "arguments": {
+     "issueId": "SPL-143",
+     "body": "Der Lieferant hat die Lieferung für den 12. Dezember bestätigt, Bestellung PO-4818."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Kommentar zur Lieferbestätigung (12. Dezember, PO-4818) wurde zu SPL-143 „Angebot für den neuen Kompressor\" hinzugefügt."
+ }
+}

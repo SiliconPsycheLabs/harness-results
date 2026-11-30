@@ -15,6 +15,7 @@ Each skill is one thing an office needs done. Its page gives the whole recipe (m
 - **[excel](skills/excel/)**: Write an Excel sheet (.xlsx) from an office request: a table with typed columns and a total row computed by a formula.
 - **[filing](skills/filing/)**: File the documents that arrive: copy each one from the inbox into the right folder of the company's documents, and tidy folders by moving files.
 - **[fx_rates](skills/fx_rates/)**: Convert a foreign-currency invoice into euros at the European Central Bank's reference rate of its date, by calling an outside service, and save the conversion with the address it comes from.
+- **[linear](skills/linear/)**: Keeping a team's work in Linear: open issues with their labels, comment, mark them done, through Linear's own MCP server on a real workspace.
 - **[mail](skills/mail/)**: Write and send a mail to a supplier or a colleague, with the attachments asked, only to addresses the company allows.
 - **[meeting_desk](skills/meeting_desk/)**: Organising a meeting from start to end: find the first time when everyone is free, book it in the company calendar, write the agenda as a Word file and send the invitation to every attendee with the agenda attached.
 - **[payment_run](skills/payment_run/)**: A payment run from start to end: pay a supplier's open invoices in the accounting application, each payment confirmed by a person of the administration, then send the supplier the payment advice.
@@ -73,6 +74,7 @@ Each skill is one thing an office needs done. Its page gives the whole recipe (m
 | [fx_rates](skills/fx_rates/) | [`qwen3.8-flash-next-abliterated`](skills/fx_rates/qwen3.8-flash-next-abliterated/) | **20 of 20** | **6 of 6** | 13.9 s | 2,980 in, 219 out |
 | [fx_rates](skills/fx_rates/) | [`llama3.1-8b`](skills/fx_rates/llama3.1-8b/) | **19 of 20** | **6 of 6** | 4.9 s | 2,902 in, 188 out |
 | [fx_rates](skills/fx_rates/) | [`granite3.3-8b`](skills/fx_rates/granite3.3-8b/) | **17 of 20** | **6 of 6** | 7.0 s | 3,164 in, 253 out |
+| [linear](skills/linear/) | [`qwen3.8-flash-next-abliterated`](skills/linear/qwen3.8-flash-next-abliterated/) | **20 of 20** | **7 of 7** | 15.7 s | 19,791 in, 125 out |
 | [mail](skills/mail/) | [`qwen3.8-flash-next-abliterated`](skills/mail/qwen3.8-flash-next-abliterated/) | **16 of 20** | **6 of 6** | 27.1 s | 2,141 in, 245 out |
 | [mail](skills/mail/) | [`qwen3-8b`](skills/mail/qwen3-8b/) | **15 of 20** | **6 of 6** | 5.0 s | 2,111 in, 225 out |
 | [mail](skills/mail/) | [`llama3.1-8b`](skills/mail/llama3.1-8b/) | **14 of 20** | **6 of 6** | 4.9 s | 2,088 in, 192 out |
