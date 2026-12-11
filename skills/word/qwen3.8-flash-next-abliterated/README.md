@@ -8,6 +8,8 @@ The agent does not write a program to make the file. It fills the fields of a to
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-26, these changed: the gate table (`b933e5f0b46e` then, `3239e6a0c16f` now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **30 of 30** | 30 of 30 |
@@ -28,6 +30,9 @@ The agent does not write a program to make the file. It fills the fields of a to
 | Gate table | `harness_word`, compiled from the tools' own fields and the company's limits (`b933e5f0b46e`) |
 | Limits of the company | one folder open for writing (`/acme/documents`), the signed contracts readable and never writable, everything else closed |
 | Per request (median) | 2 model calls, 2,046 tokens in, 370 tokens out, 27.6 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: served on our own cards (Qwen3.8 Flash-Next with refusals removed, NVFP4); no public listing of this model |
+| Recipe | earlier than today: the gate table (`b933e5f0b46e` then, `3239e6a0c16f` now); the instructions given to the model |
+| How open the gate table is today | medium: write_docx: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-26, 72 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

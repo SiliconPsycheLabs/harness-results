@@ -72,7 +72,8 @@
     "seconds_median": 13.6,
     "tokens_in_median": 8069,
     "tokens_out_median": 405,
-    "model_calls_median": 6.0
+    "model_calls_median": 6.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -143,7 +144,8 @@
     "seconds_median": 14.2,
     "tokens_in_median": 8147,
     "tokens_out_median": 425,
-    "model_calls_median": 6.0
+    "model_calls_median": 6.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -153,6 +155,28 @@
       "the advice does not name KW-17067"
      ]
     }
+   ]
+  }
+ },
+ "price": {
+  "none": "Granite 3.3 8B is not on the list (checked 2026-12-08)"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`ca043156e42f` then, `618b3521fcc2` now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "618b3521fcc2",
+  "skill_version_now": "0.1.0",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "list_open_bills: arguments let every value through (the tool only reads)",
+    "pay_bill: arguments let every value through (a way back is declared)",
+    "find_contact: arguments let every value through (the tool only reads)",
+    "send_mail: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
    ]
   }
  }

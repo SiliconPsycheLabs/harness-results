@@ -8,6 +8,8 @@ The agent does not write a program to make the file. It fills the fields of a to
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-26, these changed: the gate table (`457bbd9b1d3e` then, `3239e6a0c16f` now); the skill (0.1.0 then, 0.1.1 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **14 of 28** | 15 of 28 |
@@ -28,6 +30,10 @@ The agent does not write a program to make the file. It fills the fields of a to
 | Gate table | `harness_word`, compiled from the tools' own fields and the company's limits (`457bbd9b1d3e`) |
 | Limits of the company | one folder open for writing (`/acme/documents`), the signed contracts readable and never writable, everything else closed |
 | Per request (median) | 2 model calls, 1,960 tokens in, 311 tokens out, 8.1 seconds |
+| Cost of a request | cached tokens not reported by the server; $0.00012 per request (median), $0.0036 for the 28 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
+| Cost of a request done right | $0.00026 (the cost of the requests over the 14 that came out right) |
+| Recipe | earlier than today: the gate table (`457bbd9b1d3e` then, `3239e6a0c16f` now); the skill (0.1.0 then, 0.1.1 now); the instructions given to the model |
+| How open the gate table is today | medium: write_docx: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-26, 72 runs, 4 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

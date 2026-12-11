@@ -86,7 +86,8 @@
     "seconds_median": 5.4,
     "tokens_in_median": 15074,
     "tokens_out_median": 127,
-    "model_calls_median": 2.0
+    "model_calls_median": 2.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -223,7 +224,8 @@
     "seconds_median": 4.9,
     "tokens_in_median": 15073,
     "tokens_out_median": 127,
-    "model_calls_median": 2.0
+    "model_calls_median": 2.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -286,6 +288,33 @@
       "the issue is in a state of type backlog, not completed"
      ]
     }
+   ]
+  }
+ },
+ "price": {
+  "none": "Qwen3 8B is not on the list (checked 2026-12-08)"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`c2736345e869` then, `c14c2128aa7c` now)",
+   "the skill (0.1.2 then, 0.1.3 now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "c14c2128aa7c",
+  "skill_version_now": "0.1.3",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "list_teams: arguments let every value through (the tool only reads)",
+    "list_issues: arguments let every value through (the tool only reads)",
+    "get_issue: arguments let every value through (the tool only reads)",
+    "save_issue: arguments let every value through (only its 1 CEL condition(s), not read here, may narrow them)",
+    "list_issue_statuses: arguments let every value through (the tool only reads)",
+    "list_issue_labels: arguments let every value through (the tool only reads)",
+    "list_comments: arguments let every value through (the tool only reads)",
+    "save_comment: arguments let every value through (only its 1 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
    ]
   }
  }

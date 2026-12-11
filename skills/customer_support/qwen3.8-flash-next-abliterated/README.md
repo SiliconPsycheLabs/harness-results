@@ -8,6 +8,8 @@ One agent handles a customer's message with five tools: two of skills already me
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-28, these changed: the gate table (`2b7f023609b3` then, `1a36c2b8d15d` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **20 of 20** | 20 of 20 |
@@ -29,6 +31,9 @@ One agent handles a customer's message with five tools: two of skills already me
 | Gate table | `harness_customer_support`, compiled from the tools' own fields and the company's limits (`2b7f023609b3`) |
 | Limits of the company | a reply goes only to the customer's address on file; sales tables can be read, salaries and bank accounts cannot, nothing in the database can be changed; documents are read only in the inbox, contracts and documents folders; a refund above 1,000 euros is decided by the administration; every refund waits for the support manager's approval |
 | Per request (median) | 5 model calls, 8,223 tokens in, 313 tokens out, 20.7 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: served on our own cards (Qwen3.8 Flash-Next with refusals removed, NVFP4); no public listing of this model |
+| Recipe | earlier than today: the gate table (`2b7f023609b3` then, `1a36c2b8d15d` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model |
+| How open the gate table is today | medium: find_customer: arguments let every value through (the tool only reads); reply_to_customer: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them); propose_refund: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); run_query: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); search_documents: arguments.* let every value through (the tool only reads); read_document: arguments.* let every value through (the tool only reads); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-28, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

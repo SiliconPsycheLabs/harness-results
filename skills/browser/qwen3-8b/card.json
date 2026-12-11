@@ -80,7 +80,8 @@
     "seconds_median": 53.9,
     "tokens_in_median": 6819,
     "tokens_out_median": 209,
-    "model_calls_median": 6.0
+    "model_calls_median": 6.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -158,7 +159,8 @@
     "seconds_median": 53.7,
     "tokens_in_median": 6819,
     "tokens_out_median": 209,
-    "model_calls_median": 6.0
+    "model_calls_median": 6.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -167,6 +169,28 @@
       "city is '', not 'Bristol'"
      ]
     }
+   ]
+  }
+ },
+ "price": {
+  "none": "Qwen3 8B is not on the list (checked 2026-12-08)"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`252d2965b3b7` then, `e995b8e68555` now)",
+   "the skill (0.1.1 then, 0.1.2 now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "e995b8e68555",
+  "skill_version_now": "0.1.2",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "look: arguments let every value through (the tool only reads)",
+    "click: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "type_text: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
    ]
   }
  }

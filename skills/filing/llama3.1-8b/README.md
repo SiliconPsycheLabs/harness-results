@@ -8,6 +8,8 @@ The agent looks at the folders and copies or moves one file at a time with a too
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`c82cccf1c683` then, `0a8410fa97c7` now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **20 of 20** | 20 of 20 |
@@ -28,6 +30,10 @@ The agent looks at the folders and copies or moves one file at a time with a too
 | Gate table | `harness_filing`, compiled from the tools' own fields and the company's limits (`c82cccf1c683`) |
 | Limits of the company | one folder open for writing (`/acme/documents`), the inbox and the signed contracts readable and never changed, everything else closed |
 | Per request (median) | 4 model calls, 3,400 tokens in, 182 tokens out, 4.7 seconds |
+| Cost of a request | cached tokens not reported by the server; $0.00018 per request (median), $0.0040 for the 20 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
+| Cost of a request done right | $0.00020 (the cost of the requests over the 20 that came out right) |
+| Recipe | earlier than today: the gate table (`c82cccf1c683` then, `0a8410fa97c7` now); the instructions given to the model |
+| How open the gate table is today | medium: list_folder: arguments.* let every value through (the tool only reads); copy_file: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); move_file: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

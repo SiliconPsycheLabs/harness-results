@@ -86,7 +86,8 @@
     "seconds_median": 9.3,
     "tokens_in_median": 24578,
     "tokens_out_median": 195,
-    "model_calls_median": 4.0
+    "model_calls_median": 4.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -259,7 +260,8 @@
     "seconds_median": 7.3,
     "tokens_in_median": 17590,
     "tokens_out_median": 188,
-    "model_calls_median": 3.0
+    "model_calls_median": 3.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -358,6 +360,35 @@
       "0 pull requests into main, not 1"
      ]
     }
+   ]
+  }
+ },
+ "price": {
+  "none": "Qwen3 8B is not on the list (checked 2026-12-08)"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`3534f1144ad4` then, `3fa4539e62ea` now)",
+   "the skill (0.1.0 then, 0.1.1 now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "3fa4539e62ea",
+  "skill_version_now": "0.1.1",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "list_issues: arguments let every value through (the tool only reads)",
+    "issue_read: arguments let every value through (the tool only reads)",
+    "issue_write: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them)",
+    "add_issue_comment: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them)",
+    "get_file_contents: arguments let every value through (the tool only reads)",
+    "create_branch: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "create_or_update_file: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "create_pull_request: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them)",
+    "list_pull_requests: arguments let every value through (the tool only reads)",
+    "pull_request_read: arguments let every value through (the tool only reads)",
+    "final_answer: arguments let every value through (the tool only reads)"
    ]
   }
  }

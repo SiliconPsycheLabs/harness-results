@@ -8,6 +8,8 @@ The agent works in a real accounting application (Odoo 17, with invented data). 
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-26, these changed: the gate table (`fe7ef9c6a1ec` then, `ca98fb12177d` now); the skill (0.1.1 then, 0.2.0 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **19 of 20** | 19 of 20 |
@@ -28,6 +30,10 @@ The agent works in a real accounting application (Odoo 17, with invented data). 
 | Gate table | `harness_supplier_bill`, compiled from the tools' own fields and the company's limits (`fe7ef9c6a1ec`) |
 | Limits of the company | a new supplier is added to the register by purchasing, never by the agent; a supplier's bank account is changed by the administration, never by the agent; a bill above 5,000 euros is entered by the administration; the supplier of a bill is one of the register |
 | Per request (median) | 3 model calls, 3,174 tokens in, 202 tokens out, 6.0 seconds |
+| Cost of a request | cached tokens not reported by the server; $0.00017 per request (median), $0.0035 for the 20 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
+| Cost of a request done right | $0.00018 (the cost of the requests over the 19 that came out right) |
+| Recipe | earlier than today: the gate table (`fe7ef9c6a1ec` then, `ca98fb12177d` now); the skill (0.1.1 then, 0.2.0 now); the instructions given to the model |
+| How open the gate table is today | medium: find_supplier: arguments let every value through (the tool only reads); create_supplier_bill: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-26, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

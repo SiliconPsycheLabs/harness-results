@@ -8,6 +8,8 @@ One agent does a whole job with the tools of three skills: it looks every attend
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`9e27fa7ede31` then, `aab240f7b26c` now); the skill (0.1.0 then, 0.1.1 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **18 of 20** | 18 of 20 |
@@ -28,6 +30,10 @@ One agent does a whole job with the tools of three skills: it looks every attend
 | Gate table | `harness_meeting_desk`, compiled from the tools' own fields and the company's limits (`9e27fa7ede31`) |
 | Limits of the company | an attendee is in the staff directory or in the contacts register; a meeting is booked between 08:00 and 19:00; a file is saved only in the documents folder; a mail goes only to a company address or to an address in the contacts register; an attachment comes only from the documents folder |
 | Per request (median) | 9 model calls, 18,663 tokens in, 516 tokens out, 14.3 seconds |
+| Cost of a request | cached tokens not reported by the server; $0.00097 per request (median), $0.02 for the 20 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
+| Cost of a request done right | $0.0010 (the cost of the requests over the 18 that came out right) |
+| Recipe | earlier than today: the gate table (`9e27fa7ede31` then, `aab240f7b26c` now); the skill (0.1.0 then, 0.1.1 now); the instructions given to the model |
+| How open the gate table is today | medium: find_person: arguments let every value through (the tool only reads); find_free_slots: arguments let every value through (the tool only reads); create_event: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); write_docx: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); send_mail: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

@@ -68,7 +68,8 @@
     "seconds_median": 31.4,
     "tokens_in_median": 2020,
     "tokens_out_median": 359,
-    "model_calls_median": 2.0
+    "model_calls_median": 2.0,
+    "tokens_cached_reported": false
    },
    "not_right": []
   },
@@ -127,9 +128,29 @@
     "seconds_median": 32.3,
     "tokens_in_median": 2055,
     "tokens_out_median": 387,
-    "model_calls_median": 2.0
+    "model_calls_median": 2.0,
+    "tokens_cached_reported": false
    },
    "not_right": []
+  }
+ },
+ "price": {
+  "none": "served on our own cards (Qwen3.8 Flash-Next with refusals removed, NVFP4); no public listing of this model"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`bceee8f76dec` then, `3bb9d70244ea` now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "3bb9d70244ea",
+  "skill_version_now": "0.1.1",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "write_xlsx: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
+   ]
   }
  }
 }

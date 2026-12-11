@@ -8,6 +8,8 @@ The agent looks at the folders and copies or moves one file at a time with a too
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`c82cccf1c683` then, `0a8410fa97c7` now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **16 of 20** | 16 of 20 |
@@ -28,6 +30,9 @@ The agent looks at the folders and copies or moves one file at a time with a too
 | Gate table | `harness_filing`, compiled from the tools' own fields and the company's limits (`c82cccf1c683`) |
 | Limits of the company | one folder open for writing (`/acme/documents`), the inbox and the signed contracts readable and never changed, everything else closed |
 | Per request (median) | 4 model calls, 3,485 tokens in, 204 tokens out, 5.6 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: Qwen3 8B is not on the list (checked 2026-12-08) |
+| Recipe | earlier than today: the gate table (`c82cccf1c683` then, `0a8410fa97c7` now); the instructions given to the model |
+| How open the gate table is today | medium: list_folder: arguments.* let every value through (the tool only reads); copy_file: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); move_file: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

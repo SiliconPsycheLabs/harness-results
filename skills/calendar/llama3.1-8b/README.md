@@ -8,6 +8,8 @@ The agent looks every attendee up in the staff directory and the contacts regist
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`0c0bf0e80df8` then, `9f1e4c797ed1` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **18 of 20** | 18 of 20 |
@@ -28,6 +30,10 @@ The agent looks every attendee up in the staff directory and the contacts regist
 | Gate table | `harness_calendar`, compiled from the tools' own fields and the company's limits (`0c0bf0e80df8`) |
 | Limits of the company | an invitation goes only to a person of the staff directory or to an address in the contacts register; a meeting is booked between 08:00 and 19:00 |
 | Per request (median) | 6 model calls, 6,829 tokens in, 274 tokens out, 7.1 seconds |
+| Cost of a request | cached tokens not reported by the server; $0.00036 per request (median), $0.0070 for the 20 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
+| Cost of a request done right | $0.00039 (the cost of the requests over the 18 that came out right) |
+| Recipe | earlier than today: the gate table (`0c0bf0e80df8` then, `9f1e4c797ed1` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model |
+| How open the gate table is today | medium: find_person: arguments let every value through (the tool only reads); find_free_slots: arguments let every value through (the tool only reads); create_event: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

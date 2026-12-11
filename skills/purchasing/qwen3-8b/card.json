@@ -72,7 +72,8 @@
     "seconds_median": 13.1,
     "tokens_in_median": 10507,
     "tokens_out_median": 423,
-    "model_calls_median": 6
+    "model_calls_median": 6,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -193,7 +194,8 @@
     "seconds_median": 12.9,
     "tokens_in_median": 10491,
     "tokens_out_median": 418,
-    "model_calls_median": 6
+    "model_calls_median": 6,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -247,6 +249,29 @@
       "0 mails sent, not 1"
      ]
     }
+   ]
+  }
+ },
+ "price": {
+  "none": "Qwen3 8B is not on the list (checked 2026-12-08)"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`91a9c23333af` then, `c3686b34c4d1` now)",
+   "the skill (0.1.0 then, 0.1.3 now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "c3686b34c4d1",
+  "skill_version_now": "0.1.3",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "read_pdf: arguments.* let every value through (the tool only reads)",
+    "write_xlsx: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them)",
+    "find_contact: arguments let every value through (the tool only reads)",
+    "send_mail: arguments let every value through (only its 4 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
    ]
   }
  }

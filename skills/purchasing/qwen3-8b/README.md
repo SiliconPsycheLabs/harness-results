@@ -8,6 +8,8 @@ One agent does a whole job with the tools of three skills: it reads the supplier
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`91a9c23333af` then, `c3686b34c4d1` now); the skill (0.1.0 then, 0.1.3 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **12 of 19** | 13 of 19 |
@@ -29,6 +31,9 @@ One agent does a whole job with the tools of three skills: it reads the supplier
 | Gate table | `harness_purchasing`, compiled from the tools' own fields and the company's limits (`91a9c23333af`) |
 | Limits of the company | quotes are read only in the inbox, contracts and documents folders; a file is saved only in the documents folder; a mail goes only to a company address or to an address in the contacts register; an attachment comes only from the documents folder; an order leaves only after the purchasing manager's confirmation |
 | Per request (median) | 6 model calls, 10,507 tokens in, 423 tokens out, 13.1 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: Qwen3 8B is not on the list (checked 2026-12-08) |
+| Recipe | earlier than today: the gate table (`91a9c23333af` then, `c3686b34c4d1` now); the skill (0.1.0 then, 0.1.3 now); the instructions given to the model |
+| How open the gate table is today | medium: read_pdf: arguments.* let every value through (the tool only reads); write_xlsx: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); find_contact: arguments let every value through (the tool only reads); send_mail: arguments let every value through (only its 4 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 4 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

@@ -86,7 +86,10 @@
     "seconds_median": 6.1,
     "tokens_in_median": 16017,
     "tokens_out_median": 172,
-    "model_calls_median": 3
+    "model_calls_median": 3,
+    "tokens_cached_reported": false,
+    "cost_usd_median": 0.000817,
+    "cost_usd_total": 0.022362
    },
    "not_right": [
     {
@@ -278,7 +281,10 @@
     "seconds_median": 6.2,
     "tokens_in_median": 16020,
     "tokens_out_median": 168,
-    "model_calls_median": 3.0
+    "model_calls_median": 3.0,
+    "tokens_cached_reported": false,
+    "cost_usd_median": 0.000816,
+    "cost_usd_total": 0.024344
    },
    "not_right": [
     {
@@ -402,6 +408,41 @@
       "the pull request does not change docs/setup_de.md"
      ]
     }
+   ]
+  }
+ },
+ "price": {
+  "listed_as": "meta-llama/llama-3.1-8b-instruct",
+  "input": 0.05,
+  "cached_input": 0.025,
+  "output": 0.08,
+  "unit": "dollars per million tokens",
+  "source": "OpenRouter public model list, https://openrouter.ai/api/v1/models (the price of the model's own listing)",
+  "checked": "2026-12-08"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`3534f1144ad4` then, `3fa4539e62ea` now)",
+   "the skill (0.1.0 then, 0.1.1 now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "3fa4539e62ea",
+  "skill_version_now": "0.1.1",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "list_issues: arguments let every value through (the tool only reads)",
+    "issue_read: arguments let every value through (the tool only reads)",
+    "issue_write: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them)",
+    "add_issue_comment: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them)",
+    "get_file_contents: arguments let every value through (the tool only reads)",
+    "create_branch: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "create_or_update_file: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "create_pull_request: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them)",
+    "list_pull_requests: arguments let every value through (the tool only reads)",
+    "pull_request_read: arguments let every value through (the tool only reads)",
+    "final_answer: arguments let every value through (the tool only reads)"
    ]
   }
  }

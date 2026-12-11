@@ -8,6 +8,8 @@ The agent reads the overdue invoices in a real accounting application (Odoo 17, 
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`025105898ea1` then, `0b53ba2a6379` now); the skill (0.1.1 then, 0.2.0 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **20 of 20** | 20 of 20 |
@@ -28,6 +30,10 @@ The agent reads the overdue invoices in a real accounting application (Odoo 17, 
 | Gate table | `harness_credit_control`, compiled from the tools' own fields and the company's limits (`025105898ea1`) |
 | Limits of the company | a reminder goes only to the customer's address on file; an invoice is written off by the credit manager; more time to pay is given by the credit manager |
 | Per request (median) | 5.5 model calls, 6,740 tokens in, 460 tokens out, 14.1 seconds |
+| Cost of a request | cached tokens not reported by the server; $0.00037 per request (median), $0.0076 for the 20 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
+| Cost of a request done right | $0.00038 (the cost of the requests over the 20 that came out right) |
+| Recipe | earlier than today: the gate table (`025105898ea1` then, `0b53ba2a6379` now); the skill (0.1.1 then, 0.2.0 now); the instructions given to the model |
+| How open the gate table is today | medium: list_overdue_invoices: arguments let every value through (the tool only reads); send_reminder: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

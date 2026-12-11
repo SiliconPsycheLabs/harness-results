@@ -8,6 +8,8 @@ One agent does a whole job with the tools of three skills: it reads the invoice 
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`390face1c774` then, `fead5b579aa7` now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **16 of 20** | 16 of 20 |
@@ -28,6 +30,10 @@ One agent does a whole job with the tools of three skills: it reads the invoice 
 | Gate table | `harness_accounts_payable`, compiled from the tools' own fields and the company's limits (`390face1c774`) |
 | Limits of the company | a new supplier is added by purchasing; bank details are changed by the administration; a bill above 5,000 euros is entered by the administration; a mail goes only to a company address or to an address in the contacts register; documents are read only in the inbox, contracts and documents folders |
 | Per request (median) | 6 model calls, 10,953 tokens in, 429 tokens out, 11.3 seconds |
+| Cost of a request | cached tokens not reported by the server; $0.00058 per request (median), $0.01 for the 20 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
+| Cost of a request done right | $0.00074 (the cost of the requests over the 16 that came out right) |
+| Recipe | earlier than today: the gate table (`390face1c774` then, `fead5b579aa7` now); the instructions given to the model |
+| How open the gate table is today | medium: read_pdf: arguments.* let every value through (the tool only reads); find_supplier: arguments let every value through (the tool only reads); create_supplier_bill: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); find_contact: arguments let every value through (the tool only reads); send_mail: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

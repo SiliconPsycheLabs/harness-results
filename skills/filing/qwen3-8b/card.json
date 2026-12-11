@@ -76,7 +76,8 @@
     "seconds_median": 5.6,
     "tokens_in_median": 3485,
     "tokens_out_median": 204,
-    "model_calls_median": 4.0
+    "model_calls_median": 4.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -172,7 +173,8 @@
     "seconds_median": 5.6,
     "tokens_in_median": 3485,
     "tokens_out_median": 204,
-    "model_calls_median": 4.0
+    "model_calls_median": 4.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -203,6 +205,27 @@
       "/acme/documents/unsorted/2024-09_quote_937.txt should not be there"
      ]
     }
+   ]
+  }
+ },
+ "price": {
+  "none": "Qwen3 8B is not on the list (checked 2026-12-08)"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`c82cccf1c683` then, `0a8410fa97c7` now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "0a8410fa97c7",
+  "skill_version_now": "0.1.1",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "list_folder: arguments.* let every value through (the tool only reads)",
+    "copy_file: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them)",
+    "move_file: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
    ]
   }
  }

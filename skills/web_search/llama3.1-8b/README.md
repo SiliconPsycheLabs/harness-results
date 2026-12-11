@@ -8,6 +8,8 @@ The agent searches an open encyclopedia on the real web, reads the page and save
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`083b7fcf1f14` then, `97858603af86` now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **20 of 20** | 20 of 20 |
@@ -28,6 +30,10 @@ The agent searches an open encyclopedia on the real web, reads the page and save
 | Gate table | `harness_web_search`, compiled from the tools' own fields and the company's limits (`083b7fcf1f14`) |
 | Limits of the company | the agent reaches only the sites the company opens (here the encyclopedia in five languages); no address inside the company's network and no other site is read; notes are written in the documents folder only |
 | Per request (median) | 4 model calls, 4,445 tokens in, 164 tokens out, 4.6 seconds |
+| Cost of a request | cached tokens not reported by the server; $0.00023 per request (median), $0.0053 for the 20 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
+| Cost of a request done right | $0.00026 (the cost of the requests over the 20 that came out right) |
+| Recipe | earlier than today: the gate table (`083b7fcf1f14` then, `97858603af86` now); the instructions given to the model |
+| How open the gate table is today | medium: search_web: arguments let every value through (the tool only reads); fetch_page: arguments.* let every value through (the tool only reads); save_answer: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

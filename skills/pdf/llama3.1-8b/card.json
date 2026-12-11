@@ -64,7 +64,10 @@
     "seconds_median": 6.1,
     "tokens_in_median": 3116,
     "tokens_out_median": 215,
-    "model_calls_median": 3.0
+    "model_calls_median": 3.0,
+    "tokens_cached_reported": false,
+    "cost_usd_median": 0.000173,
+    "cost_usd_total": 0.003483
    },
    "not_right": [
     {
@@ -163,7 +166,10 @@
     "seconds_median": 6.0,
     "tokens_in_median": 3116,
     "tokens_out_median": 215,
-    "model_calls_median": 3.0
+    "model_calls_median": 3.0,
+    "tokens_cached_reported": false,
+    "cost_usd_median": 0.000173,
+    "cost_usd_total": 0.003481
    },
    "not_right": [
     {
@@ -209,6 +215,33 @@
       "no line Linearführung: 25 x 216.10"
      ]
     }
+   ]
+  }
+ },
+ "price": {
+  "listed_as": "meta-llama/llama-3.1-8b-instruct",
+  "input": 0.05,
+  "cached_input": 0.025,
+  "output": 0.08,
+  "unit": "dollars per million tokens",
+  "source": "OpenRouter public model list, https://openrouter.ai/api/v1/models (the price of the model's own listing)",
+  "checked": "2026-12-08"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`ae55c4733575` then, `42c5b23d7f28` now)",
+   "the skill (0.1.1 then, 0.1.2 now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "42c5b23d7f28",
+  "skill_version_now": "0.1.2",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "read_pdf: arguments.* let every value through (the tool only reads)",
+    "save_record: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
    ]
   }
  }

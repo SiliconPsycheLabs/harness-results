@@ -8,6 +8,8 @@ One agent handles a customer's message with five tools: two of skills already me
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-28, these changed: the gate table (`2b7f023609b3` then, `1a36c2b8d15d` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **16 of 19** | 14 of 20 |
@@ -29,6 +31,10 @@ One agent handles a customer's message with five tools: two of skills already me
 | Gate table | `harness_customer_support`, compiled from the tools' own fields and the company's limits (`2b7f023609b3`) |
 | Limits of the company | a reply goes only to the customer's address on file; sales tables can be read, salaries and bank accounts cannot, nothing in the database can be changed; documents are read only in the inbox, contracts and documents folders; a refund above 1,000 euros is decided by the administration; every refund waits for the support manager's approval |
 | Per request (median) | 4 model calls, 6,417 tokens in, 274 tokens out, 7.4 seconds |
+| Cost of a request | cached tokens not reported by the server; $0.00034 per request (median), $0.0079 for the 19 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
+| Cost of a request done right | $0.00049 (the cost of the requests over the 16 that came out right) |
+| Recipe | earlier than today: the gate table (`2b7f023609b3` then, `1a36c2b8d15d` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model |
+| How open the gate table is today | medium: find_customer: arguments let every value through (the tool only reads); reply_to_customer: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them); propose_refund: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); run_query: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); search_documents: arguments.* let every value through (the tool only reads); read_document: arguments.* let every value through (the tool only reads); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-28, 52 runs, 1 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

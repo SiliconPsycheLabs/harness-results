@@ -8,6 +8,8 @@ The agent calls a real outside service (the European Central Bank's reference ra
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`14ca0db9eecb` then, `b15463d36aee` now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **20 of 20** | 20 of 20 |
@@ -28,6 +30,9 @@ The agent calls a real outside service (the European Central Bank's reference ra
 | Gate table | `harness_fx_rates`, compiled from the tools' own fields and the company's limits (`14ca0db9eecb`) |
 | Limits of the company | the agent calls only the service the company opens; nothing of the company is sent out; no address inside the company's network is called; records are written in the documents folder only |
 | Per request (median) | 3 model calls, 2,980 tokens in, 219 tokens out, 13.9 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: served on our own cards (Qwen3.8 Flash-Next with refusals removed, NVFP4); no public listing of this model |
+| Recipe | earlier than today: the gate table (`14ca0db9eecb` then, `b15463d36aee` now); the instructions given to the model |
+| How open the gate table is today | medium: http_get: arguments.* let every value through (the tool only reads); save_conversion: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

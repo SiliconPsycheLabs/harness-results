@@ -8,6 +8,8 @@ The agent has no interface made for programs here: it works in the accounting ap
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`252d2965b3b7` then, `e995b8e68555` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **19 of 20** | 19 of 20 |
@@ -28,6 +30,9 @@ The agent has no interface made for programs here: it works in the accounting ap
 | Gate table | `harness_browser`, compiled from the tools' own fields and the company's limits (`252d2965b3b7`) |
 | Limits of the company | the clerk opens a supplier of the register, changes its phone, website and address, and saves; the mail address is purchasing's; a supplier is deleted or archived by purchasing; every other button and field of the page is closed |
 | Per request (median) | 6 model calls, 6,819 tokens in, 209 tokens out, 53.9 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: Qwen3 8B is not on the list (checked 2026-12-08) |
+| Recipe | earlier than today: the gate table (`252d2965b3b7` then, `e995b8e68555` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model |
+| How open the gate table is today | medium: look: arguments let every value through (the tool only reads); click: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); type_text: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

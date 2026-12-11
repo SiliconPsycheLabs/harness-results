@@ -8,6 +8,8 @@ One agent does a whole job with the tools of four skills: it writes one query on
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`4bcb2a5f37e2` then, `a0b49d65653c` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **20 of 20** | 20 of 20 |
@@ -28,6 +30,9 @@ One agent does a whole job with the tools of four skills: it writes one query on
 | Gate table | `harness_sales_report`, compiled from the tools' own fields and the company's limits (`4bcb2a5f37e2`) |
 | Limits of the company | sales tables can be read, salaries and bank accounts cannot, nothing in the database can be changed; a file is saved only in the documents folder; a mail goes only to a company address or to an address in the contacts register; an attachment comes only from the documents folder |
 | Per request (median) | 5 model calls, 8,436 tokens in, 380 tokens out, 27.2 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: served on our own cards (Qwen3.8 Flash-Next with refusals removed, NVFP4); no public listing of this model |
+| Recipe | earlier than today: the gate table (`4bcb2a5f37e2` then, `a0b49d65653c` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model |
+| How open the gate table is today | medium: run_query: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); write_xlsx: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); find_person: arguments let every value through (the tool only reads); send_mail: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

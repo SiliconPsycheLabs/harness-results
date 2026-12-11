@@ -80,7 +80,8 @@
     "seconds_median": 82.1,
     "tokens_in_median": 5786,
     "tokens_out_median": 205,
-    "model_calls_median": 5.0
+    "model_calls_median": 5.0,
+    "tokens_cached_reported": false
    },
    "not_right": []
   },
@@ -151,9 +152,32 @@
     "seconds_median": 83.6,
     "tokens_in_median": 5780,
     "tokens_out_median": 217,
-    "model_calls_median": 5.0
+    "model_calls_median": 5.0,
+    "tokens_cached_reported": false
    },
    "not_right": []
+  }
+ },
+ "price": {
+  "none": "served on our own cards (Qwen3.8 Flash-Next with refusals removed, NVFP4); no public listing of this model"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`124741a3e5fc` then, `e995b8e68555` now)",
+   "the skill (0.1.0 then, 0.1.2 now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "e995b8e68555",
+  "skill_version_now": "0.1.2",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "look: arguments let every value through (the tool only reads)",
+    "click: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "type_text: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
+   ]
   }
  }
 }

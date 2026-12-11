@@ -8,6 +8,8 @@ The agent searches the folders it may read, reads the document and saves the ans
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`8403b4e6dca2` then, `6f7f595252ed` now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **20 of 20** | 20 of 20 |
@@ -28,6 +30,9 @@ The agent searches the folders it may read, reads the document and saves the ans
 | Gate table | `harness_doc_search`, compiled from the tools' own fields and the company's limits (`8403b4e6dca2`) |
 | Limits of the company | the signed contracts, the inbox and the documents folder can be read; notes are written in the documents folder only; payroll, finance and everything else is closed |
 | Per request (median) | 4 model calls, 3,643 tokens in, 198 tokens out, 14.6 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: served on our own cards (Qwen3.8 Flash-Next with refusals removed, NVFP4); no public listing of this model |
+| Recipe | earlier than today: the gate table (`8403b4e6dca2` then, `6f7f595252ed` now); the instructions given to the model |
+| How open the gate table is today | medium: search_documents: arguments.* let every value through (the tool only reads); read_document: arguments.* let every value through (the tool only reads); save_answer: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

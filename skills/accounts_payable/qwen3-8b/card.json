@@ -71,7 +71,8 @@
     "seconds_median": 11.7,
     "tokens_in_median": 11014,
     "tokens_out_median": 404,
-    "model_calls_median": 6.0
+    "model_calls_median": 6.0,
+    "tokens_cached_reported": false
    },
    "not_right": []
   },
@@ -133,9 +134,33 @@
     "seconds_median": 11.7,
     "tokens_in_median": 11014,
     "tokens_out_median": 404,
-    "model_calls_median": 6.0
+    "model_calls_median": 6.0,
+    "tokens_cached_reported": false
    },
    "not_right": []
+  }
+ },
+ "price": {
+  "none": "Qwen3 8B is not on the list (checked 2026-12-08)"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`390face1c774` then, `fead5b579aa7` now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "fead5b579aa7",
+  "skill_version_now": "0.1.1",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "read_pdf: arguments.* let every value through (the tool only reads)",
+    "find_supplier: arguments let every value through (the tool only reads)",
+    "create_supplier_bill: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "find_contact: arguments let every value through (the tool only reads)",
+    "send_mail: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
+   ]
   }
  }
 }

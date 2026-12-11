@@ -8,6 +8,8 @@ The agent works in a real Linear workspace through Linear's own MCP server, with
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-30, these changed: the gate table (`c2736345e869` then, `c14c2128aa7c` now); the skill (0.1.2 then, 0.1.3 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **1 of 20** | 2 of 20 |
@@ -26,8 +28,11 @@ The agent works in a real Linear workspace through Linear's own MCP server, with
 | Harness | 0.3.1 |
 | Skill | linear 0.1.2 |
 | Gate table | `harness_linear`, compiled from the tools' own fields and the company's limits (`c2736345e869`) |
-| Limits of the company | deletes an attachment, a comment or a project or initiative update: closed in the tables we ship, opened by the owner; retires a label that every team's issues or projects share: closed in the tables we ship, opened by the owner; shares an issue with a person, or takes the sharing away, which changes who can see it: closed in the tables we ship, opened by the owner |
+| Limits of the company | deletes an attachment, a comment, a project or initiative update, or an item of a home page: closed in the tables we ship, opened by the owner; retires a label that every team's issues or projects share: closed in the tables we ship, opened by the owner; shares an issue or a document with a person, or takes the sharing away, which changes who can see it: closed in the tables we ship, opened by the owner |
 | Per request (median) | 2 model calls, 15,293 tokens in, 157 tokens out, 5.9 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: Granite 3.3 8B is not on the list (checked 2026-12-08) |
+| Recipe | earlier than today: the gate table (`c2736345e869` then, `c14c2128aa7c` now); the skill (0.1.2 then, 0.1.3 now); the instructions given to the model |
+| How open the gate table is today | medium: list_teams: arguments let every value through (the tool only reads); list_issues: arguments let every value through (the tool only reads); get_issue: arguments let every value through (the tool only reads); save_issue: arguments let every value through (only its 1 CEL condition(s), not read here, may narrow them); list_issue_statuses: arguments let every value through (the tool only reads); list_issue_labels: arguments let every value through (the tool only reads); list_comments: arguments let every value through (the tool only reads); save_comment: arguments let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-30, 54 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

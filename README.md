@@ -137,6 +137,8 @@ Each skill is one thing an office needs done. Its page gives the whole recipe (m
 
 Everything here is written by a script from the runs; nothing is edited by hand. Companies, people, orders and amounts are invented.
 
+A count belongs to the recipe that earned it: 95 of the 95 counts above were measured on an earlier gate table, skill or set of instructions than today's, and each model's page says what changed.
+
 ## In plain words
 
 This is a shop window of agents doing office work. For each job and each model you can open what was asked, what came out, how long it took, and how many times the agent was stopped from doing something it should not.

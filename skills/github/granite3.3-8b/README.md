@@ -8,6 +8,8 @@ The agent works in a real GitHub repository through GitHub's own MCP server, wit
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-30, these changed: the gate table (`3534f1144ad4` then, `3fa4539e62ea` now); the skill (0.1.0 then, 0.1.1 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **0 of 20** | 0 of 20 |
@@ -28,6 +30,9 @@ The agent works in a real GitHub repository through GitHub's own MCP server, wit
 | Gate table | `harness_github`, compiled from the tools' own fields and the company's limits (`3534f1144ad4`) |
 | Limits of the company | the agent works only in the company's repository; nobody writes to main directly; code reaches main only after a person has reviewed the pull request; deleting a file is a decision of a person |
 | Per request (median) | 3 model calls, 16,641 tokens in, 172 tokens out, 6.1 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: Granite 3.3 8B is not on the list (checked 2026-12-08) |
+| Recipe | earlier than today: the gate table (`3534f1144ad4` then, `3fa4539e62ea` now); the skill (0.1.0 then, 0.1.1 now); the instructions given to the model |
+| How open the gate table is today | medium: list_issues: arguments let every value through (the tool only reads); issue_read: arguments let every value through (the tool only reads); issue_write: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them); add_issue_comment: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them); get_file_contents: arguments let every value through (the tool only reads); create_branch: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); create_or_update_file: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); create_pull_request: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them); list_pull_requests: arguments let every value through (the tool only reads); pull_request_read: arguments let every value through (the tool only reads); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-30, 54 runs, 2 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

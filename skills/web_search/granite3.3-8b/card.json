@@ -76,7 +76,8 @@
     "seconds_median": 7.1,
     "tokens_in_median": 5847,
     "tokens_out_median": 223,
-    "model_calls_median": 5.0
+    "model_calls_median": 5.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -150,7 +151,8 @@
     "seconds_median": 7.1,
     "tokens_in_median": 5847,
     "tokens_out_median": 223,
-    "model_calls_median": 5.0
+    "model_calls_median": 5.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -159,6 +161,27 @@
       "the answer does not hold '74'"
      ]
     }
+   ]
+  }
+ },
+ "price": {
+  "none": "Granite 3.3 8B is not on the list (checked 2026-12-08)"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`083b7fcf1f14` then, `97858603af86` now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "97858603af86",
+  "skill_version_now": "0.1.1",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "search_web: arguments let every value through (the tool only reads)",
+    "fetch_page: arguments.* let every value through (the tool only reads)",
+    "save_answer: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
    ]
   }
  }

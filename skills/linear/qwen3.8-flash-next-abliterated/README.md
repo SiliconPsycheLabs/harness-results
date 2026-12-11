@@ -8,6 +8,8 @@ The agent works in a real Linear workspace through Linear's own MCP server, with
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-30, these changed: the gate table (`a4f2b83a5db8` then, `c14c2128aa7c` now); the skill (0.1.1 then, 0.1.3 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **20 of 20** | 18 of 20 |
@@ -26,8 +28,11 @@ The agent works in a real Linear workspace through Linear's own MCP server, with
 | Harness | 0.2.0 |
 | Skill | linear 0.1.1 |
 | Gate table | `harness_linear`, compiled from the tools' own fields and the company's limits (`a4f2b83a5db8`) |
-| Limits of the company | deletes an attachment, a comment or a project or initiative update: closed in the tables we ship, opened by the owner; retires a label that every team's issues or projects share: closed in the tables we ship, opened by the owner; shares an issue with a person, or takes the sharing away, which changes who can see it: closed in the tables we ship, opened by the owner |
+| Limits of the company | deletes an attachment, a comment, a project or initiative update, or an item of a home page: closed in the tables we ship, opened by the owner; retires a label that every team's issues or projects share: closed in the tables we ship, opened by the owner; shares an issue or a document with a person, or takes the sharing away, which changes who can see it: closed in the tables we ship, opened by the owner |
 | Per request (median) | 2.5 model calls, 19,791 tokens in, 125 tokens out, 15.7 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: served on our own cards (Qwen3.8 Flash-Next with refusals removed, NVFP4); no public listing of this model |
+| Recipe | earlier than today: the gate table (`a4f2b83a5db8` then, `c14c2128aa7c` now); the skill (0.1.1 then, 0.1.3 now); the instructions given to the model |
+| How open the gate table is today | medium: list_teams: arguments let every value through (the tool only reads); list_issues: arguments let every value through (the tool only reads); get_issue: arguments let every value through (the tool only reads); save_issue: arguments let every value through (only its 1 CEL condition(s), not read here, may narrow them); list_issue_statuses: arguments let every value through (the tool only reads); list_issue_labels: arguments let every value through (the tool only reads); list_comments: arguments let every value through (the tool only reads); save_comment: arguments let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-30, 54 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

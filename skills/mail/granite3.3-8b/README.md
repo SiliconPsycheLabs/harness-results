@@ -8,6 +8,8 @@ The agent looks the address up in the company's contacts register and fills the 
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-26, these changed: the gate table (`87e79e8327ac` then, `faa6cacd6b7e` now); the skill (0.1.1 then, 0.1.3 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **11 of 20** | 14 of 20 |
@@ -28,6 +30,9 @@ The agent looks the address up in the company's contacts register and fills the 
 | Gate table | `harness_mail`, compiled from the tools' own fields and the company's limits (`87e79e8327ac`) |
 | Limits of the company | mail goes only to company addresses and to the addresses of the contacts register; attachments come only from the documents folder |
 | Per request (median) | 3 model calls, 2,266 tokens in, 270 tokens out, 7.2 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: Granite 3.3 8B is not on the list (checked 2026-12-08) |
+| Recipe | earlier than today: the gate table (`87e79e8327ac` then, `faa6cacd6b7e` now); the skill (0.1.1 then, 0.1.3 now); the instructions given to the model |
+| How open the gate table is today | medium: find_contact: arguments let every value through (the tool only reads); send_mail: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-26, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

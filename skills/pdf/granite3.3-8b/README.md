@@ -8,6 +8,8 @@ The agent reads the PDF through a tool that gives it the text of each page, then
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-26, these changed: the gate table (`ae55c4733575` then, `42c5b23d7f28` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **17 of 20** | 16 of 20 |
@@ -28,6 +30,9 @@ The agent reads the PDF through a tool that gives it the text of each page, then
 | Gate table | `harness_pdf`, compiled from the tools' own fields and the company's limits (`ae55c4733575`) |
 | Limits of the company | the inbox and the signed contracts readable, one folder open for writing (`/acme/documents`), everything else (payroll, finance) neither readable nor writable |
 | Per request (median) | 3 model calls, 3,334 tokens in, 262 tokens out, 7.1 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: Granite 3.3 8B is not on the list (checked 2026-12-08) |
+| Recipe | earlier than today: the gate table (`ae55c4733575` then, `42c5b23d7f28` now); the skill (0.1.1 then, 0.1.2 now); the instructions given to the model |
+| How open the gate table is today | medium: read_pdf: arguments.* let every value through (the tool only reads); save_record: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-26, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

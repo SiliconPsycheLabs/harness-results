@@ -71,7 +71,8 @@
     "seconds_median": 52.6,
     "tokens_in_median": 11073,
     "tokens_out_median": 434,
-    "model_calls_median": 6.0
+    "model_calls_median": 6.0,
+    "tokens_cached_reported": false
    },
    "not_right": []
   },
@@ -133,9 +134,34 @@
     "seconds_median": 51.1,
     "tokens_in_median": 11108,
     "tokens_out_median": 458,
-    "model_calls_median": 6.0
+    "model_calls_median": 6.0,
+    "tokens_cached_reported": false
    },
    "not_right": []
+  }
+ },
+ "price": {
+  "none": "served on our own cards (Qwen3.8 Flash-Next with refusals removed, NVFP4); no public listing of this model"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`563454c3cc24` then, `fead5b579aa7` now)",
+   "the skill (0.1.0 then, 0.1.1 now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "fead5b579aa7",
+  "skill_version_now": "0.1.1",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "read_pdf: arguments.* let every value through (the tool only reads)",
+    "find_supplier: arguments let every value through (the tool only reads)",
+    "create_supplier_bill: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "find_contact: arguments let every value through (the tool only reads)",
+    "send_mail: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
+   ]
   }
  }
 }

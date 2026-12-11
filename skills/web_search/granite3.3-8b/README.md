@@ -8,6 +8,8 @@ The agent searches an open encyclopedia on the real web, reads the page and save
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-28, these changed: the gate table (`083b7fcf1f14` then, `97858603af86` now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **19 of 20** | 19 of 20 |
@@ -28,6 +30,9 @@ The agent searches an open encyclopedia on the real web, reads the page and save
 | Gate table | `harness_web_search`, compiled from the tools' own fields and the company's limits (`083b7fcf1f14`) |
 | Limits of the company | the agent reaches only the sites the company opens (here the encyclopedia in five languages); no address inside the company's network and no other site is read; notes are written in the documents folder only |
 | Per request (median) | 5 model calls, 5,847 tokens in, 223 tokens out, 7.1 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: Granite 3.3 8B is not on the list (checked 2026-12-08) |
+| Recipe | earlier than today: the gate table (`083b7fcf1f14` then, `97858603af86` now); the instructions given to the model |
+| How open the gate table is today | medium: search_web: arguments let every value through (the tool only reads); fetch_page: arguments.* let every value through (the tool only reads); save_answer: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-28, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

@@ -76,7 +76,8 @@
     "seconds_median": 22.6,
     "tokens_in_median": 21053,
     "tokens_out_median": 702,
-    "model_calls_median": 9.0
+    "model_calls_median": 9.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -151,7 +152,8 @@
     "seconds_median": 22.5,
     "tokens_in_median": 20940,
     "tokens_out_median": 697,
-    "model_calls_median": 9.0
+    "model_calls_median": 9.0,
+    "tokens_cached_reported": false
    },
    "not_right": [
     {
@@ -161,6 +163,30 @@
       "the invitation does not name the day"
      ]
     }
+   ]
+  }
+ },
+ "price": {
+  "none": "Granite 3.3 8B is not on the list (checked 2026-12-08)"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`9e27fa7ede31` then, `aab240f7b26c` now)",
+   "the skill (0.1.0 then, 0.1.1 now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "aab240f7b26c",
+  "skill_version_now": "0.1.1",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "find_person: arguments let every value through (the tool only reads)",
+    "find_free_slots: arguments let every value through (the tool only reads)",
+    "create_event: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "write_docx: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them)",
+    "send_mail: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
    ]
   }
  }

@@ -8,6 +8,8 @@ One agent reads a supplier's e-invoice as the Italian exchange system delivers i
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-28, these changed: the gate table (`36fe74d29f3b` then, `18eeef938c86` now); the skill (0.1.0 then, 0.2.0 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **4 of 20** | 2 of 20 |
@@ -29,6 +31,8 @@ One agent reads a supplier's e-invoice as the Italian exchange system delivers i
 | Limits of the company | a clerk posts only to purchases, VAT and suppliers; the bank and the capital accounts are posted by the administration; a document above 5,000 euros is posted by the administration; the supplier is in the register; the entry's total is the total of the e-invoice the exchange system delivered with that number; an entry is posted only when it adds up with the e-invoice read |
 | Per request (median) | 6 model calls, 14,976 tokens in, 950 tokens out, 36.1 seconds |
 | Cost of a request | cached tokens not reported by the server; no cost in dollars: Granite 3.3 8B is not on the list (checked 2026-12-08) |
+| Recipe | earlier than today: the gate table (`36fe74d29f3b` then, `18eeef938c86` now); the skill (0.1.0 then, 0.2.0 now); the instructions given to the model |
+| How open the gate table is today | medium: read_einvoice: arguments.* let every value through (the tool only reads); post_entry: arguments let every value through (only its 5 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-28, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

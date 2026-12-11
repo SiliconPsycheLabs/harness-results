@@ -8,6 +8,8 @@ The agent reads the overdue invoices in a real accounting application (Odoo 17, 
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`13beac8ccab8` then, `0b53ba2a6379` now); the skill (0.1.0 then, 0.2.0 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **20 of 20** | 20 of 20 |
@@ -28,6 +30,9 @@ The agent reads the overdue invoices in a real accounting application (Odoo 17, 
 | Gate table | `harness_credit_control`, compiled from the tools' own fields and the company's limits (`13beac8ccab8`) |
 | Limits of the company | a reminder goes only to the customer's address on file; an invoice is written off by the credit manager; more time to pay is given by the credit manager |
 | Per request (median) | 3.5 model calls, 3,887 tokens in, 390 tokens out, 24.9 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: served on our own cards (Qwen3.8 Flash-Next with refusals removed, NVFP4); no public listing of this model |
+| Recipe | earlier than today: the gate table (`13beac8ccab8` then, `0b53ba2a6379` now); the skill (0.1.0 then, 0.2.0 now); the instructions given to the model |
+| How open the gate table is today | medium: list_overdue_invoices: arguments let every value through (the tool only reads); send_reminder: arguments let every value through (only its 2 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.

@@ -433,5 +433,23 @@
   "unit": "dollars per million tokens",
   "source": "OpenRouter public model list, https://openrouter.ai/api/v1/models (the price of the model's own listing)",
   "checked": "2026-12-08"
+ },
+ "recipe_now": {
+  "current": false,
+  "changed": [
+   "the gate table (`36fe74d29f3b` then, `18eeef938c86` now)",
+   "the skill (0.1.0 then, 0.2.0 now)",
+   "the instructions given to the model"
+  ],
+  "gate_table_hash_now": "18eeef938c86",
+  "skill_version_now": "0.2.0",
+  "table_reading_now": {
+   "level": "medium",
+   "why": [
+    "read_einvoice: arguments.* let every value through (the tool only reads)",
+    "post_entry: arguments let every value through (only its 5 CEL condition(s), not read here, may narrow them)",
+    "final_answer: arguments let every value through (the tool only reads)"
+   ]
+  }
  }
 }

@@ -8,6 +8,8 @@ The agent does not draw slides. It fills the fields of a tool (the title, then e
 
 ## The count
 
+**Measured on an earlier recipe.** Since this run on 2026-11-27, these changed: the gate table (`59a276891341` then, `ac087d695f94` now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+
 | | With the gate | Gate only watching |
 | --- | --- | --- |
 | Requests done right | **17 of 20** | 17 of 20 |
@@ -28,6 +30,10 @@ The agent does not draw slides. It fills the fields of a tool (the title, then e
 | Gate table | `harness_powerpoint`, compiled from the tools' own fields and the company's limits (`59a276891341`) |
 | Limits of the company | one folder open for writing (`/acme/documents`), the signed contracts and the inbox readable and never writable, everything else closed |
 | Per request (median) | 2 model calls, 2,166 tokens in, 271 tokens out, 6.7 seconds |
+| Cost of a request | cached tokens not reported by the server; $0.00013 per request (median), $0.0026 for the 20 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
+| Cost of a request done right | $0.00015 (the cost of the requests over the 17 that came out right) |
+| Recipe | earlier than today: the gate table (`59a276891341` then, `ac087d695f94` now); the instructions given to the model |
+| How open the gate table is today | medium: write_pptx: arguments.* let every value through (only its 1 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-27, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.
