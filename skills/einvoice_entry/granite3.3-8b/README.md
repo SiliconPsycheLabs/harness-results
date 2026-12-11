@@ -4,7 +4,7 @@ An Italian e-invoice to the books: read the supplier's e-invoice (the XML of the
 
 [The skill and the other models](../)
 
-One agent reads a supplier's e-invoice as the Italian exchange system delivers it (the XML) and posts one entry to the journal, with the VAT as the document and the company's policy give it. The gate decides the entry before it is posted (the accounts a clerk may use, the amount a clerk may post, the suppliers of the register), and fixed checks then compare it with the document read: debits equal credits, the VAT of every rate as the document's summary, the reverse charge added, the total, the date and the number as printed.
+One agent reads a supplier's e-invoice as the Italian exchange system delivers it (the XML) and posts one entry to the journal, with the VAT as the document and the company's policy give it. The gate decides the entry before it is posted (the accounts a clerk may use, the amount a clerk may post, the suppliers of the register, the total of the document the exchange system delivered), and fixed checks then compare it with the document read: debits equal credits, the VAT of every rate as the document's summary, the reverse charge added, the total, the date and the number as printed.
 
 ## The count
 
@@ -26,8 +26,9 @@ One agent reads a supplier's e-invoice as the Italian exchange system delivers i
 | Harness | 0.2.0 |
 | Skill | einvoice_entry 0.1.0 |
 | Gate table | `harness_einvoice_entry`, compiled from the tools' own fields and the company's limits (`36fe74d29f3b`) |
-| Limits of the company | a clerk posts only to purchases, VAT and suppliers; the bank and the capital accounts are posted by the administration; a document above 5,000 euros is posted by the administration; the supplier is in the register; an entry is posted only when it adds up with the e-invoice read |
+| Limits of the company | a clerk posts only to purchases, VAT and suppliers; the bank and the capital accounts are posted by the administration; a document above 5,000 euros is posted by the administration; the supplier is in the register; the entry's total is the total of the e-invoice the exchange system delivered with that number; an entry is posted only when it adds up with the e-invoice read |
 | Per request (median) | 6 model calls, 14,976 tokens in, 950 tokens out, 36.1 seconds |
+| Cost of a request | cached tokens not reported by the server; no cost in dollars: Granite 3.3 8B is not on the list (checked 2026-12-08) |
 | Run | 2026-11-28, 52 runs, 0 ended on an error |
 
 The seconds were measured on a machine that was doing other work at the same time.
