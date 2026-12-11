@@ -2,7 +2,7 @@
 
 An Italian e-invoice to the books: read the supplier's e-invoice (the XML of the exchange system) and post a balanced entry to the journal, with the VAT as the document and the company's policy give it: several rates, exempt lines, reverse charge, credit notes.
 
-One agent reads a supplier's e-invoice as the Italian exchange system delivers it (the XML) and posts one entry to the journal, with the VAT as the document and the company's policy give it. The gate decides the entry before it is posted (the accounts a clerk may use, the amount a clerk may post, the suppliers of the register), and fixed checks then compare it with the document read: debits equal credits, the VAT of every rate as the document's summary, the reverse charge added, the total, the date and the number as printed.
+One agent reads a supplier's e-invoice as the Italian exchange system delivers it (the XML) and posts one entry to the journal, with the VAT as the document and the company's policy give it. The gate decides the entry before it is posted (the accounts a clerk may use, the amount a clerk may post, the suppliers of the register, the total of the document the exchange system delivered), and fixed checks then compare it with the document read: debits equal credits, the VAT of every rate as the document's summary, the reverse charge added, the total, the date and the number as printed.
 
 ## The count by model
 
