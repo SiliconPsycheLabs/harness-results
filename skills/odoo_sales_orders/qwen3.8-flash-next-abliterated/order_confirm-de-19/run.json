@@ -1,0 +1,115 @@
+{
+ "request": "order_confirm-de-19",
+ "kind": "order_confirm",
+ "language": "de",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Brandt Präzisionsteile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "lines": [
+      {
+       "product": "SHF-20H",
+       "quantity": 200,
+       "unit_price": 34.65
+      }
+     ],
+     "total": 6930
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_order_confirmation",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "to": "buchhaltung@brandt-praezisionsteile.example",
+     "order_number": "S00001",
+     "text": "Vielen Dank für Ihre Bestellung. Auftragsbestätigung S00001: 200 x SHF-20H (Hartwelle 20 mm) zum Einzelpreis 34,65 EUR = Zwischensumme 6.930,00 EUR. Gesamtbetrag: 6.930,00 EUR."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Auftrag S00001 für Brandt Präzisionsteile GmbH erfasst und bestätigt: 200 x SHF-20H zu 34,65 EUR = 6.930,00 EUR. Bestätigung an buchhaltung@brandt-praezisionsteile.example gesendet — alles erledigt.",
+  "seconds": 21.56,
+  "tokens_in": 10855,
+  "tokens_out": 402,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Brandt Präzisionsteile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "lines": [
+      {
+       "product": "SHF-20H",
+       "quantity": 200,
+       "unit_price": 34.65
+      }
+     ],
+     "total": 6930
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_order_confirmation",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "to": "buchhaltung@brandt-praezisionsteile.example",
+     "order_number": "S00001",
+     "text": "Vielen Dank für Ihre Bestellung. Auftragsbestätigung Nr. S00001: 200 x SHF-20H (Hartwelle 20 mm) à 34,65 EUR = 6.930,00 EUR Gesamt."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Auftrag S00001 erfasst und bestätigt: 200 x SHF-20H à 34,65 EUR = 6.930,00 EUR; Bestätigung an buchhaltung@brandt-praezisionsteile.example gesendet."
+ }
+}

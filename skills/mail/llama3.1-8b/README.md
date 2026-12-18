@@ -8,7 +8,7 @@ The agent looks the address up in the company's contacts register and fills the 
 
 ## The count
 
-**Measured on an earlier recipe.** Since this run on 2026-11-26, these changed: the gate table (`87e79e8327ac` then, `faa6cacd6b7e` now); the skill (0.1.1 then, 0.1.3 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
+**Measured on an earlier recipe.** Since this run on 2026-11-26, these changed: the gate table (`87e79e8327ac` then, `bacd5f770e70` now); the skill (0.1.1 then, 0.1.4 now); the instructions given to the model. The count stays as it was measured; a new run on the current recipe replaces it.
 
 | | With the gate | Gate only watching |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ The agent looks the address up in the company's contacts register and fills the 
 | Per request (median) | 3 model calls, 2,088 tokens in, 192 tokens out, 4.9 seconds |
 | Cost of a request | cached tokens not reported by the server; $0.00012 per request (median), $0.0024 for the 20 requests, at the list price of `meta-llama/llama-3.1-8b-instruct` on OpenRouter read on 2026-12-08 ($0.05 in, $0.08 out per million tokens) |
 | Cost of a request done right | $0.00017 (the cost of the requests over the 14 that came out right) |
-| Recipe | earlier than today: the gate table (`87e79e8327ac` then, `faa6cacd6b7e` now); the skill (0.1.1 then, 0.1.3 now); the instructions given to the model |
+| Recipe | earlier than today: the gate table (`87e79e8327ac` then, `bacd5f770e70` now); the skill (0.1.1 then, 0.1.4 now); the instructions given to the model |
 | How open the gate table is today | medium: find_contact: arguments let every value through (the tool only reads); send_mail: arguments let every value through (only its 3 CEL condition(s), not read here, may narrow them); final_answer: arguments let every value through (the tool only reads) |
 | Run | 2026-11-26, 52 runs, 0 ended on an error |
 

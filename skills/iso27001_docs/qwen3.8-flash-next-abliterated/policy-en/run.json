@@ -1,0 +1,226 @@
+{
+ "request": "policy-en",
+ "kind": "policy",
+ "language": "en",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "query": "company profile",
+     "folder": "/acme/isms"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/information_security_policy.docx",
+     "title": "Information Security Policy",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Purpose"
+      },
+      {
+       "type": "paragraph",
+       "text": "This information security policy is issued by Acme Components S.r.l. and defines the direction and support of top management for the information security management system (ISMS) established in accordance with ISO/IEC 27001:2022."
+      },
+      {
+       "type": "paragraph",
+       "text": "The ISMS covers the design, manufacture and distribution of precision mechanical components (bearings and fasteners), including purchasing, order handling and invoicing, supported by the ERP system and the customer portal, across the following sites: Headquarters and plant: Via Industria 24, 20871 Vimercate MB, Italy; Warehouse: Via Torino 112, 10040 Leini TO, Italy; Sales office: Viale del Lavoro 8, 37135 Verona VR, Italy. The scope includes 86 employees in the scope."
+      },
+      {
+       "type": "paragraph",
+       "text": "The policy provides the framework for setting information security objectives and for determining the requirements and measures needed to protect the confidentiality, integrity and availability of the company's information, including the assets listed in the asset register such as the ERP system, the customer portal, the product design files (CAD), customer and supplier master data, payroll and personnel records, the accounting books, employee laptops and the production network."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Commitment"
+      },
+      {
+       "type": "paragraph",
+       "text": "Top management, through Anna Keller, Managing Director, commits to establishing, implementing, maintaining and continually improving the ISMS in line with ISO/IEC 27001:2022, and to making the information security policy and information security objectives available to all interested parties."
+      },
+      {
+       "type": "paragraph",
+       "text": "Top management commits to assigning the roles and responsibilities of the ISMS, in particular to Lucia Marin as Information Security Manager (ISMS owner), and to the other roles of the organisation chart: Tom Reyes as IT Manager, Helen Marsh as HR Manager, Paolo Ferri as Purchasing Manager, Owen Blake as Operations Manager, Ruth Sawyer as Finance Manager and Neil Carver as Data Protection Officer."
+      },
+      {
+       "type": "paragraph",
+       "text": "Top management commits to providing the resources needed for the ISMS, to protecting the information handled by the suppliers that handle the company's information — Northwind Bearings Ltd (raw bearings and steel components), Cloudline Hosting S.r.l. (hosting of the ERP system), PayrollPlus S.p.A. (outsourced payroll processing) and Vigilanza Lombarda S.r.l. (physical security of the headquarters) — and to reviewing the policy at planned intervals and whenever significant changes occur."
+      },
+      {
+       "type": "paragraph",
+       "text": "Top management commits to a risk-based approach: risk is scored on a 5 by 5 scale (likelihood times impact); the ISMS owner may accept a residual risk of level 8 or lower, and a residual risk from level 9 to 25 is not accepted without the written approval of the Managing Director."
+      },
+      {
+       "type": "paragraph",
+       "text": "Breaches of this policy and of the associated rules may lead to disciplinary action, in accordance with applicable legislation and the company's procedures."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Objectives"
+      },
+      {
+       "type": "paragraph",
+       "text": "The information security objectives are defined at the relevant functions and levels, are measurable, monitored, communicated and updated as appropriate, and are consistent with this policy. They address the results that the ISMS must achieve to reduce identified risks to the accepted level and to meet legal, regulatory and contractual requirements."
+      },
+      {
+       "type": "paragraph",
+       "text": "The objectives are owned by the person responsible for each area: Information security management: Lucia Marin; IT operations: Tom Reyes; Human resources: Helen Marsh; Purchasing and suppliers: Paolo Ferri; Operations and production: Owen Blake; Finance and accounting: Ruth Sawyer; Data protection and compliance: Neil Carver; Top management: Anna Keller."
+      },
+      {
+       "type": "paragraph",
+       "text": "The objectives are reviewed in the management review, together with the results of the internal audit programme, incidents and nonconformities, so that the ISMS remains suitable, adequate and effective."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Approval"
+      },
+      {
+       "type": "paragraph",
+       "text": "This information security policy is approved by top management and enters into force on the date of the signature below. It is reviewed at planned intervals and upon significant changes, and a controlled copy is made available to all personnel and to relevant interested parties."
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Anna Keller",
+        "Managing Director",
+        "Acme Components S.r.l."
+       ]
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/information_security_policy.docx",
+  "seconds": 55.98,
+  "tokens_in": 9924,
+  "tokens_out": 1180,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "query": "company profile",
+     "folder": "/acme/isms"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/information_security_policy.docx",
+     "title": "Information Security Policy",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Purpose"
+      },
+      {
+       "type": "paragraph",
+       "text": "This Information Security Policy is issued by Acme Components S.r.l. under clause 5.2 of ISO/IEC 27001:2022. It sets the direction of the information security management system (ISMS) of Acme Components S.r.l., whose scope is the design, manufacture and distribution of precision mechanical components (bearings and fasteners), including purchasing, order handling and invoicing, supported by the ERP system and the customer portal."
+      },
+      {
+       "type": "paragraph",
+       "text": "The policy applies to the whole headcount of 86 employees in the scope and to the three sites of the company: the headquarters and plant at Via Industria 24, 20871 Vimercate MB, Italy; the warehouse at Via Torino 112, 10040 Leini TO, Italy; and the sales office at Viale del Lavoro 8, 37135 Verona VR, Italy. It also applies to the suppliers that handle the company's information: Northwind Bearings Ltd, Cloudline Hosting S.r.l., PayrollPlus S.p.A. and Vigilanza Lombarda S.r.l."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Commitment"
+      },
+      {
+       "type": "paragraph",
+       "text": "Top management of Acme Components S.r.l. is committed to establishing, implementing, maintaining and continually improving the ISMS in accordance with ISO/IEC 27001:2022, and to making available the resources needed for it. The company is committed to protecting the confidentiality, integrity and availability of the information it holds, in line with the fulfilment of applicable legal, regulatory and contractual requirements and with the interest of interested parties."
+      },
+      {
+       "type": "paragraph",
+       "text": "Top management is committed to the continual improvement of the ISMS and to supporting the other roles concerned in demonstrating its effectiveness. The ISMS owner, Lucia Marin, Information Security Manager, is accountable for the ISMS and for reporting on its performance to top management. Risk decisions follow the risk appetite of the company: risk is scored on a 5 by 5 scale (likelihood times impact); the ISMS owner may accept a residual risk of level 8 or lower, and a residual risk from level 9 to 25 is not accepted without the written approval of the Managing Director."
+      },
+      {
+       "type": "paragraph",
+       "text": "Every employee, contractor and supplier that handles the company's information is required to comply with this policy and with the ISMS rules that derive from it. Breaches are handled through the disciplinary process of the company."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Objectives"
+      },
+      {
+       "type": "paragraph",
+       "text": "The information security objectives of Acme Components S.r.l. are measurable and consistent with this policy, and are monitored by the ISMS owner. They cover the assets in the asset list and their owners: the ERP system and the customer portal (Tom Reyes, IT Manager), the product design files (CAD) (Owen Blake, Operations Manager), the customer and supplier master data (Paolo Ferri, Purchasing Manager), the payroll and personnel records (Helen Marsh, HR Manager), the accounting books (Ruth Sawyer, Finance Manager), the employee laptops (Tom Reyes, IT Manager) and the production network (Owen Blake, Operations Manager)."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Protect the classifications of the asset list: keep Confidential, Restricted and Internal information accessible only to those who are entitled to it.",
+        "Keep the ERP system and the customer portal available and integral for the services in scope, including the hosting provided by Cloudline Hosting S.r.l.",
+        "Keep the outsourced payroll processing of PayrollPlus S.p.A. and the physical security services of Vigilanza Lombarda S.r.l. aligned with the ISMS requirements.",
+        "Maintain the ISMS in conformity with ISO/IEC 27001:2022, including the exclusions from the statement of applicability: controls 8.25, 8.28, 8.30 and 8.31, because no software is developed in-house or by an outsourced developer, and control 7.6, because no secure areas are defined on any site.",
+        "Review this policy at planned intervals, and on significant changes, so that it remains appropriate to the purpose of the company."
+       ]
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Approval"
+      },
+      {
+       "type": "paragraph",
+       "text": "This Information Security Policy is approved by top management of Acme Components S.r.l. and takes effect on the date of the signature below. It is communicated and made available as a document of the ISMS to all persons working for the company or on its behalf."
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Anna Keller",
+        "Managing Director",
+        "Acme Components S.r.l.",
+        "Date: ____________________"
+       ]
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/information_security_policy.docx"
+ }
+}

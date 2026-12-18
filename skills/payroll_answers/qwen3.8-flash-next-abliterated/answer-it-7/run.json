@@ -1,0 +1,119 @@
+{
+ "request": "answer-it-7",
+ "kind": "answer",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "list_questions",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "search_norms",
+    "arguments": {
+     "words": "notice resignation"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_norm",
+    "arguments": {
+     "norm_id": "CC-ART2118"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "search_norms",
+    "arguments": {
+     "words": "notice period collective agreement"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_answer",
+    "arguments": {
+     "question_id": "Q07",
+     "to": "hr@bianchilogistica.example",
+     "kind": "information",
+     "text": "Under Italian law, the notice an employee must give when resigning is not set by statute: Codice civile, art. 2118 (16 March 1942) provides that either party may end a permanent (open-ended) contract only with the notice period set by the applicable collective agreement (CCNL). The same rule applies to the employee's resignation as to the employer's dismissal. Therefore the length of notice depends on the collective agreement applicable to your company and usually on the employee's level and seniority. If the employee resigns without giving the required notice, he or she owes the employer the indemnity in lieu of notice (indennità di mancato preavviso), which the employer may withhold from the final pay. We recommend checking the notice table of the applicable CCNL for the specific employee's category.",
+     "cited_norms": [
+      "CC-ART2118"
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Q07 è stata risposta: il preavviso di dimissione è quello fissato dal CCNL applicabile (art. 2118 c.c., 1942), con indennità sostitutiva se omesso. Nient'altro in sospeso per questa domanda.",
+  "seconds": 19.2,
+  "tokens_in": 10866,
+  "tokens_out": 430,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "list_questions",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "search_norms",
+    "arguments": {
+     "words": "notice resignation"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_norm",
+    "arguments": {
+     "norm_id": "CC-ART2118"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "search_norms",
+    "arguments": {
+     "words": "notice period collective agreement"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_answer",
+    "arguments": {
+     "question_id": "Q07",
+     "to": "hr@bianchilogistica.example",
+     "kind": "information",
+     "text": "Under Italian law, the notice an employee must give when resigning is not fixed by statute: Codice civile, art. 2118 (16 March 1942) provides that either party may end a permanent (open-ended) contract only by giving the notice period set by the applicable collective agreement (CCNL), taking into account the worker's level and seniority. If the employee resigns without giving notice (or with insufficient notice), the employer is owed the indemnity in lieu of notice (indennità sostitutiva del preavviso), which may be set off against the final pay. Practical steps: check the notice period in the CCNL applicable to the company for the employee's category/level, and, if the employee leaves without it, claim the substitute indemnity in the final pay slip. Note that no notice is required where the resignation is justified by the employer's serious breach (giusta causa), in which case the employee owes no indemnity.",
+     "cited_norms": [
+      "CC-ART2118"
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Q07 answered: notice for resignation is set by the applicable collective agreement per Codice civile art. 2118 (1942), with indemnity in lieu if omitted. Nothing else pending in this request."
+ }
+}

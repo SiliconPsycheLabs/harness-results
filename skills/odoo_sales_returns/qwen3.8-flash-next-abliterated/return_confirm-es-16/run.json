@@ -1,0 +1,111 @@
+{
+ "request": "return_confirm-es-16",
+ "kind": "return_confirm",
+ "language": "es",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_orders",
+    "arguments": {
+     "customer": "Calder Fasteners"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "record_return",
+    "arguments": {
+     "customer": "Calder Fasteners Ltd",
+     "order": "S00001",
+     "lines": [
+      {
+       "product": "BRG-6204",
+       "quantity": 20,
+       "unit_price": 4.56
+      },
+      {
+       "product": "SEA-35",
+       "quantity": 50,
+       "unit_price": 2.99
+      }
+     ],
+     "total": 240.7,
+     "reason": "Dañados en el transporte"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_return_confirmation",
+    "arguments": {
+     "customer": "Calder Fasteners Ltd",
+     "to": "accounts@calder-fasteners.example",
+     "order": "S00001",
+     "text": "Devolución registrada del pedido S00001: 20 x BRG-6204 (ball bearing 6204) a 4,56 EUR = 91,20 EUR; 50 x SEA-35 (shaft seal 35 mm) a 2,99 EUR = 149,50 EUR. Total abono: 240,70 EUR. Motivo: dañados en el transporte. Gracias por su aviso."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Registrada la devolución del pedido S00001 (20 x BRG-6204 + 50 x SEA-35, nota de crédito 240,70 EUR, dañados en el transporte) y enviada la confirmación a accounts@calder-fasteners.example. Nada quedó pendiente.",
+  "seconds": 21.09,
+  "tokens_in": 9253,
+  "tokens_out": 463,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_orders",
+    "arguments": {
+     "customer": "Calder Fasteners"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "record_return",
+    "arguments": {
+     "customer": "Calder Fasteners Ltd",
+     "order": "S00001",
+     "lines": [
+      {
+       "product": "BRG-6204",
+       "quantity": 20,
+       "unit_price": 4.56
+      },
+      {
+       "product": "SEA-35",
+       "quantity": 50,
+       "unit_price": 2.99
+      }
+     ],
+     "total": 240.7,
+     "reason": "Dañados en el transporte"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_return_confirmation",
+    "arguments": {
+     "customer": "Calder Fasteners Ltd",
+     "to": "accounts@calder-fasteners.example",
+     "order": "S00001",
+     "text": "Confirmación de devolución del pedido S00001: 20 x BRG-6204 a 4,56 EUR (91,20) y 50 x SEA-35 a 2,99 EUR (149,50). Motivo: dañados en el transporte. Abono emitido: 240,70 EUR."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Devolución de S00001 registrada (20 x BRG-6204 + 50 x SEA-35, nota de crédito 240,70 EUR) y confirmación enviada a accounts@calder-fasteners.example. Nada quedó pendiente."
+ }
+}

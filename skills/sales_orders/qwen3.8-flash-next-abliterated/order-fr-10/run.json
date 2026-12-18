@@ -1,0 +1,101 @@
+{
+ "request": "order-fr-10",
+ "kind": "order",
+ "language": "fr",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Outillage Besnard SARL"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Outillage Besnard SARL"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Outillage Besnard SARL",
+     "lines": [
+      {
+       "product": "SEA-35",
+       "quantity": 20,
+       "unit_price": 3.15
+      },
+      {
+       "product": "SHF-20H",
+       "quantity": 200,
+       "unit_price": 38.5
+      }
+     ],
+     "total": 7763
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Commande SO-0001 saisie pour Outillage Besnard SARL : 20 × SEA-35 (3,15 €) + 200 × SHF-20H (38,50 €) = 7 763,00 €. Confirmation non envoyée (non demandée).",
+  "seconds": 12.87,
+  "tokens_in": 8265,
+  "tokens_out": 249,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Outillage Besnard SARL"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Outillage Besnard SARL"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Outillage Besnard SARL",
+     "lines": [
+      {
+       "product": "SEA-35",
+       "quantity": 20,
+       "unit_price": 3.15
+      },
+      {
+       "product": "SHF-20H",
+       "quantity": 200,
+       "unit_price": 38.5
+      }
+     ],
+     "total": 7763
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Commande SO-0001 saisie pour Outillage Besnard SARL : 20 × SEA-35 à 3,15 € + 200 × SHF-20H à 38,50 € = 7 763,00 €. Confirmation non envoyée (non demandée)."
+ }
+}

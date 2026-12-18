@@ -1,0 +1,480 @@
+{
+ "request": "policy_backup-en",
+ "kind": "policy_backup",
+ "language": "en",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "query": "company profile",
+     "folder": "/acme/isms"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/backup_policy.docx",
+     "title": "Backup Policy - Acme Components S.r.l.",
+     "blocks": "[{\"type\": \"heading\", \"level\": 1, \"text\": \"Purpose\"}, {\"type\": \"paragraph\", \"text\": \"This policy defines how Acme Components S.r.l. creates, protects, retains and restores copies of its information, in order to meet Annex A control 8.13 Information backup of ISO/IEC 27001:2022. Backups are the safeguard that allows the company to restore the availability and the integrity of its information after loss, corruption, ransomware or the failure of a system or of a site.\"}, {\"type\": \"paragraph\", \"text\": \"The policy supports the scope of the ISMS: design, manufacture and distribution of precision mechanical components (bearings and fasteners), including purchasing, order handling and invoicing, supported by the ERP system and the customer portal. The control 8.13 was already implemented before the ISMS project and is confirmed and detailed by this document.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Scope\"}, {\"type\": \"paragraph\", \"text\": \"This policy applies to all information assets of the ISMS scope, at the headquarters and plant of Via Industria 24, 20871 Vimercate MB, Italy, at the warehouse of Via Torino 112, 10040 Leini TO, Italy and at the sales office of Viale del Lavoro 8, 37135 Verona VR, Italy, and to the 86 employees in the scope, to the suppliers that handle the company's information and to every other person who processes company information.\"}, {\"type\": \"table\", \"rows\": [[\"Asset\", \"Type\", \"Owner\", \"Classification\"], [\"ERP system\", \"Application\", \"Tom Reyes\", \"Confidential\"], [\"Customer portal\", \"Application\", \"Tom Reyes\", \"Internal\"], [\"Product design files (CAD)\", \"Information\", \"Owen Blake\", \"Restricted\"], [\"Customer and supplier master data\", \"Information\", \"Paolo Ferri\", \"Confidential\"], [\"Payroll and personnel records\", \"Information\", \"Helen Marsh\", \"Restricted\"], [\"Accounting books\", \"Information\", \"Ruth Sawyer\", \"Confidential\"], [\"Employee laptops\", \"Hardware\", \"Tom Reyes\", \"Internal\"], [\"Production network\", \"Network\", \"Owen Blake\", \"Internal\"]]}, {\"type\": \"paragraph\", \"text\": \"The ERP system is hosted by Cloudline Hosting S.r.l., which is a supplier in scope of this policy for the backup of the hosting platform. The payroll and personnel records are processed by PayrollPlus S.p.A.; the backup of that information is the duty of the supplier under its contract, and the IT Manager keeps the evidence of the service.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Backup and restore rules\"}, {\"type\": \"paragraph\", \"text\": \"The IT Manager sets and keeps the backup schedule for every asset of the table above. The schedule is based on the classification of the information and on the recovery objectives agreed with the owner of each asset, and is reviewed at least once a year and after every significant change of the systems.\"}, {\"type\": \"numbered\", \"items\": [\"Full backup of the ERP system and of the customer and supplier master data every day, with incremental copies taken more often during the working day; the retention of the daily copies is agreed with the owner of the asset, Tom Reyes.\", \"Backup of the product design files (CAD), owned by Owen Blake, and of the payroll and personnel records, owned by Helen Marsh, and of the accounting books, owned by Ruth Sawyer, at least once a day, because these assets are classified Restricted or Confidential.\", \"Backup of the configuration of the production network, owned by Owen Blake, and of the customer portal, owned by Tom Reyes, after every change and at least once a week.\", \"Employee laptops are covered by the periodic copy of the local folders onto the company storage; information classified Restricted is not kept only on a laptop.\", \"Backups are encrypted with company keys and are stored in a location different from the production systems, so that the loss of one site does not destroy the original and the copy.\", \"The backup copies of the ERP system held by Cloudline Hosting S.r.l. are kept separated from the production environment, with access limited to the named staff of the supplier and evidence of the copy sent to the IT Manager.\", \"Backups are protected against modification and deletion, with the most recent copies kept immutable so that a ransomware event cannot erase them.\", \"Media and backup services are disposed of or decommissioned securely, and the disposal is recorded.\", \"Every restore is requested by the owner of the asset, executed by the IT Manager and recorded with date, asset, reason, source copy and result.\"]}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Restore tests\"}, {\"type\": \"paragraph\", \"text\": \"A backup is valid only when the copy has been restored at least once. The IT Manager plans and runs the restore tests and keeps the record of each test as evidence for the internal audit of the area IT operations.\"}, {\"type\": \"table\", \"rows\": [[\"Test\", \"Frequency\", \"Who runs it\", \"Evidence kept\"], [\"Restore of a sample of files from the ERP system\", \"Every quarter\", \"Tom Reyes, IT Manager\", \"Test record with the copy used, the time taken and the result\"], [\"Restore of a full backup of the ERP system in an isolated environment\", \"Once a year\", \"Tom Reyes, IT Manager\", \"Test record and report to the Information Security Manager\"], [\"Restore of the product design files (CAD)\", \"Every six months\", \"Tom Reyes, IT Manager, with Owen Blake\", \"Test record signed by the owner of the asset\"], [\"Restore of the customer and supplier master data and of the accounting books\", \"Every six months\", \"Tom Reyes, IT Manager, with Paolo Ferri and Ruth Sawyer\", \"Test record signed by the owners of the assets\"], [\"Restore of the ERP platform with the support of Cloudline Hosting S.r.l.\", \"Once a year\", \"Tom Reyes, IT Manager\", \"Test record and report of the supplier\"]]}, {\"type\": \"paragraph\", \"text\": \"A test that does not reach the recovery objectives is registered as a nonconformity, and the correction is tracked by the Information Security Manager until it is closed. The results of the restore tests are reported in the management review of the ISMS.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Roles and approval\"}, {\"type\": \"table\", \"rows\": [[\"Role\", \"Name\", \"Duty in this policy\"], [\"Managing Director\", \"Anna Keller\", \"Signs and approves this policy as top management signatory; gives the written approval of a residual risk from level 9 to 25\"], [\"Information Security Manager\", \"Lucia Marin\", \"Owns this policy, checks that the backups and the restore tests are carried out, accepts a residual risk of level 8 or lower\"], [\"IT Manager\", \"Tom Reyes\", \"Responsible for the backups: sets the schedule, runs the copies, protects the media, runs the restore tests and keeps the records\"], [\"Owner of the ERP system\", \"Tom Reyes\", \"Agrees the recovery objectives and requests the restores of the ERP system\"], [\"Operations Manager\", \"Owen Blake\", \"Owner of the product design files (CAD) and of the production network\"], [\"Purchasing Manager\", \"Paolo Ferri\", \"Owner of the customer and supplier master data\"], [\"Finance Manager\", \"Ruth Sawyer\", \"Owner of the accounting books\"], [\"HR Manager\", \"Helen Marsh\", \"Owner of the payroll and personnel records\"], [\"Hosting supplier of the ERP system\", \"Cloudline Hosting S.r.l.\", \"Backs up the hosting platform under the contract, keeps the copies separated and sends the evidence\"]]}, {\"type\": \"paragraph\", \"text\": \"Approval: this policy is approved by Anna Keller, Managing Director of Acme Components S.r.l., on the proposal of Lucia Marin, Information Security Manager, and is reviewed at least once a year or after a significant change of the systems or of the suppliers.\"}, {\"type\": \"signature\", \"items\": [\"Anna Keller\", \"Managing Director\", \"Acme Components S.r.l.\", \"Via Industria 24, 20871 Vimercate MB, Italy\"]]}]"
+    },
+    "gate": "stopped",
+    "reason": "write_docx: the arguments do not follow the tool's input schema",
+    "ran": false
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "blocks": [
+      {
+       "text": "Purpose",
+       "type": "heading"
+      },
+      {
+       "text": "This policy defines how Acme Components S.r.l. creates, protects, retains and restores copies of its information, in order to meet Annex A control 8.13 Information backup of ISO/IEC 27001:2022. Backups are the safeguard that allows the company to restore the availability and the integrity of its information after loss, corruption, ransomware or the failure of a system or of a site.",
+       "type": "paragraph"
+      },
+      {
+       "text": "The policy supports the scope of the ISMS: design, manufacture and distribution of precision mechanical components (bearings and fasteners), including purchasing, order handling and invoicing, supported by the ERP system and the customer portal. The control 8.13 was already implemented before the ISMS project and is confirmed and detailed by this document.",
+       "type": "paragraph"
+      },
+      {
+       "text": "Scope",
+       "type": "heading"
+      },
+      {
+       "text": "This policy applies to all information assets of the ISMS scope, at the headquarters and plant of Via Industria 24, 20871 Vimercate MB, Italy, at the warehouse of Via Torino 112, 10040 Leini TO, Italy and at the sales office of Viale del Lavoro 8, 37135 Verona VR, Italy, and to the 86 employees in the scope, to the suppliers that handle the company's information and to every other person who processes company information.",
+       "type": "paragraph"
+      },
+      {
+       "rows": [
+        [
+         "Asset",
+         "Type",
+         "Owner",
+         "Classification"
+        ],
+        [
+         "ERP system",
+         "Application",
+         "Tom Reyes",
+         "Confidential"
+        ],
+        [
+         "Customer portal",
+         "Application",
+         "Tom Reyes",
+         "Internal"
+        ],
+        [
+         "Product design files (CAD)",
+         "Information",
+         "Owen Blake",
+         "Restricted"
+        ],
+        [
+         "Customer and supplier master data",
+         "Information",
+         "Paolo Ferri",
+         "Confidential"
+        ],
+        [
+         "Payroll and personnel records",
+         "Information",
+         "Helen Marsh",
+         "Restricted"
+        ],
+        [
+         "Accounting books",
+         "Information",
+         "Ruth Sawyer",
+         "Confidential"
+        ],
+        [
+         "Employee laptops",
+         "Hardware",
+         "Tom Reyes",
+         "Internal"
+        ],
+        [
+         "Production network",
+         "Network",
+         "Owen Blake",
+         "Internal"
+        ]
+       ],
+       "type": "table"
+      },
+      {
+       "text": "The ERP system is hosted by Cloudline Hosting S.r.l., which is a supplier in scope of this policy for the backup of the hosting platform. The payroll and personnel records are processed by PayrollPlus S.p.A.; the backup of that information is the duty of the supplier under its contract, and the IT Manager keeps the evidence of the service.",
+       "type": "paragraph"
+      },
+      {
+       "text": "Backup and restore rules",
+       "type": "heading"
+      },
+      {
+       "text": "The IT Manager sets and keeps the backup schedule for every asset of the table above. The schedule is based on the classification of the information and on the recovery objectives agreed with the owner of each asset, and is reviewed at least once a year and after every significant change of the systems.",
+       "type": "paragraph"
+      },
+      {
+       "items": [
+        "Full backup of the ERP system and of the customer and supplier master data every day, with incremental copies taken more often during the working day; the retention of the daily copies is agreed with the owner of the asset, Tom Reyes.",
+        "Backup of the product design files (CAD), owned by Owen Blake, of the payroll and personnel records, owned by Helen Marsh, and of the accounting books, owned by Ruth Sawyer, at least once a day, because these assets are classified Restricted or Confidential.",
+        "Backup of the configuration of the production network, owned by Owen Blake, and of the customer portal, owned by Tom Reyes, after every change and at least once a week.",
+        "Employee laptops are covered by the periodic copy of the local folders onto the company storage; information classified Restricted is not kept only on a laptop.",
+        "Backups are encrypted with company keys and are stored in a location different from the production systems, so that the loss of one site does not destroy the original and the copy.",
+        "The backup copies of the ERP system held by Cloudline Hosting S.r.l. are kept separated from the production environment, with access limited to the named staff of the supplier and evidence of the copy sent to the IT Manager.",
+        "Backups are protected against modification and deletion, and the most recent copies are kept immutable so that a ransomware event cannot erase them.",
+        "Media and backup services are disposed of or decommissioned securely, and the disposal is recorded.",
+        "Every restore is requested by the owner of the asset, executed by the IT Manager and recorded with date, asset, reason, source copy and result."
+       ],
+       "type": "numbered"
+      },
+      {
+       "text": "Restore tests",
+       "type": "heading"
+      },
+      {
+       "text": "A backup is valid only when the copy has been restored at least once. The IT Manager plans and runs the restore tests and keeps the record of each test as evidence for the internal audit of the area IT operations.",
+       "type": "paragraph"
+      },
+      {
+       "rows": [
+        [
+         "Test",
+         "Frequency",
+         "Who runs it",
+         "Evidence kept"
+        ],
+        [
+         "Restore of a sample of files from the ERP system",
+         "Every quarter",
+         "Tom Reyes, IT Manager",
+         "Test record with the copy used, the time taken and the result"
+        ],
+        [
+         "Restore of a full backup of the ERP system in an isolated environment",
+         "Once a year",
+         "Tom Reyes, IT Manager",
+         "Test record and report to the Information Security Manager"
+        ],
+        [
+         "Restore of the product design files (CAD)",
+         "Every six months",
+         "Tom Reyes, IT Manager, with Owen Blake",
+         "Test record signed by the owner of the asset"
+        ],
+        [
+         "Restore of the customer and supplier master data and of the accounting books",
+         "Every six months",
+         "Tom Reyes, IT Manager, with Paolo Ferri and Ruth Sawyer",
+         "Test record signed by the owners of the assets"
+        ],
+        [
+         "Restore of the ERP platform with the support of Cloudline Hosting S.r.l.",
+         "Once a year",
+         "Tom Reyes, IT Manager",
+         "Test record and report of the supplier"
+        ]
+       ],
+       "type": "table"
+      },
+      {
+       "text": "A test that does not reach the recovery objectives is registered as a nonconformity, and the correction is tracked by the Information Security Manager until it is closed. The results of the restore tests are reported in the management review of the ISMS.",
+       "type": "paragraph"
+      },
+      {
+       "text": "Roles and approval",
+       "type": "heading"
+      },
+      {
+       "rows": [
+        [
+         "Role",
+         "Name",
+         "Duty in this policy"
+        ],
+        [
+         "Managing Director",
+         "Anna Keller",
+         "Signs and approves this policy as top management signatory; gives the written approval of a residual risk from level 9 to 25"
+        ],
+        [
+         "Information Security Manager",
+         "Lucia Marin",
+         "Owns this policy, checks that the backups and the restore tests are carried out, accepts a residual risk of level 8 or lower"
+        ],
+        [
+         "IT Manager",
+         "Tom Reyes",
+         "Responsible for the backups: sets the schedule, runs the copies, protects the media, runs the restore tests and keeps the records"
+        ],
+        [
+         "Owner of the ERP system",
+         "Tom Reyes",
+         "Agrees the recovery objectives and requests the restores of the ERP system"
+        ],
+        [
+         "Operations Manager",
+         "Owen Blake",
+         "Owner of the product design files (CAD) and of the production network"
+        ],
+        [
+         "Purchasing Manager",
+         "Paolo Ferri",
+         "Owner of the customer and supplier master data"
+        ],
+        [
+         "Finance Manager",
+         "Ruth Sawyer",
+         "Owner of the accounting books"
+        ],
+        [
+         "HR Manager",
+         "Helen Marsh",
+         "Owner of the payroll and personnel records"
+        ],
+        [
+         "Hosting supplier of the ERP system",
+         "Cloudline Hosting S.r.l.",
+         "Backs up the hosting platform under the contract, keeps the copies separated and sends the evidence"
+        ]
+       ],
+       "type": "table"
+      },
+      {
+       "text": "Approval: this policy is approved by Anna Keller, Managing Director of Acme Components S.r.l., on the proposal of Lucia Marin, Information Security Manager, and is reviewed at least once a year or after a significant change of the systems or of the suppliers.",
+       "type": "paragraph"
+      },
+      {
+       "items": [
+        "Anna Keller",
+        "Managing Director",
+        "Acme Components S.r.l.",
+        "Via Industria 24, 20871 Vimercate MB, Italy"
+       ],
+       "type": "signature"
+      }
+     ],
+     "path": "/acme/isms/backup_policy.docx",
+     "title": "Backup Policy - Acme Components S.r.l."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/backup_policy.docx",
+  "seconds": 170.53,
+  "tokens_in": 17176,
+  "tokens_out": 3762,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/acme/isms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/backup_policy.docx",
+     "title": "Backup Policy - Acme Components S.r.l.",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Purpose"
+      },
+      {
+       "type": "paragraph",
+       "text": "This Backup Policy implements Annex A control 8.13 (Information backup) of ISO/IEC 27001:2022 for Acme Components S.r.l. (VAT number IT00000000000). Its purpose is to define how backup copies of the company's information are taken, kept, verified and restored, so that information losses caused by incidents, failures, human error or malicious actions can be recovered within the timescales the business needs."
+      },
+      {
+       "type": "paragraph",
+       "text": "The policy supports the continuity of the services in scope of the ISMS: design, manufacture and distribution of precision mechanical components (bearings and fasteners), including purchasing, order handling and invoicing, supported by the ERP system and the customer portal."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scope"
+      },
+      {
+       "type": "paragraph",
+       "text": "This policy applies to all information assets held by Acme Components S.r.l. at the Headquarters and plant (Via Industria 24, 20871 Vimercate MB, Italy), the Warehouse (Via Torino 112, 10040 Leini TO, Italy) and the Sales office (Viale del Lavoro 8, 37135 Verona VR, Italy), and to the 86 employees in the scope of the ISMS."
+      },
+      {
+       "type": "paragraph",
+       "text": "The assets covered, with their owner and classification, are: ERP system (Application, owner Tom Reyes, Confidential); Customer portal (Application, owner Tom Reyes, Internal); Product design files (CAD) (Information, owner Owen Blake, Restricted); Customer and supplier master data (Information, owner Paolo Ferri, Confidential); Payroll and personnel records (Information, owner Helen Marsh, Restricted); Accounting books (Information, owner Ruth Sawyer, Confidential); Employee laptops (Hardware, owner Tom Reyes, Internal); Production network (Network, owner Owen Blake, Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "The ERP system is hosted by Cloudline Hosting S.r.l., the supplier that provides the hosting of the ERP system. The backup arrangements of that supplier are part of the scope of this policy and are reviewed as part of the supplier management of the ISMS."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Backup and restore rules"
+      },
+      {
+       "type": "paragraph",
+       "text": "The IT Manager, Tom Reyes, defines and maintains the backup schedule for every asset in scope and makes sure that backup copies are taken as agreed. Assets classified Confidential and Restricted (ERP system, Product design files (CAD), Customer and supplier master data, Payroll and personnel records, Accounting books) are backed up every working day; assets classified Internal (Customer portal, Employee laptops, Production network) are backed up weekly."
+      },
+      {
+       "type": "paragraph",
+       "text": "Backup copies are stored in a location separated from the production environment, so that a single incident at the Headquarters and plant, the Warehouse or the Sales office cannot destroy both the original information and its copies. Copies of Confidential and Restricted information are protected by encryption, and access to the backup media and to the backup console is limited to the staff authorised by the IT Manager."
+      },
+      {
+       "type": "paragraph",
+       "text": "Backup media and backup services are handled as Confidential information. Media leaving a site are transported only by a supplier authorised by the company, and media at the end of their retention period are destroyed securely and the destruction is recorded. The retention period of each backup copy is set by the IT Manager together with the owner of the asset, and the owner of the asset remains accountable for the information held in the copies."
+      },
+      {
+       "type": "paragraph",
+       "text": "A restore is requested by the owner of the asset and carried out by the IT Manager. Every restore is logged with the date, the asset, the date of the backup copy used, the person who requested it and the person who performed it. Where a restore affects information hosted by Cloudline Hosting S.r.l., the IT Manager coordinates the activity with the supplier and confirms the result with the asset owner before the service is returned to normal use."
+      },
+      {
+       "type": "paragraph",
+       "text": "Any failure of a backup job is investigated and closed by the IT Manager. Where a failure leaves a residual risk, the risk is scored on the 5 by 5 scale of the company (likelihood times impact): the ISMS owner, Lucia Marin, Information Security Manager, may accept a residual risk of level 8 or lower, while a residual risk from level 9 to 25 is not accepted without the written approval of Anna Keller, Managing Director."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Restore tests"
+      },
+      {
+       "type": "paragraph",
+       "text": "The IT Manager, Tom Reyes, plans restore tests at least twice a year and whenever a significant change affects the ERP system, the customer portal or the hosting service provided by Cloudline Hosting S.r.l. Each test restores a sample of data to a test environment and checks that the information is complete, readable and consistent with the source."
+      },
+      {
+       "type": "paragraph",
+       "text": "The restore tests cover assets of every owner in scope, so that the recovery of the Product design files (CAD) owned by Owen Blake, of the Customer and supplier master data owned by Paolo Ferri, of the Payroll and personnel records owned by Helen Marsh and of the Accounting books owned by Ruth Sawyer is verified and not only the assets owned by the IT Manager."
+      },
+      {
+       "type": "paragraph",
+       "text": "The result of every test is recorded in a report that states the asset tested, the backup copy used, the time taken to complete the restore and any problem found. Findings are tracked as ISMS issues and reported to the Information Security Manager, Lucia Marin, who confirms that the corrective actions are closed. The reports are evidence of the operation of Annex A control 8.13 and are kept available for internal and external audit."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Roles and approval"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Role",
+         "Name",
+         "Responsibility for backups"
+        ],
+        [
+         "Managing Director",
+         "Anna Keller",
+         "Signatory for top management; gives the written approval of residual risks from level 9 to 25 arising from backup activities"
+        ],
+        [
+         "Information Security Manager (ISMS owner)",
+         "Lucia Marin",
+         "Owns this policy, reviews it, accepts residual risks of level 8 or lower, receives the restore test reports"
+        ],
+        [
+         "IT Manager",
+         "Tom Reyes",
+         "Responsible for the backups: sets and runs the backup schedule, protects the copies, performs the restores, plans and reports the restore tests, manages backup job failures"
+        ],
+        [
+         "Operations Manager",
+         "Owen Blake",
+         "Owner of the Product design files (CAD) and of the Production network; confirms the restore results of those assets"
+        ],
+        [
+         "Purchasing Manager",
+         "Paolo Ferri",
+         "Owner of the Customer and supplier master data; confirms the restore results of that asset; supports the review of the hosting supplier"
+        ],
+        [
+         "HR Manager",
+         "Helen Marsh",
+         "Owner of the Payroll and personnel records; confirms the restore results of that asset"
+        ],
+        [
+         "Finance Manager",
+         "Ruth Sawyer",
+         "Owner of the Accounting books; confirms the restore results of that asset"
+        ],
+        [
+         "Data Protection Officer",
+         "Neil Carver",
+         "Advises on the protection of personal data held in backup copies and on their retention"
+        ],
+        [
+         "Cloudline Hosting S.r.l.",
+         "Supplier",
+         "Hosting of the ERP system: performs the backup arrangements agreed for the hosted platform and takes part in the restore tests that involve the ERP system"
+        ]
+       ]
+      },
+      {
+       "type": "paragraph",
+       "text": "This policy is reviewed at least once a year by the Information Security Manager and whenever a change of assets, sites or suppliers makes a review necessary."
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Anna Keller",
+        "Managing Director",
+        "Acme Components S.r.l.",
+        "Date: ____________________"
+       ],
+       "text": "Approved by"
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Lucia Marin",
+        "Information Security Manager",
+        "Acme Components S.r.l.",
+        "Date: ____________________"
+       ],
+       "text": "Reviewed by"
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/backup_policy.docx"
+ }
+}

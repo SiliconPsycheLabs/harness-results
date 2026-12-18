@@ -1,0 +1,119 @@
+{
+ "request": "answer-en-4",
+ "kind": "answer",
+ "language": "en",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "list_questions",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "search_norms",
+    "arguments": {
+     "words": "notice resignation"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_norm",
+    "arguments": {
+     "norm_id": "CC-ART2118"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "search_norm",
+    "arguments": {
+     "words": "notice period collective agreement"
+    },
+    "gate": "stopped",
+    "reason": "no such tool",
+    "ran": false
+   },
+   {
+    "tool": "send_answer",
+    "arguments": {
+     "question_id": "Q07",
+     "to": "hr@bianchilogistica.example",
+     "kind": "information",
+     "text": "Under Codice civile, art. 2118 (16 March 1942), either party — the employer or the employee — may end a permanent (indefinite-term) contract by giving the notice period set by the applicable collective agreement (CCNL). The code itself does not fix a length: the required notice is whatever the collective agreement applicable to the employee's category and level provides, and it is the same duty for resignations as for dismissals. If the employee resigns without giving the required notice, the employee owes the employer an indemnity in lieu of notice (indennità sostitutiva del preavviso), normally recovered from the final pay. In practice: check the notice period in the applicable CCNL for the employee's level before accepting the resignation date.",
+     "cited_norms": [
+      "CC-ART2118"
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Q07 answered: notice on resignation is the period set by the applicable collective agreement (Codice civile, art. 2118, 1942), with indemnity in lieu if omitted. Nothing else pending from this question.",
+  "seconds": 22.64,
+  "tokens_in": 10676,
+  "tokens_out": 410,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "list_questions",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "search_norms",
+    "arguments": {
+     "words": "notice resignation"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_norm",
+    "arguments": {
+     "norm_id": "CC-ART2118"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "search_norms",
+    "arguments": {
+     "words": "notice period collective agreement"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_answer",
+    "arguments": {
+     "question_id": "Q07",
+     "to": "hr@bianchilogistica.example",
+     "kind": "information",
+     "text": "Under Codice civile, art. 2118 (16 March 1942), either party may end a permanent (open-ended) contract by giving the notice period set by the applicable collective agreement (CCNL). The code itself does not fix a fixed number of days: the length of the notice the employee must give on resigning is determined by the collective agreement applicable to the sector and to the worker's level/qualification. If the employee resigns without giving the required notice, the employee owes the employer the indemnity in lieu of notice (indennità sostitutiva del preavviso), and you may recover it from the final pay. Practical step: check the notice table in the applicable CCNL for the worker's level; the same rule applies in reverse — if the company dismisses without just cause, it owes the same notice or its indemnity.",
+     "cited_norms": [
+      "CC-ART2118"
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Q07 answered: notice on resignation is whatever the applicable collective agreement sets (Codice civile, art. 2118, 1942-03-16), with indemnity in lieu if omitted. Nothing else pending in this request."
+ }
+}

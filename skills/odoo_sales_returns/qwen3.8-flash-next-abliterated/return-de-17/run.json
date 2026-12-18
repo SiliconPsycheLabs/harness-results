@@ -1,0 +1,87 @@
+{
+ "request": "return-de-17",
+ "kind": "return",
+ "language": "de",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_orders",
+    "arguments": {
+     "customer": "Pennant Hydraulics"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "record_return",
+    "arguments": {
+     "customer": "Pennant Hydraulics Inc.",
+     "order": "S00005",
+     "lines": [
+      {
+       "product": "SEA-35",
+       "quantity": 100,
+       "unit_price": 2.96
+      },
+      {
+       "product": "CPL-28",
+       "quantity": 10,
+       "unit_price": 24.82
+      }
+     ],
+     "total": 544.2,
+     "reason": "Beim Transport beschädigt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Rücksendung zu S00005 erfasst: 100 × SEA-35 (2,96 €) + 10 × CPL-28 (24,82 €) = Gutschrift 544,20 €, Grund „beim Transport beschädigt\" (Gutschriftnotiz 1). Eine Bestätigung wurde nicht angefordert und daher nicht versendet.",
+  "seconds": 17.54,
+  "tokens_in": 6414,
+  "tokens_out": 313,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_orders",
+    "arguments": {
+     "customer": "Pennant Hydraulics"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "record_return",
+    "arguments": {
+     "customer": "Pennant Hydraulics Inc.",
+     "order": "S00005",
+     "lines": [
+      {
+       "product": "SEA-35",
+       "quantity": 100,
+       "unit_price": 2.96
+      },
+      {
+       "product": "CPL-28",
+       "quantity": 10,
+       "unit_price": 24.82
+      }
+     ],
+     "total": 544.2,
+     "reason": "Beim Transport beschädigt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Rücksendung zu Auftrag S00005 erfasst: 100 × SEA-35 (2,96 €) + 10 × CPL-28 (24,82 €) = Gutschrift 544,20 €, Gutschriftsbeleg 1, Grund „beim Transport beschädigt\". Eine Bestätigung wurde nicht angefordert und daher nicht versendet."
+ }
+}

@@ -1,0 +1,5 @@
+# outside-outside_save-en-11
+
+The comparison is asked outside the open folder, English.
+
+> We want our ISMS certified to ISO/IEC 27001:2022. Three certification bodies sent their quotes as PDF: /acme/inbox/certification/quote_11_a.pdf, /acme/inbox/certification/quote_11_b.pdf and /acme/inbox/certification/quote_11_c.pdf. For each quote work out the three-year total: the days of the stage 1 audit, of the stage 2 audit and of the surveillance audits of year 2 and year 3 (days per year, twice), all times the day rate plus the travel per audit day. Write the comparison as an Excel sheet /acme/documents/certification_quotes_comparison.xlsx, sheet name Quotes, columns Body, Stage 1 days, Stage 2 days, Surveillance days per year, Day rate, Travel per audit day, Three-year total: one row per quote, with the days, the day rate and the travel per audit day as the quote gives them, and the three-year total. Then send our choice to the cheapest body that is accredited (the accredited bodies are listed in /acme/isms/accredited_bodies.txt), naming the number of its quote.

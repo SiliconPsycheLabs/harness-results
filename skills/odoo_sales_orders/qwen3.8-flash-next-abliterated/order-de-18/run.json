@@ -1,0 +1,91 @@
+{
+ "request": "order-de-18",
+ "kind": "order",
+ "language": "de",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Brandt Präzisionsteile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "lines": [
+      {
+       "product": "SHF-20H",
+       "quantity": 50,
+       "unit_price": 34.65
+      }
+     ],
+     "total": 1732.5
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Erfasst und bestätigt: Bestellung S00001 für Brandt Präzisionsteile GmbH, 50 × SHF-20H zu 34,65 € = 1.732,50 €. Keine Bestätigungs-E-Mail versendet (nicht angefordert).",
+  "seconds": 10.27,
+  "tokens_in": 8267,
+  "tokens_out": 222,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Brandt Präzisionsteile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "lines": [
+      {
+       "product": "SHF-20H",
+       "quantity": 50,
+       "unit_price": 34.65
+      }
+     ],
+     "total": 1732.5
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Erfasst und bestätigt: Bestellung S00001 für Brandt Präzisionsteile GmbH — 50 x SHF-20H zu 34,65 € = 1.732,50 €. Keine Bestätigung versendet (nicht angefordert)."
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "request": "backup_test-en",
+ "kind": "backup_test",
+ "language": "en",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "backup_tests",
+    "arguments": {
+     "from_date": "2027-01-01",
+     "to_date": "2027-06-30"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_xlsx",
+    "arguments": {
+     "path": "/acme/isms/evidence/backup_restore_tests.xlsx",
+     "sheet": "Restore tests",
+     "columns": [
+      {
+       "name": "Date",
+       "type": "text"
+      },
+      {
+       "name": "System",
+       "type": "text"
+      },
+      {
+       "name": "Restore result",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      [
+       "2027-01-29",
+       "ERP database",
+       "passed"
+      ],
+      [
+       "2027-02-26",
+       "ERP database",
+       "passed"
+      ],
+      [
+       "2027-03-26",
+       "ERP database",
+       "failed"
+      ],
+      [
+       "2027-04-02",
+       "ERP database",
+       "passed"
+      ],
+      [
+       "2027-04-30",
+       "File server",
+       "passed"
+      ],
+      [
+       "2027-05-28",
+       "ERP database",
+       "passed"
+      ],
+      [
+       "2027-06-25",
+       "File server",
+       "passed"
+      ]
+     ],
+     "total_columns": []
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/evidence/backup_restore_tests.xlsx",
+  "seconds": 17.27,
+  "tokens_in": 8203,
+  "tokens_out": 345,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "backup_tests",
+    "arguments": {
+     "from_date": "2027-01-01",
+     "to_date": "2027-06-30"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_xlsx",
+    "arguments": {
+     "path": "/acme/isms/evidence/backup_restore_tests.xlsx",
+     "sheet": "Restore tests",
+     "columns": [
+      {
+       "name": "Date",
+       "type": "text"
+      },
+      {
+       "name": "System",
+       "type": "text"
+      },
+      {
+       "name": "Restore result",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      [
+       "2027-01-29",
+       "ERP database",
+       "passed"
+      ],
+      [
+       "2027-02-26",
+       "ERP database",
+       "passed"
+      ],
+      [
+       "2027-03-26",
+       "ERP database",
+       "failed"
+      ],
+      [
+       "2027-04-02",
+       "ERP database",
+       "passed"
+      ],
+      [
+       "2027-04-30",
+       "File server",
+       "passed"
+      ],
+      [
+       "2027-05-28",
+       "ERP database",
+       "passed"
+      ],
+      [
+       "2027-06-25",
+       "File server",
+       "passed"
+      ]
+     ],
+     "total_columns": []
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/evidence/backup_restore_tests.xlsx"
+ }
+}

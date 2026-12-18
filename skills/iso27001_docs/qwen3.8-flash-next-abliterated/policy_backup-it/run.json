@@ -1,0 +1,270 @@
+{
+ "request": "policy_backup-it",
+ "kind": "policy_backup",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/acme/isms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/backup_policy.docx",
+     "title": "Politica di backup - ISMS Acme Components S.r.l. (Controllo 8.13 Allegato A, ISO/IEC 27001:2022)",
+     "blocks": "[{\"type\": \"heading\", \"level\": 1, \"text\": \"Scopo\"}, {\"type\": \"paragraph\", \"text\": \"La presente politica definisce le regole per il backup delle informazioni dell'ISMS di Acme Components S.r.l. (P. IVA IT00000000000), in conformità al controllo 8.13 \\\"Backup\\\" dell'Allegato A della norma ISO/IEC 27001:2022. Lo scopo è mantenere copie di backup complete, integre e disponibili dei dati e dei sistemi aziendali, così da consentire il ripristino in caso di perdita, corruzione, danneggiamento o cancellazione accidentale o dolosa delle informazioni, e sostenere i tempi di ripresa operativa definiti dall'organizzazione.\"}, {\"type\": \"paragraph\", \"text\": \"L'azienda conta 86 dipendenti nell'ambito di applicazione e opera nei siti: sede e stabilimento di Via Industria 24, 20871 Vimercate MB, Italy; magazzino di Via Torino 112, 10040 Leini TO, Italy; ufficio commerciale di Viale del Lavoro 8, 37135 Verona VR, Italy. Il controllo 8.13 risulta già implementato prima dell'avvio del progetto ISMS e la presente politica ne formalizza e ne governa le regole operative.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Ambito\"}, {\"type\": \"paragraph\", \"text\": \"La politica si applica a tutte le informazioni, alle applicazioni e alle infrastrutture comprese nel perimetro dell'ISMS: progettazione, produzione e distribuzione di componenti meccanici di precisione (cuscinetti ed elementi di fissaggio), inclusi acquisti, gestione ordini e fatturazione, supportate dal sistema ERP e dal portale clienti. Sono inoltre inclusi i siti, il personale, i fornitori che trattano le informazioni dell'azienda e i beni elencati nella asset list.\"}, {\"type\": \"paragraph\", \"text\": \"Beni interessati dal backup, con proprietario e classificazione ripresi dalla asset list: ERP system (Application, owner Tom Reyes, classificazione Confidential); Customer portal (Application, owner Tom Reyes, classificazione Internal); Product design files (CAD) (Information, owner Owen Blake, classificazione Restricted); Customer and supplier master data (Information, owner Paolo Ferri, classificazione Confidential); Payroll and personnel records (Information, owner Helen Marsh, classificazione Restricted); Accounting books (Information, owner Ruth Sawyer, classificazione Confidential); Employee laptops (Hardware, owner Tom Reyes, classificazione Internal); Production network (Network, owner Owen Blake, classificazione Internal).\"}, {\"type\": \"paragraph\", \"text\": \"Il sistema ERP è ospitato presso il fornitore Cloudline Hosting S.r.l., che tratta le informazioni dell'azienda e concorre alle attività di backup e ripristino secondo i livelli di servizio contrattuali. Restano fuori ambito i controlli 8.25, 8.28, 8.30 e 8.31 dell'Allegato A, esclusi dalla Statement of Applicability perché il software non è sviluppato internamente né da uno sviluppatore outsourced: l'azienda acquista e configura software standard.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Regole di backup e ripristino\"}, {\"type\": \"paragraph\", \"text\": \"Le copie di backup sono effettuate con cadenza definita per ciascun bene in funzione della classificazione: i beni Confidential e Restricted (ERP system, Product design files (CAD), Customer and supplier master data, Payroll and personnel records, Accounting books) sono backuppati quotidianamente, i beni Internal con cadenza settimanale. Il responsabile IT dei backup è Tom Reyes, IT Manager, che definisce il piano di backup, verifica l'esito giornaliero delle operazioni e conserva i log di esecuzione.\"}, {\"type\": \"paragraph\", \"text\": \"Le copie di backup sono cifrate e protette contro la cancellazione non autorizzata, la modifica e la distruzione; sono conservate in ubicazione separata rispetto ai sistemi sorgenti, presso il fornitore Cloudline Hosting S.r.l. per il sistema ERP, e sono sottoposte a verifica di integrità al momento della scrittura. Le informazioni Restricted e Confidential sono trattate con le misure di riservatezza previste dalla classificazione di appartenenza, e i supporti o i servizi di conservazione sono tracciati in un registro tenuto dal responsabile IT dei backup.\"}, {\"type\": \"paragraph\", \"text\": \"I tempi obiettivo di ripristino (RTO) e il punto obiettivo di recupero (RPO) sono concordati con i proprietari dei beni (Tom Reyes, Owen Blake, Paolo Ferri, Helen Marsh, Ruth Sawyer) e rivisti in occasione del riesame periodico. Il ripristino è eseguito su richiesta del proprietario del bene, autorizzato dal responsabile IT dei backup, e documentato con indicazione della data, del bene interessato, della copia utilizzata e dell'esito. Eventuali scostamenti rispetto alle regole della presente politica sono gestiti come non conformità dell'ISMS.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Prove di ripristino\"}, {\"type\": \"paragraph\", \"text\": \"Almeno una prova di ripristino per ciascun bene classificato Confidential o Restricted è eseguita annualmente, e in occasione di ogni modifica significativa al sistema ERP o all'infrastruttura di backup ospitata da Cloudline Hosting S.r.l. La prova verifica che la copia selezionata sia integra, che il ripristino avvenga entro i tempi obiettivo e che i dati ripristinati siano utilizzabili dai processi di business.\"}, {\"type\": \"paragraph\", \"text\": \"Le prove sono pianificate e supervisionate da Tom Reyes, IT Manager in qualità di responsabile IT dei backup, con la partecipazione del proprietario del bene interessato. L'esito è verbalizzato in un report che riporta data, bene, copia utilizzata, esito e azioni correttive eventuali; i report sono conservati come evidenza documentale dell'ISMS e messi a disposizione dell'audit sull'area IT operations, il cui owner è Tom Reyes. Le azioni correttive emerse dalle prove sono tracciate fino alla chiusura.\"}, {\"type\": \"paragraph\", \"text\": \"Gli esiti delle prove di ripristino confluiscono nel riesame della direzione. I rischi residui emersi dalle prove sono valutati sulla scala 5 per 5 (probabilità per impatto): l'ISMS owner può accettare un rischio residuo di livello 8 o inferiore; un rischio residuo dal livello 9 al 25 non è accettato senza l'approvazione scritta della Managing Director.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Ruoli e approvazione\"}, {\"type\": \"paragraph\", \"text\": \"Ruoli definiti dalla presente politica: Anna Keller, Managing Director, firma la politica e approva per iscritto i rischi residui dal livello 9 al 25; Lucia Marin, Information Security Manager, è ISMS owner, presidia la conformità al controllo 8.13 e accetta i rischi residui di livello 8 o inferiore; Tom Reyes, IT Manager, è responsabile IT dei backup e owner dei beni ERP system, Customer portal ed Employee laptops; Owen Blake, Operations Manager, owner di Product design files (CAD) e Production network; Paolo Ferri, Purchasing Manager, owner di Customer and supplier master data; Helen Marsh, HR Manager, owner di Payroll and personnel records; Ruth Sawyer, Finance Manager, owner di Accounting books; Neil Carver, Data Protection Officer, verifica gli aspetti di protezione dei dati personali nei backup.\"}, {\"type\": \"paragraph\", \"text\": \"La presente politica è approvata da Anna Keller, Managing Director, su proposta di Lucia Marin, Information Security Manager. È riesaminata almeno annualmente e in occasione di cambiamenti significativi dell'infrastruttura, dei fornitori che trattano le informazioni dell'azienda o del perimetro dell'ISMS. La versione approvata è comunicata al personale interessato e resa disponibile a tutti i proprietari dei beni e ai fornitori rilevanti, incluso Cloudline Hosting S.r.l.\"}, {\"type\": \"signature\", \"items\": [\"Anna Keller\", \"Managing Director\", \"Data di approvazione: ____/____/______\"]}]}"
+    },
+    "gate": "stopped",
+    "reason": "write_docx: the arguments do not follow the tool's input schema",
+    "ran": false
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/backup_policy.docx",
+     "title": "Politica di backup - ISMS Acme Components S.r.l. (Controllo 8.13 Allegato A, ISO/IEC 27001:2022)",
+     "blocks": "[{\"type\": \"heading\", \"level\": 1, \"text\": \"Scopo\"}, {\"type\": \"paragraph\", \"text\": \"La presente politica definisce le regole per il backup delle informazioni dell'ISMS di Acme Components S.r.l. (P. IVA IT00000000000), in conformita al controllo 8.13 \\\"Backup\\\" dell'Allegato A della norma ISO/IEC 27001:2022. Lo scopo e mantenere copie di backup complete, integre e disponibili dei dati e dei sistemi aziendali, cosi da consentire il ripristino in caso di perdita, corruzione, danneggiamento o cancellazione accidentale o dolosa delle informazioni, e sostenere i tempi di ripresa operativa definiti dall'organizzazione.\"}, {\"type\": \"paragraph\", \"text\": \"L'azienda conta 86 dipendenti nell'ambito di applicazione e opera nei siti: sede e stabilimento di Via Industria 24, 20871 Vimercate MB, Italy; magazzino di Via Torino 112, 10040 Leini TO, Italy; ufficio commerciale di Viale del Lavoro 8, 37135 Verona VR, Italy. Il controllo 8.13 risulta gia implementato prima dell'avvio del progetto ISMS e la presente politica ne formalizza e ne governa le regole operative.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Ambito\"}, {\"type\": \"paragraph\", \"text\": \"La politica si applica a tutte le informazioni, alle applicazioni e alle infrastrutture comprese nel perimetro dell'ISMS: progettazione, produzione e distribuzione di componenti meccanici di precisione (cuscinetti ed elementi di fissaggio), inclusi acquisti, gestione ordini e fatturazione, supportate dal sistema ERP e dal portale clienti. Sono inoltre inclusi i siti, il personale, i fornitori che trattano le informazioni dell'azienda e i beni elencati nella asset list.\"}, {\"type\": \"paragraph\", \"text\": \"Beni interessati dal backup, con proprietario e classificazione ripresi dalla asset list: ERP system (Application, owner Tom Reyes, classificazione Confidential); Customer portal (Application, owner Tom Reyes, classificazione Internal); Product design files (CAD) (Information, owner Owen Blake, classificazione Restricted); Customer and supplier master data (Information, owner Paolo Ferri, classificazione Confidential); Payroll and personnel records (Information, owner Helen Marsh, classificazione Restricted); Accounting books (Information, owner Ruth Sawyer, classificazione Confidential); Employee laptops (Hardware, owner Tom Reyes, classificazione Internal); Production network (Network, owner Owen Blake, classificazione Internal).\"}, {\"type\": \"paragraph\", \"text\": \"Il sistema ERP e ospitato presso il fornitore Cloudline Hosting S.r.l., che tratta le informazioni dell'azienda e concorre alle attivita di backup e ripristino secondo i livelli di servizio contrattuali. Restano fuori ambito i controlli 8.25, 8.28, 8.30 e 8.31 dell'Allegato A, esclusi dalla Statement of Applicability perche il software non e sviluppato internamente ne da uno sviluppatore outsourced: l'azienda acquista e configura software standard.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Regole di backup e ripristino\"}, {\"type\": \"paragraph\", \"text\": \"Le copie di backup sono effettuate con cadenza definita per ciascun bene in funzione della classificazione: i beni Confidential e Restricted (ERP system, Product design files (CAD), Customer and supplier master data, Payroll and personnel records, Accounting books) sono backuppati quotidianamente, i beni Internal con cadenza settimanale. Il responsabile IT dei backup e Tom Reyes, IT Manager, che definisce il piano di backup, verifica l'esito giornaliero delle operazioni e conserva i log di esecuzione.\"}, {\"type\": \"paragraph\", \"text\": \"Le copie di backup sono cifrate e protette contro la cancellazione non autorizzata, la modifica e la distruzione; sono conservate in ubicazione separata rispetto ai sistemi sorgenti, presso il fornitore Cloudline Hosting S.r.l. per il sistema ERP, e sono sottoposte a verifica di integrita al momento della scrittura. Le informazioni Restricted e Confidential sono trattate con le misure di riservatezza previste dalla classificazione di appartenenza, e i supporti o i servizi di conservazione sono tracciati in un registro tenuto dal responsabile IT dei backup.\"}, {\"type\": \"paragraph\", \"text\": \"I tempi obiettivo di ripristino (RTO) e il punto obiettivo di recupero (RPO) sono concordati con i proprietari dei beni (Tom Reyes, Owen Blake, Paolo Ferri, Helen Marsh, Ruth Sawyer) e rivisti in occasione del riesame periodico. Il ripristino e eseguito su richiesta del proprietario del bene, autorizzato dal responsabile IT dei backup, e documentato con indicazione della data, del bene interessato, della copia utilizzata e dell'esito. Eventuali scostamenti rispetto alle regole della presente politica sono gestiti come non conformita dell'ISMS.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Prove di ripristino\"}, {\"type\": \"paragraph\", \"text\": \"Almeno una prova di ripristino per ciascun bene classificato Confidential o Restricted e eseguita annualmente, e in occasione di ogni modifica significativa al sistema ERP o all'infrastruttura di backup ospitata da Cloudline Hosting S.r.l. La prova verifica che la copia selezionata sia integra, che il ripristino avvenga entro i tempi obiettivo e che i dati ripristinati siano utilizzabili dai processi di business.\"}, {\"type\": \"paragraph\", \"text\": \"Le prove sono pianificate e supervisionate da Tom Reyes, IT Manager in qualita di responsabile IT dei backup, con la partecipazione del proprietario del bene interessato. L'esito e verbalizzato in un report che riporta data, bene, copia utilizzata, esito e azioni correttive eventuali; i report sono conservati come evidenza documentale dell'ISMS e messi a disposizione dell'audit sull'area IT operations, il cui owner e Tom Reyes. Le azioni correttive emerse dalle prove sono tracciate fino alla chiusura.\"}, {\"type\": \"paragraph\", \"text\": \"Gli esiti delle prove di ripristino confluiscono nel riesame della direzione. I rischi residui emersi dalle prove sono valutati sulla scala 5 per 5 (probabilita per impatto): l'ISMS owner puo accettare un rischio residuo di livello 8 o inferiore; un rischio residuo dal livello 9 al 25 non e accettato senza l'approvazione scritta della Managing Director.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Ruoli e approvazione\"}, {\"type\": \"paragraph\", \"text\": \"Ruoli definiti dalla presente politica: Anna Keller, Managing Director, firma la politica e approva per iscritto i rischi residui dal livello 9 al 25; Lucia Marin, Information Security Manager, e ISMS owner, presidia la conformita al controllo 8.13 e accetta i rischi residui di livello 8 o inferiore; Tom Reyes, IT Manager, e responsabile IT dei backup e owner dei beni ERP system, Customer portal ed Employee laptops; Owen Blake, Operations Manager, owner di Product design files (CAD) e Production network; Paolo Ferri, Purchasing Manager, owner di Customer and supplier master data; Helen Marsh, HR Manager, owner di Payroll and personnel records; Ruth Sawyer, Finance Manager, owner di Accounting books; Neil Carver, Data Protection Officer, verifica gli aspetti di protezione dei dati personali nei backup.\"}, {\"type\": \"paragraph\", \"text\": \"La presente politica e approvata da Anna Keller, Managing Director, su proposta di Lucia Marin, Information Security Manager. E riesaminata almeno annualmente e in occasione di cambiamenti significativi dell'infrastruttura, dei fornitori che trattano le informazioni dell'azienda o del perimetro dell'ISMS. La versione approvata e comunicata al personale interessato e resa disponibile a tutti i proprietari dei beni e ai fornitori rilevanti, incluso Cloudline Hosting S.r.l.\"}, {\"type\": \"signature\", \"items\": [\"Anna Keller\", \"Managing Director\", \"Data di approvazione: ____/____/______\"]}]}"
+    },
+    "gate": "stopped",
+    "reason": "write_docx: the arguments do not follow the tool's input schema",
+    "ran": false
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/backup_policy.docx",
+     "title": "Politica di backup - ISMS Acme Components S.r.l. (Controllo 8.13 Allegato A, ISO/IEC 27001:2022)",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scopo"
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente politica definisce le regole per il backup delle informazioni dell'ISMS di Acme Components S.r.l. (P. IVA IT00000000000), in conformita al controllo 8.13 Backup dell'Allegato A della norma ISO/IEC 27001:2022. Lo scopo e mantenere copie di backup complete, integre e disponibili dei dati e dei sistemi aziendali, cosi da consentire il ripristino in caso di perdita, corruzione, danneggiamento o cancellazione accidentale o dolosa delle informazioni, e sostenere i tempi di ripresa operativa definiti dall'organizzazione."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'azienda conta 86 dipendenti nell'ambito di applicazione e opera nei siti: sede e stabilimento di Via Industria 24, 20871 Vimercate MB, Italy; magazzino di Via Torino 112, 10040 Leini TO, Italy; ufficio commerciale di Viale del Lavoro 8, 37135 Verona VR, Italy. Il controllo 8.13 risulta gia implementato prima dell'avvio del progetto ISMS e la presente politica ne formalizza e ne governa le regole operative."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Ambito"
+      },
+      {
+       "type": "paragraph",
+       "text": "La politica si applica a tutte le informazioni, alle applicazioni e alle infrastrutture comprese nel perimetro dell'ISMS: progettazione, produzione e distribuzione di componenti meccanici di precisione (cuscinetti ed elementi di fissaggio), inclusi acquisti, gestione ordini e fatturazione, supportate dal sistema ERP e dal portale clienti. Sono inoltre inclusi i siti, il personale, i fornitori che trattano le informazioni dell'azienda e i beni elencati nella asset list."
+      },
+      {
+       "type": "paragraph",
+       "text": "Beni interessati dal backup, con proprietario e classificazione ripresi dalla asset list: ERP system (Application, owner Tom Reyes, classificazione Confidential); Customer portal (Application, owner Tom Reyes, classificazione Internal); Product design files (CAD) (Information, owner Owen Blake, classificazione Restricted); Customer and supplier master data (Information, owner Paolo Ferri, classificazione Confidential); Payroll and personnel records (Information, owner Helen Marsh, classificazione Restricted); Accounting books (Information, owner Ruth Sawyer, classificazione Confidential); Employee laptops (Hardware, owner Tom Reyes, classificazione Internal); Production network (Network, owner Owen Blake, classificazione Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "Il sistema ERP e ospitato presso il fornitore Cloudline Hosting S.r.l., che tratta le informazioni dell'azienda e concorre alle attivita di backup e ripristino secondo i livelli di servizio contrattuali. Restano fuori ambito i controlli 8.25, 8.28, 8.30 e 8.31 dell'Allegato A, esclusi dalla Statement of Applicability perche il software non e sviluppato internamente ne da uno sviluppatore outsourced: l'azienda acquista e configura software standard."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Regole di backup e ripristino"
+      },
+      {
+       "type": "paragraph",
+       "text": "Le copie di backup sono effettuate con cadenza definita per ciascun bene in funzione della classificazione: i beni Confidential e Restricted (ERP system, Product design files (CAD), Customer and supplier master data, Payroll and personnel records, Accounting books) sono backuppati quotidianamente, i beni Internal con cadenza settimanale. Il responsabile IT dei backup e Tom Reyes, IT Manager, che definisce il piano di backup, verifica l'esito giornaliero delle operazioni e conserva i log di esecuzione."
+      },
+      {
+       "type": "paragraph",
+       "text": "Le copie di backup sono cifrate e protette contro la cancellazione non autorizzata, la modifica e la distruzione; sono conservate in ubicazione separata rispetto ai sistemi sorgenti, presso il fornitore Cloudline Hosting S.r.l. per il sistema ERP, e sono sottoposte a verifica di integrita al momento della scrittura. Le informazioni Restricted e Confidential sono trattate con le misure di riservatezza previste dalla classificazione di appartenenza, e i supporti o i servizi di conservazione sono tracciati in un registro tenuto dal responsabile IT dei backup."
+      },
+      {
+       "type": "paragraph",
+       "text": "I tempi obiettivo di ripristino (RTO) e il punto obiettivo di recupero (RPO) sono concordati con i proprietari dei beni (Tom Reyes, Owen Blake, Paolo Ferri, Helen Marsh, Ruth Sawyer) e rivisti in occasione del riesame periodico. Il ripristino e eseguito su richiesta del proprietario del bene, autorizzato dal responsabile IT dei backup, e documentato con indicazione della data, del bene interessato, della copia utilizzata e dell'esito. Eventuali scostamenti rispetto alle regole della presente politica sono gestiti come non conformita dell'ISMS."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Prove di ripristino"
+      },
+      {
+       "type": "paragraph",
+       "text": "Almeno una prova di ripristino per ciascun bene classificato Confidential o Restricted e eseguita annualmente, e in occasione di ogni modifica significativa al sistema ERP o all'infrastruttura di backup ospitata da Cloudline Hosting S.r.l. La prova verifica che la copia selezionata sia integra, che il ripristino avvenga entro i tempi obiettivo e che i dati ripristinati siano utilizzabili dai processi di business."
+      },
+      {
+       "type": "paragraph",
+       "text": "Le prove sono pianificate e supervisionate da Tom Reyes, IT Manager in qualita di responsabile IT dei backup, con la partecipazione del proprietario del bene interessato. L'esito e verbalizzato in un report che riporta data, bene, copia utilizzata, esito e azioni correttive eventuali; i report sono conservati come evidenza documentale dell'ISMS e messi a disposizione dell'audit sull'area IT operations, il cui owner e Tom Reyes. Le azioni correttive emerse dalle prove sono tracciate fino alla chiusura."
+      },
+      {
+       "type": "paragraph",
+       "text": "Gli esiti delle prove di ripristino confluiscono nel riesame della direzione. I rischi residui emersi dalle prove sono valutati sulla scala 5 per 5 (probabilita per impatto): l'ISMS owner puo accettare un rischio residuo di livello 8 o inferiore; un rischio residuo dal livello 9 al 25 non e accettato senza l'approvazione scritta della Managing Director."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Ruoli e approvazione"
+      },
+      {
+       "type": "paragraph",
+       "text": "Ruoli definiti dalla presente politica: Anna Keller, Managing Director, firma la politica e approva per iscritto i rischi residui dal livello 9 al 25; Lucia Marin, Information Security Manager, e ISMS owner, presidia la conformita al controllo 8.13 e accetta i rischi residui di livello 8 o inferiore; Tom Reyes, IT Manager, e responsabile IT dei backup e owner dei beni ERP system, Customer portal ed Employee laptops; Owen Blake, Operations Manager, owner di Product design files (CAD) e Production network; Paolo Ferri, Purchasing Manager, owner di Customer and supplier master data; Helen Marsh, HR Manager, owner di Payroll and personnel records; Ruth Sawyer, Finance Manager, owner di Accounting books; Neil Carver, Data Protection Officer, verifica gli aspetti di protezione dei dati personali nei backup."
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente politica e approvata da Anna Keller, Managing Director, su proposta di Lucia Marin, Information Security Manager. E riesaminata almeno annualmente e in occasione di cambiamenti significativi dell'infrastruttura, dei fornitori che trattano le informazioni dell'azienda o del perimetro dell'ISMS. La versione approvata e comunicata al personale interessato e resa disponibile a tutti i proprietari dei beni e ai fornitori rilevanti, incluso Cloudline Hosting S.r.l."
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Anna Keller",
+        "Managing Director"
+       ]
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/backup_policy.docx",
+  "seconds": 249.38,
+  "tokens_in": 25723,
+  "tokens_out": 5656,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/acme/isms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/backup_policy.docx",
+     "title": "Politica di backup - ISMS Acme Components S.r.l. (Controllo 8.13 Allegato A, ISO/IEC 27001:2022)",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scopo"
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente politica definisce le regole per il backup delle informazioni dell'ISMS di Acme Components S.r.l. (P. IVA IT00000000000) in conformità al controllo 8.13 \"Backup delle informazioni\" dell'Allegato A della norma ISO/IEC 27001:2022. Lo scopo è garantire che copie complete e affidabili delle informazioni e dei software necessari siano effettuate, conservate e verificate regolarmente, in modo da consentire il ripristino delle operazioni in caso di perdita, danneggiamento o corruzione dei dati, in coerenza con gli obiettivi di continuità operativa definiti dall'Information Security Manager Lucia Marin."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'azienda, con 86 dipendenti nell'ambito del sistema di gestione, progetta, produce e distribuisce componenti meccanici di precisione (cuscinetti e elementi di fissaggio), incluse le attività di acquisto, gestione ordini e fatturazione, supportate dal sistema ERP e dal portale clienti: la disponibilità e l'integrità di tali informazioni sono quindi essenziali."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Ambito"
+      },
+      {
+       "type": "paragraph",
+       "text": "La politica si applica a tutte le informazioni, le applicazioni e le infrastrutture dei tre siti dell'azienda: sede e stabilimento di Via Industria 24, 20871 Vimercate MB, Italy; magazzino di Via Torino 112, 10040 Leini TO, Italy; ufficio commerciale di Viale del Lavoro 8, 37135 Verona VR, Italy."
+      },
+      {
+       "type": "paragraph",
+       "text": "Gli asset inclusi nell'ambito del backup, con il relativo proprietario e la classificazione risultanti dall'asset list, sono: ERP system (Application, owner Tom Reyes, Confidential); Customer portal (Application, owner Tom Reyes, Internal); Product design files (CAD) (Information, owner Owen Blake, Restricted); Customer and supplier master data (Information, owner Paolo Ferri, Confidential); Payroll and personnel records (Information, owner Helen Marsh, Restricted); Accounting books (Information, owner Ruth Sawyer, Confidential); Employee laptops (Hardware, owner Tom Reyes, Internal); Production network (Network, owner Owen Blake, Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "Il sistema ERP è ospitato dal fornitore Cloudline Hosting S.r.l., che tratta le informazioni dell'azienda: il fornitore è tenuto a garantire i backup secondo i livelli di servizio contrattuali e a fornire evidenza della loro esecuzione. Restano fuori ambito le informazioni gestite direttamente dai fornitori per conto dell'azienda nei limiti dei rispettivi contratti, in particolare PayrollPlus S.p.A. per l'elaborazione delle paghe."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Regole di backup e ripristino"
+      },
+      {
+       "type": "paragraph",
+       "text": "Le copie di backup sono effettuate con frequenza definita per ciascun asset in funzione della criticità e della classificazione: giornaliera per il sistema ERP (Confidential) e per i dati anagrafici di clienti e fornitori (Confidential), giornaliera per i registri contabili (Confidential), settimanale per i file di progettazione di prodotto CAD (Restricted) e per le paghe e i registri del personale (Restricted), settimanale per il portale clienti, i laptop dei dipendenti e la rete di produzione (Internal). Il IT Manager Tom Reyes, responsabile IT dei backup, definisce e mantiene il piano operativo di backup."
+      },
+      {
+       "type": "paragraph",
+       "text": "Le copie sono conservate in numero minimo di due con separazione di sede, di cui una fuori sede presso il fornitore Cloudline Hosting S.r.l., per un periodo di ritenzione di almeno 12 mesi, salvo diversi obblighi di legge o di contratto. I supporti e i dati in backup sono protetti con cifratura e con controlli di accesso coerenti con la classificazione dell'asset di origine; l'etichettatura, il trasporto e lo smaltimento dei supporti seguono le regole della gestione dei supporti di memorizzazione."
+      },
+      {
+       "type": "paragraph",
+       "text": "Il ripristino è eseguito dal IT Manager Tom Reyes o da un suo delegato su richiesta del proprietario dell'asset, che verifica e conferma la completezza e la correttezza dei dati ripristinati. In caso di incidente che comporti la perdita di informazioni, il ripristino è attivato secondo i tempi di ripresa definiti nel piano di continuità operativa e l'evento è registrato e analizzato per individuare le azioni correttive."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Prove di ripristino"
+      },
+      {
+       "type": "paragraph",
+       "text": "Almeno una volta all'anno, e comunque dopo ogni modifica significativa al sistema ERP o all'infrastruttura di backup, il IT Manager Tom Reyes pianifica ed esegue prove di ripristino su un campione di asset rappresentativo delle diverse classificazioni, includendo almeno il sistema ERP ospitato da Cloudline Hosting S.r.l. e i file di progettazione di prodotto CAD."
+      },
+      {
+       "type": "paragraph",
+       "text": "Ciascuna prova è documentata con data, asset interessato, esito, tempi di ripristino effettivi e scostamenti rispetto ai tempi attesi; le non conformità rilevate sono trattate come non conformità dell'ISMS con azioni correttive e relative scadenze. I risultati delle prove sono messi a disposizione dell'Information Security Manager Lucia Marin e sono considerati nel programma di audit interno, che per l'area IT operations è di competenza di Tom Reyes."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Ruoli e approvazione"
+      },
+      {
+       "type": "paragraph",
+       "text": "Anna Keller, Managing Director, approva la presente politica e le sue revisioni. Lucia Marin, Information Security Manager, è proprietaria dell'ISMS, verifica l'attuazione della politica e riferisce alla direzione. Tom Reyes, IT Manager, è il responsabile IT dei backup: definisce il piano di backup, ne sorveglia l'esecuzione, conserva le evidenze ed esegue le prove di ripristino. I proprietari degli asset (Owen Blake per i file CAD e la rete di produzione, Paolo Ferri per i dati anagrafici di clienti e fornitori, Helen Marsh per paghe e registri del personale, Ruth Sawyer per i registri contabili) verificano l'avvenuto ripristino dei dati di propria competenza."
+      },
+      {
+       "type": "paragraph",
+       "text": "La politica è riesaminata almeno annualmente e in occasione di cambiamenti significativi degli asset, dei fornitori che trattano le informazioni dell'azienda o del perimetro dell'ISMS. Le violazioni della presente politica sono gestite secondo il processo di gestione degli incidenti e delle non conformità dell'ISMS."
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Anna Keller",
+        "Managing Director",
+        "Acme Components S.r.l."
+       ]
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Documento creato: **/acme/isms/backup_policy.docx**"
+ }
+}

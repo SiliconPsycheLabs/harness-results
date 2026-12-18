@@ -1,0 +1,233 @@
+{
+ "request": "procedure_incident-en",
+ "kind": "procedure_incident",
+ "language": "en",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/acme/isms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/incident_management_procedure.docx",
+     "title": "Incident Management Procedure",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Purpose"
+      },
+      {
+       "type": "paragraph",
+       "text": "This procedure defines how Acme Components S.r.l. identifies, reports, handles and learns from information security incidents, in accordance with the Annex A controls 5.24 to 5.28 of ISO/IEC 27001:2022. Its aim is to ensure a consistent and effective response to events that threaten the confidentiality, integrity or availability of the information of Acme Components S.r.l., including information held by suppliers that handle the company's information."
+      },
+      {
+       "type": "paragraph",
+       "text": "The procedure is owned by Lucia Marin, Information Security Manager, and is approved by Anna Keller, Managing Director."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scope"
+      },
+      {
+       "type": "paragraph",
+       "text": "The procedure applies to all information security incidents affecting the ISMS scope of Acme Components S.r.l.: design, manufacture and distribution of precision mechanical components (bearings and fasteners), including purchasing, order handling and invoicing, supported by the ERP system and the customer portal. It covers the 86 employees in the scope and all sites: Headquarters and plant at Via Industria 24, 20871 Vimercate MB, Italy; Warehouse at Via Torino 112, 10040 Leini TO, Italy; Sales office at Viale del Lavoro 8, 37135 Verona VR, Italy."
+      },
+      {
+       "type": "paragraph",
+       "text": "It covers all assets in the asset list, whatever their classification (Confidential, Restricted or Internal), including the ERP system and the customer portal owned by Tom Reyes, the product design files (CAD) owned by Owen Blake, the customer and supplier master data owned by Paolo Ferri, the payroll and personnel records owned by Helen Marsh, the accounting books owned by Ruth Sawyer, the employee laptops owned by Tom Reyes and the production network owned by Owen Blake. It also covers incidents caused by or involving the suppliers that handle the company's information: Northwind Bearings Ltd, Cloudline Hosting S.r.l., PayrollPlus S.p.A. and Vigilanza Lombarda S.r.l."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Reporting an incident"
+      },
+      {
+       "type": "paragraph",
+       "text": "Any employee, contractor or supplier representative who notices a suspected or actual information security incident, or a weakness that could lead to one, must report it without delay. The person who receives incident reports for the ISMS is Lucia Marin, Information Security Manager, who is reachable at the Headquarters and plant at Via Industria 24, 20871 Vimercate MB, Italy. Reports may also be made to Tom Reyes, IT Manager, who passes them to the Information Security Manager the same day."
+      },
+      {
+       "type": "paragraph",
+       "text": "The report states what was noticed, when and where, the systems or information involved and any action already taken. The reporter does not investigate on their own and does not attempt to remove evidence, so that the cause can be established later. Lucia Marin, Information Security Manager, records every report in the incident register, acknowledges it to the reporter and assigns an initial assessment of the impact."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Handling and escalation"
+      },
+      {
+       "type": "paragraph",
+       "text": "Lucia Marin, Information Security Manager, assesses each incident, classifies its severity and appoints the person who handles it, normally the owner of the asset affected: Tom Reyes for the ERP system, the customer portal and the employee laptops, Owen Blake for the product design files (CAD) and the production network, Paolo Ferri for the customer and supplier master data, Helen Marsh for the payroll and personnel records, and Ruth Sawyer for the accounting books. The handling steps are containment, assessment of the damage, eradication of the cause and recovery of normal operation, with every action recorded in the incident register."
+      },
+      {
+       "type": "paragraph",
+       "text": "Escalation follows the organisation chart. Incidents affecting more than one site, or the ERP system or the customer portal, are escalated at once to Lucia Marin, Information Security Manager, and to Tom Reyes, IT Manager. Incidents involving the suppliers that handle the company's information are escalated to the manager of the relevant area: Paolo Ferri, Purchasing Manager, for Northwind Bearings Ltd and Cloudline Hosting S.r.l., Helen Marsh, HR Manager, for PayrollPlus S.r.l., and Owen Blake, Operations Manager, for Vigilanza Lombarda S.r.l. All incidents rated high are reported to Anna Keller, Managing Director."
+      },
+      {
+       "type": "paragraph",
+       "text": "Where a personal data breach is suspected or confirmed, the person who must be told is Neil Carver, Data Protection Officer, without undue delay and in any case within 24 hours of the report, so that Neil Carver can decide on the notification to the supervisory authority and to the persons concerned. Where the incident may lead to a residual risk above the risk appetite, that is a residual risk from level 9 to 25 on the 5 by 5 scale, it is not accepted without the written approval of Anna Keller, Managing Director; Lucia Marin, Information Security Manager, may accept a residual risk of level 8 or lower."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Lessons learned"
+      },
+      {
+       "type": "paragraph",
+       "text": "Once an incident is closed, Lucia Marin, Information Security Manager, holds a review with the people who handled it and with the owner of the asset affected, within ten working days of closure. The review records the cause, what worked in the response, what delayed it, and the actions needed to stop the incident recurring, with an owner and a due date for each action."
+      },
+      {
+       "type": "paragraph",
+       "text": "The actions and their status are tracked by Lucia Marin, Information Security Manager, and reported to Anna Keller, Managing Director, in the management review. Trends taken from the incident register feed the risk assessment and the treatment plan of the ISMS of Acme Components S.r.l., and may lead to a change of this procedure, which is approved by Anna Keller, Managing Director. This closes the loop required by Annex A control 5.28, lessons learned from information security incidents."
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/incident_management_procedure.docx",
+  "seconds": 66.91,
+  "tokens_in": 10433,
+  "tokens_out": 1529,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/acme/isms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/incident_management_procedure.docx",
+     "title": "Incident Management Procedure",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Purpose"
+      },
+      {
+       "type": "paragraph",
+       "text": "This procedure defines how information security incidents are reported, handled and learned from at Acme Components S.r.l., in line with the Annex A controls 5.24 to 5.28 of ISO/IEC 27001:2022 (incident management planning and preparation, incident management reporting and learning from incidents). It applies to the ISMS scope: design, manufacture and distribution of precision mechanical components (bearings and fasteners), including purchasing, order handling and invoicing, supported by the ERP system and the customer portal."
+      },
+      {
+       "type": "paragraph",
+       "text": "The goal is to ensure that every information security event affecting the information of Acme Components S.r.l. is recognised, communicated and responded to in a consistent and timely way, so that adverse consequences are limited and the knowledge gained is fed back into the ISMS. The procedure is owned by Lucia Marin, Information Security Manager, and is approved by Anna Keller, Managing Director."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scope"
+      },
+      {
+       "type": "paragraph",
+       "text": "This procedure covers all incidents, and events that may become incidents, that affect the confidentiality, integrity or availability of the information and information assets of Acme Components S.r.l. at all sites: Headquarters and plant: Via Industria 24, 20871 Vimercate MB, Italy; Warehouse: Via Torino 112, 10040 Leini TO, Italy; Sales office: Viale del Lavoro 8, 37135 Verona VR, Italy."
+      },
+      {
+       "type": "paragraph",
+       "text": "It covers the assets in the asset list, among them the ERP system (Application, owner Tom Reyes, Confidential), the Customer portal (Application, owner Tom Reyes, Internal), the Product design files (CAD) (Information, owner Owen Blake, Restricted), Customer and supplier master data (Information, owner Paolo Ferri, Confidential), Payroll and personnel records (Information, owner Helen Marsh, Restricted), Accounting books (Information, owner Ruth Sawyer, Confidential), Employee laptops (Hardware, owner Tom Reyes, Internal) and the Production network (Network, owner Owen Blake, Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "It also covers incidents caused by, or reported by, the suppliers that handle the company's information: Northwind Bearings Ltd (raw bearings and steel components), Cloudline Hosting S.r.l. (hosting of the ERP system), PayrollPlus S.p.A. (outsourced payroll processing) and Vigilanza Lombarda S.r.l. (physical security of the headquarters). All 86 employees in the scope, and the contractors working on their behalf, must follow this procedure."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Reporting an incident"
+      },
+      {
+       "type": "paragraph",
+       "text": "Any employee, contractor or supplier representative who observes a suspected or actual information security incident, or a weakness that could lead to one, must report it without delay. Reports are made to Lucia Marin, Information Security Manager, who is the person that receives incident reports for the ISMS; reports may also be raised through the IT Manager Tom Reyes, who forwards them to the Information Security Manager the same day."
+      },
+      {
+       "type": "paragraph",
+       "text": "Each report records, as far as known at the time: date and time of the observation, date and time of the event, who reported it, a description of what was observed, the systems, sites or people involved, and any action already taken. The Information Security Manager logs the report in the incident register, assigns a reference number and acknowledges it to the reporter."
+      },
+      {
+       "type": "paragraph",
+       "text": "Where the incident involves a personal data breach, the Information Security Manager must tell Neil Carver, Data Protection Officer, without undue delay so that the Data Protection Officer can assess whether the breach must be notified to the supervisory authority and to the affected individuals. Reports concerning the payroll and personnel records are also communicated to Helen Marsh, HR Manager, and reports concerning customer or supplier data to Paolo Ferri, Purchasing Manager."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Handling and escalation"
+      },
+      {
+       "type": "paragraph",
+       "text": "The Information Security Manager assesses each reported incident, classifies its severity on the 5 by 5 scale used by the ISMS (likelihood times impact), appoints a handler and records the containment, eradication and recovery actions. The owner of the affected asset takes part in the response: Tom Reyes for the ERP system, the Customer portal and the Employee laptops, Owen Blake for the Product design files (CAD) and the Production network, Paolo Ferri for Customer and supplier master data, Helen Marsh for Payroll and personnel records, and Ruth Sawyer for the Accounting books."
+      },
+      {
+       "type": "paragraph",
+       "text": "Escalation rules: incidents of level 8 or lower are handled by the Information Security Manager, who may accept the residual risk within that limit. Incidents of level 9 to 25, and any incident that stops the ERP system or the customer portal for more than four working hours, affects the plant or the warehouse operations, or involves a supplier, are escalated in writing to Anna Keller, Managing Director, for approval of the response and of any residual risk. Incidents involving a personal data breach are escalated in parallel to Neil Carver, Data Protection Officer. Incidents involving a supplier are communicated to the contact of the supplier concerned and, where relevant, to Paolo Ferri, Purchasing Manager."
+      },
+      {
+       "type": "paragraph",
+       "text": "Evidence is preserved throughout the response: logs, screenshots, copies of affected files and the record of every action taken with its date, time and the person who performed it. The incident register is kept by the Information Security Manager and is available to the internal audit of the area Information security management, owned by Lucia Marin, and to the audit of the area Data protection and compliance, owned by Neil Carver."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Lessons learned"
+      },
+      {
+       "type": "paragraph",
+       "text": "Once an incident is closed, the Information Security Manager holds a review with the handler, the owner of the affected asset and any other person involved, within ten working days of closure. The review records the root cause, what worked well in the response, what delayed it, and the corrective actions with an owner and a due date."
+      },
+      {
+       "type": "paragraph",
+       "text": "The lessons learned are summarised in the incident register and shared, without personal data, with the people concerned and with top management. Where a lesson requires a change, the Information Security Manager updates this procedure, the asset list, the risk assessment or the relevant Annex A control, and submits the change to Anna Keller, Managing Director, for approval. The Information Security Manager reports the incidents of the period, their trends and the status of the corrective actions to top management at the ISMS management review."
+      },
+      {
+       "type": "paragraph",
+       "text": "Approval of this procedure: Anna Keller, Managing Director. Owner of this procedure: Lucia Marin, Information Security Manager."
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/incident_management_procedure.docx"
+ }
+}

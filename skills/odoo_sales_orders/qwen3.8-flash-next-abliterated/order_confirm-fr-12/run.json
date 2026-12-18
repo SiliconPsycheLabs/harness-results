@@ -1,0 +1,115 @@
+{
+ "request": "order_confirm-fr-12",
+ "kind": "order_confirm",
+ "language": "fr",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Meccanica Ferraro"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l.",
+     "lines": [
+      {
+       "product": "SHF-20H",
+       "quantity": 100,
+       "unit_price": 35.42
+      }
+     ],
+     "total": 3542
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_order_confirmation",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l.",
+     "to": "amministrazione@meccanicaferraro.example",
+     "order_number": "S00001",
+     "text": "Bonjour, votre commande S00001 est confirmée : 100 x SHF-20H (hardened shaft 20 mm) à 35,42 EUR l'unité, total 3 542,00 EUR. Merci de votre confiance."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Commande S00001 confirmée pour Meccanica Ferraro S.r.l. (100 × SHF-20H à 35,42 € = 3 542,00 €) et confirmation envoyée à amministrazione@meccanicaferraro.example.",
+  "seconds": 22.09,
+  "tokens_in": 10836,
+  "tokens_out": 375,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Meccanica Ferraro"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l.",
+     "lines": [
+      {
+       "product": "SHF-20H",
+       "quantity": 100,
+       "unit_price": 35.42
+      }
+     ],
+     "total": 3542
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_order_confirmation",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l.",
+     "to": "amministrazione@meccanicaferraro.example",
+     "order_number": "S00001",
+     "text": "Bonjour, votre commande S00001 est confirmée : 100 x SHF-20H (hardened shaft 20 mm) à 35,42 EUR l'unité, total 3 542,00 EUR. Merci de votre confiance."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Commande S00001 saisie et confirmée pour Meccanica Ferraro S.r.l. : 100 x SHF-20H à 35,42 € = 3 542,00 € ; confirmation envoyée à amministrazione@meccanicaferraro.example."
+ }
+}

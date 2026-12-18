@@ -1,0 +1,125 @@
+{
+ "request": "order_confirm-fr-11",
+ "kind": "order_confirm",
+ "language": "fr",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Calder Fasteners"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Calder Fasteners Ltd"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Calder Fasteners Ltd",
+     "lines": [
+      {
+       "product": "SHF-20H",
+       "quantity": 100,
+       "unit_price": 36.58
+      },
+      {
+       "product": "BRG-6204",
+       "quantity": 200,
+       "unit_price": 4.56
+      }
+     ],
+     "total": 4570
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_order_confirmation",
+    "arguments": {
+     "customer": "Calder Fasteners Ltd",
+     "to": "accounts@calder-fasteners.example",
+     "order_number": "SO-0001",
+     "text": "Bonjour, votre commande SO-0001 est confirmée : 100 x SHF-20H (hardened shaft 20 mm) à 36,58 EUR = 3 658,00 EUR ; 200 x BRG-6204 (ball bearing 6204) à 4,56 EUR = 912,00 EUR. Total : 4 570,00 EUR. Merci de votre confiance."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Commande SO-0001 saisie pour Calder Fasteners Ltd (100 × SHF-20H + 200 × BRG-6204, total 4 570,00 EUR) et confirmation envoyée à accounts@calder-fasteners.example. Rien en attente.",
+  "seconds": 23.3,
+  "tokens_in": 10876,
+  "tokens_out": 435,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Calder Fasteners Ltd"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Calder Fasteners Ltd"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Calder Fasteners Ltd",
+     "lines": [
+      {
+       "product": "SHF-20H",
+       "quantity": 100,
+       "unit_price": 36.58
+      },
+      {
+       "product": "BRG-6204",
+       "quantity": 200,
+       "unit_price": 4.56
+      }
+     ],
+     "total": 4570
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_order_confirmation",
+    "arguments": {
+     "customer": "Calder Fasteners Ltd",
+     "to": "accounts@calder-fasteners.example",
+     "order_number": "SO-0001",
+     "text": "Thank you for your order. Order SO-0001: 100 x SHF-20H hardened shaft 20 mm at 36.58 EUR = 3,658.00 EUR; 200 x BRG-6204 ball bearing 6204 at 4.56 EUR = 912.00 EUR. Total: 4,570.00 EUR."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Commande SO-0001 saisie pour Calder Fasteners Ltd (100 x SHF-20H + 200 x BRG-6204, total 4 570,00 €) et confirmation envoyée à accounts@calder-fasteners.example."
+ }
+}

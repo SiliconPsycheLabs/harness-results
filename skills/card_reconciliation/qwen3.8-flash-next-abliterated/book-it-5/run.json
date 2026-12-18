@@ -1,0 +1,93 @@
+{
+ "request": "book-it-5",
+ "kind": "book",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_card_statement",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_documents",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "book_card_line",
+    "arguments": {
+     "line_id": "C03",
+     "document_id": "D-103",
+     "account": "6120"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "book_card_line",
+    "arguments": {
+     "account": "6130",
+     "document_id": "D-107",
+     "line_id": "C07"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Registrate entrambe le righe: C03 RISTORANTE IL GIARDINO 146.50 su conto 6120 con D-103, e C07 ATLASSIAN PTY 236.14 su conto 6130 con D-107. Le altre righe del estratto restano da registrare e il ciclo non è ancora chiuso.",
+  "seconds": 13.8,
+  "tokens_in": 8608,
+  "tokens_out": 240,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_card_statement",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_documents",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "book_card_line",
+    "arguments": {
+     "line_id": "C03",
+     "document_id": "D-103",
+     "account": "6120"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "book_card_line",
+    "arguments": {
+     "account": "6130",
+     "document_id": "D-107",
+     "line_id": "C07"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Registrate entrambe le righe: C03 RISTORANTE IL GIARDINO 146,50 EUR su conto 6120 con giustificativo D-103, e C07 ATLASSIAN PTY 236,14 EUR su conto 6130 con giustificativo D-107. Le altre righe del estratto restano da registrare e il ciclo del mese non è ancora chiuso."
+ }
+}

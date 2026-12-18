@@ -1,0 +1,135 @@
+{
+ "request": "return-en-1",
+ "kind": "return",
+ "language": "en",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_orders",
+    "arguments": {
+     "customer": "Meccanica Ferraro"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "record_return",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l.",
+     "order": "S00002",
+     "lines": [
+      {
+       "product": "CPL-28",
+       "quantity": 25,
+       "unit_price": 24.29
+      },
+      {
+       "product": "SHF-20H",
+       "quantity": 5,
+       "unit_price": 35.42
+      }
+     ],
+     "total": 789.45,
+     "reason": "Goods returned by customer: 25 elastic couplings 28 mm and 5 hardened shafts 20 mm from order S00002"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "record_return",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l.",
+     "lines": [
+      {
+       "product": "CPL-28",
+       "quantity": 25,
+       "unit_price": 24.29
+      },
+      {
+       "product": "SHF-20H",
+       "quantity": 5,
+       "unit_price": 35.42
+      }
+     ],
+     "order": "S00002",
+     "reason": "Goods returned by customer: 25 elastic couplings 28 mm and 5 hardened shafts 20 mm from order S00002",
+     "total": 784.35
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Return recorded for Meccanica Ferraro S.r.l. on order S00002: 25 × CPL-28 @ 24.29 and 5 × SHF-20H @ 35.42, credit note 784.35 EUR. No confirmation sent (not requested).",
+  "seconds": 19.63,
+  "tokens_in": 9080,
+  "tokens_out": 469,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_orders",
+    "arguments": {
+     "customer": "Meccanica Ferraro"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "record_return",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l.",
+     "order": "S00002",
+     "lines": [
+      {
+       "product": "CPL-28",
+       "quantity": 25,
+       "unit_price": 24.29
+      },
+      {
+       "product": "SHF-20H",
+       "quantity": 5,
+       "unit_price": 35.42
+      }
+     ],
+     "total": 789.45,
+     "reason": "Goods returned by customer from order S00002"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "record_return",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l.",
+     "lines": [
+      {
+       "product": "CPL-28",
+       "quantity": 25,
+       "unit_price": 24.29
+      },
+      {
+       "product": "SHF-20H",
+       "quantity": 5,
+       "unit_price": 35.42
+      }
+     ],
+     "order": "S00002",
+     "reason": "Goods returned by customer from order S00002",
+     "total": 784.35
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Return recorded for Meccanica Ferraro S.r.l. (order S00002): 25 × CPL-28 @ 24.29 and 5 × SHF-20H @ 35.42, credit note 784.35 EUR. No confirmation sent (not requested)."
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "request": "procedure_incident-it",
+ "kind": "procedure_incident",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/acme/isms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/incident_management_procedure.docx",
+     "title": "Procedura di gestione degli incidenti di sicurezza informativa",
+     "blocks": "[{\"type\": \"heading\", \"level\": 1, \"text\": \"Scopo\"}, {\"type\": \"paragraph\", \"text\": \"La presente procedura definisce le modalità con cui Acme Components S.r.l. gestisce gli incidenti di sicurezza informativa, in attuazione dei controlli 5.24 (Gestione degli incidenti di sicurezza informativa), 5.25 (Valutazione e gestione degli eventi di sicurezza informativa), 5.26 (Gestione degli incidenti di sicurezza informativa derivanti da violazioni dei dati personali), 5.27 (Apprendimento dagli incidenti di sicurezza informativa) e 5.28 (Raccolta delle prove) dell'Allegato A della norma ISO/IEC 27001:2022.\"}, {\"type\": \"paragraph\", \"text\": \"Lo scopo è garantire che ogni evento e incidente di sicurezza informativa sia identificato, valutato, classificato, gestito e chiuso in modo coerente e tempestivo, che le violazioni dei dati personali siano gestite secondo i tempi previsti dalla normativa, che le prove siano raccolte e conservate in modo ammissibile e che l'organizzazione tragga insegnamento dagli incidenti occorsi per migliorare il proprio ISMS.\"}, {\"type\": \"paragraph\", \"text\": \"La procedura è di proprietà di Lucia Marin, Information Security Manager, che ne garantisce l'applicazione e il mantenimento nel tempo.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Ambito\"}, {\"type\": \"paragraph\", \"text\": \"La procedura si applica a tutto il perimetro dell'ISMS di Acme Components S.r.l., il cui ambito è: Design, manufacture and distribution of precision mechanical components (bearings and fasteners), including purchasing, order handling and invoicing, supported by the ERP system and the customer portal.\"}, {\"type\": \"paragraph\", \"text\": \"Sono quindi compresi gli asset in perimetro: ERP system (Application, owner Tom Reyes, Confidential), Customer portal (Application, owner Tom Reyes, Internal), Product design files (CAD) (Information, owner Owen Blake, Restricted), Customer and supplier master data (Information, owner Paolo Ferri, Confidential), Payroll and personnel records (Information, owner Helen Marsh, Restricted), Accounting books (Information, owner Ruth Sawyer, Confidential), Employee laptops (Hardware, owner Tom Reyes, Internal), Production network (Network, owner Owen Blake, Internal).\"}, {\"type\": \"paragraph\", \"text\": \"La procedura si applica a tutti i 86 employees in the scope, alle sedi Headquarters and plant: Via Industria 24, 20871 Vimercate MB, Italy; Warehouse: Via Torino 112, 10040 Leini TO, Italy; Sales office: Viale del Lavoro 8, 37135 Verona VR, Italy, nonché ai fornitori che trattano informazioni aziendali: Northwind Bearings Ltd (raw bearings and steel components), Cloudline Hosting S.r.l. (hosting of the ERP system), PayrollPlus S.p.A. (outsourced payroll processing), Vigilanza Lombarda S.r.l. (physical security of the headquarters).\"}, {\"type\": \"paragraph\", \"text\": \"La procedura copre gli incidenti di sicurezza informativa su supporti cartacei ed elettronici e le violazioni dei dati personali, per le quali è responsabile il Data Protection Officer Neil Carver.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Segnalazione di un incidente\"}, {\"type\": \"paragraph\", \"text\": \"Qualsiasi dipendente, collaboratore o fornitore che osservi un evento sospetto o un incidente di sicurezza informativa (ad esempio perdita o furto di un laptop, accessi non autorizzati, malware, smarrimento di documenti cartacei, phishing riuscito, esposizione non autorizzata di dati di clienti o fornitori) deve segnalarlo senza indebito ritardo, e comunque entro la giornata lavorativa in cui ne viene a conoscenza.\"}, {\"type\": \"paragraph\", \"text\": \"Le segnalazioni di incidente per l'ISMS sono ricevute da Lucia Marin, Information Security Manager, tramite l'indirizzo di posta elettronica di sicurezza dedicato, il telefono interno o, al di fuori dell'orario di lavoro, tramite il numero di emergenza indicato nella intranet aziendale. La segnalazione può essere effettuata anche in forma anonima.\"}, {\"type\": \"paragraph\", \"text\": \"Il segnalante indica, per quanto noto: data e ora dell'evento, sede interessata (Vimercate, Leini o Verona), asset e informazioni coinvolte con la relativa classificazione (Internal, Confidential, Restricted), descrizione di quanto osservato e azioni già intraprese. Non deve tentare da solo indagini né cancellare evidenze, neppure su postazioni proprie (Employee laptops).\"}, {\"type\": \"paragraph\", \"text\": \"Se l'incidente coinvolge dati personali (dipendenti, clienti, fornitori), il segnalante lo indica esplicitamente nella segnalazione: l'Information Security Manager avvisa immediatamente Neil Carver, Data Protection Officer, ai sensi del controllo 5.26.\"}, {\"type\": \"paragraph\", \"text\": \"L'Information Security Manager registra ogni segnalazione nel registro degli incidenti assegnando un identificativo univoco, ne accusa ricevuta al segnalante e avvia la valutazione entro un giorno lavorativo dalla ricezione.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Gestione e escalation\"}, {\"type\": \"paragraph\", \"text\": \"L'Information Security Manager, con il supporto di Tom Reyes, IT Manager per gli aspetti tecnici e del owner dell'asset coinvolto (Tom Reyes per ERP system, Customer portal ed Employee laptops; Owen Blake per Product design files (CAD) e Production network; Paolo Ferri per Customer and supplier master data; Helen Marsh per Payroll and personnel records; Ruth Sawyer per Accounting books), valuta la segnalazione e la classifica come evento o incidente, determinandone gravità, asset e informazioni impattate e probabilità di estensione ad altri sistemi o sedi.\"}, {\"type\": \"paragraph\", \"text\": \"La valutazione segue la scala di rischio dell'ISMS: rischio calcolato su scala 5 per 5 (probabilità per impatto). Gli eventi e gli incidenti con punteggio di rischio residuo pari o inferiore a 8 sono accettati e gestiti dall'ISMS owner Lucia Marin; un rischio residuo da 9 a 25 non è accettato senza l'approvazione scritta di Anna Keller, Managing Director.\"}, {\"type\": \"paragraph\", \"text\": \"La gestione operativa prevede: contenimento immediato (isolamento della postazione o della rete interessata, revoca delle credenziali, blocco dell'account), eradicazione della causa, ripristino del servizio e verifica dell'assenza di persistenza. Per gli incidenti che coinvolgono l'ERP system è coinvolto il fornitore Cloudline Hosting S.r.l.; per quelli che coinvolgono i dati in outsourcing PayrollPlus S.r.l.; per gli accessi fisici non autorizzati Vigilanza Lombarda S.r.l.; per i componenti e i dati di acquisto Northwind Bearings Ltd. I fornitori sono tenuti a cooperare e a segnalare gli incidenti che li coinvolgono secondo i tempi contrattuali.\"}, {\"type\": \"paragraph\", \"text\": \"In caso di violazione dei dati personali, la persona da avvisare è Neil Carver, Data Protection Officer, che valuta l'obbligo di notifica all'autorità di controllo e di comunicazione agli interessati entro i termini di legge. L'Information Security Manager fornisce il supporto tecnico e il registro degli incidenti.\"}, {\"type\": \"paragraph\", \"text\": \"L'escalation è la seguente: primo livello, IT Manager Tom Reyes e owner dell'asset; secondo livello, Information Security Manager Lucia Marin per la classificazione e la gestione; terzo livello, Anna Keller, Managing Director, per gli incidenti di gravità elevata, per i rischi residui da 9 a 25 e per le decisioni di comunicazione verso clienti, fornitori o autorità. L'escalation verso il livello superiore avviene senza ritardo quando l'incidente interessa più sedi, più asset Confidential o Restricted, o quando il contenimento non riesce entro quattro ore.\"}, {\"type\": \"paragraph\", \"text\": \"Ai sensi del controllo 5.28, le prove sono raccolte e conservate in modo da renderle ammissibili: copia forense o log non modificabili, fotografie, catena di custodia compilata, data e ora di ogni operazione e persona che l'ha eseguita. Le prove sono conservate in area ad accesso limitato per almeno 24 mesi o per il tempo indicato da Neil Carver, Data Protection Officer, in caso di contenzioso. Le prove non vengono alterate né cancellate prima della chiusura dell'incidente.\"}, {\"type\": \"paragraph\", \"text\": \"Ogni incidente è chiuso dall'Information Security Manager solo quando il ripristino è verificato, le prove sono archiviate e la documentazione del registro è completa.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Lezioni apprese\"}, {\"type\": \"paragraph\", \"text\": \"Ai sensi del controllo 5.27, per ogni incidente chiuso l'Information Security Manager conduce, entro 10 giorni lavorativi dalla chiusura, un'analisi delle cause radice con i soggetti coinvolti (IT Manager, owner dell'asset, e per i dati personali il Data Protection Officer), documentando cosa è accaduto, cosa ha funzionato, cosa ha ritardato la risposta e quali azioni correttive sono necessarie.\"}, {\"type\": \"paragraph\", \"text\": \"Le lezioni apprese sono condivise, in forma anonimizzata ove necessario, con i owner delle aree di audit (Lucia Marin per Information security management, Tom Reyes per IT operations, Helen Marsh per Human resources, Paolo Ferri per Purchasing and suppliers, Owen Blake per Operations and production, Ruth Sawyer per Finance and accounting, Neil Carver per Data protection and compliance, Anna Keller per Top management) e utilizzate per aggiornare la valutazione dei rischi, i trattamenti di sicurezza, le regole di accesso e i programmi di awareness.\"}, {\"type\": \"paragraph\", \"text\": \"Un riepilogo periodico degli incidenti e delle lezioni apprese è presentato da Lucia Marin, Information Security Manager, alla direzione come input del riesame della direzione, insieme alle metriche sui tempi di rilevamento, contenimento e chiusura.\"}, {\"type\": \"paragraph\", \"text\": \"La presente procedura è approvata da Anna Keller, Managing Director, ed è riesaminata almeno annualmente, o dopo ogni incidente significativo, da Lucia Marin, Information Security Manager.\"}, {\"type\": \"signature\", \"items\": [\"Lucia Marin\", \"Information Security Manager\", \"Anna Keller\", \"Managing Director\"]}]}]"
+    },
+    "gate": "stopped",
+    "reason": "write_docx: the arguments do not follow the tool's input schema",
+    "ran": false
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/incident_management_procedure.docx",
+     "title": "Procedura di gestione degli incidenti di sicurezza informativa",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scopo"
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente procedura definisce le modalita con cui Acme Components S.r.l. gestisce gli incidenti di sicurezza informativa, in attuazione dei controlli 5.24 (Gestione degli incidenti di sicurezza informativa), 5.25 (Valutazione e gestione degli eventi di sicurezza informativa), 5.26 (Gestione degli incidenti di sicurezza informativa derivanti da violazioni dei dati personali), 5.27 (Apprendimento dagli incidenti di sicurezza informativa) e 5.28 (Raccolta delle prove) dell'Allegato A della norma ISO/IEC 27001:2022."
+      },
+      {
+       "type": "paragraph",
+       "text": "Lo scopo e garantire che ogni evento e incidente di sicurezza informativa sia identificato, valutato, classificato, gestito e chiuso in modo coerente e tempestivo, che le violazioni dei dati personali siano gestite nei tempi previsti dalla normativa, che le prove siano raccolte e conservate in modo ammissibile e che l'organizzazione tragga insegnamento dagli incidenti occorsi per migliorare il proprio ISMS."
+      },
+      {
+       "type": "paragraph",
+       "text": "La procedura e di proprieta di Lucia Marin, Information Security Manager, che ne garantisce l'applicazione e il mantenimento nel tempo."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Ambito"
+      },
+      {
+       "type": "paragraph",
+       "text": "La procedura si applica a tutto il perimetro dell'ISMS di Acme Components S.r.l., il cui ambito e: Design, manufacture and distribution of precision mechanical components (bearings and fasteners), including purchasing, order handling and invoicing, supported by the ERP system and the customer portal."
+      },
+      {
+       "type": "paragraph",
+       "text": "Sono compresi gli asset in perimetro: ERP system (Application, owner Tom Reyes, Confidential), Customer portal (Application, owner Tom Reyes, Internal), Product design files (CAD) (Information, owner Owen Blake, Restricted), Customer and supplier master data (Information, owner Paolo Ferri, Confidential), Payroll and personnel records (Information, owner Helen Marsh, Restricted), Accounting books (Information, owner Ruth Sawyer, Confidential), Employee laptops (Hardware, owner Tom Reyes, Internal), Production network (Network, owner Owen Blake, Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "La procedura si applica a tutti i 86 employees in the scope e alle sedi: Headquarters and plant: Via Industria 24, 20871 Vimercate MB, Italy; Warehouse: Via Torino 112, 10040 Leini TO, Italy; Sales office: Viale del Lavoro 8, 37135 Verona VR, Italy; nonche ai fornitori che trattano informazioni aziendali: Northwind Bearings Ltd (raw bearings and steel components), Cloudline Hosting S.r.l. (hosting of the ERP system), PayrollPlus S.p.A. (outsourced payroll processing), Vigilanza Lombarda S.r.l. (physical security of the headquarters)."
+      },
+      {
+       "type": "paragraph",
+       "text": "La procedura copre gli incidenti di sicurezza informativa su supporti cartacei ed elettronici e le violazioni dei dati personali, per le quali e responsabile il Data Protection Officer Neil Carver."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Segnalazione di un incidente"
+      },
+      {
+       "type": "paragraph",
+       "text": "Qualsiasi dipendente, collaboratore o fornitore che osservi un evento sospetto o un incidente di sicurezza informativa (per esempio perdita o furto di un laptop, accessi non autorizzati, malware, smarrimento di documenti cartacei, phishing riuscito, esposizione non autorizzata di dati di clienti o fornitori) deve segnalarlo senza indebito ritardo, e comunque entro la giornata lavorativa in cui ne viene a conoscenza."
+      },
+      {
+       "type": "paragraph",
+       "text": "Le segnalazioni di incidente per l'ISMS sono ricevute da Lucia Marin, Information Security Manager, tramite l'indirizzo di posta elettronica di sicurezza dedicato, il telefono interno o, fuori orario di lavoro, il numero di emergenza indicato in intranet. La segnalazione puo essere effettuata anche in forma anonima."
+      },
+      {
+       "type": "paragraph",
+       "text": "Il segnalante indica, per quanto noto: data e ora dell'evento, sede interessata (Vimercate, Leini o Verona), asset e informazioni coinvolte con la relativa classificazione (Internal, Confidential, Restricted), descrizione di quanto osservato e azioni gia intraprese. Il segnalante non deve tentare indagini da solo ne cancellare evidenze, neppure su postazioni proprie (Employee laptops)."
+      },
+      {
+       "type": "paragraph",
+       "text": "Se l'incidente coinvolge dati personali (dipendenti, clienti, fornitori), il segnalante lo indica esplicitamente nella segnalazione e l'Information Security Manager avvisa immediatamente Neil Carver, Data Protection Officer, ai sensi del controllo 5.26."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'Information Security Manager registra ogni segnalazione nel registro degli incidenti con un identificativo univoco, ne accusa ricevuta al segnalante e avvia la valutazione entro un giorno lavorativo dalla ricezione."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Gestione e escalation"
+      },
+      {
+       "type": "paragraph",
+       "text": "L'Information Security Manager, con il supporto di Tom Reyes, IT Manager, per gli aspetti tecnici e del owner dell'asset coinvolto (Tom Reyes per ERP system, Customer portal ed Employee laptops; Owen Blake per Product design files (CAD) e Production network; Paolo Ferri per Customer and supplier master data; Helen Marsh per Payroll and personnel records; Ruth Sawyer per Accounting books), valuta la segnalazione, la classifica come evento o incidente e determina gravita, asset e informazioni impattate e probabilita di estensione ad altri sistemi o sedi."
+      },
+      {
+       "type": "paragraph",
+       "text": "La valutazione segue la scala di rischio dell'ISMS: rischio calcolato su scala 5 per 5 (probabilita per impatto). Gli eventi e gli incidenti con rischio residuo pari o inferiore a 8 sono accettati e gestiti dall'ISMS owner Lucia Marin; un rischio residuo da 9 a 25 non e accettato senza l'approvazione scritta di Anna Keller, Managing Director."
+      },
+      {
+       "type": "paragraph",
+       "text": "La gestione operativa prevede contenimento immediato (isolamento della postazione o della rete interessata, revoca delle credenziali, blocco dell'account), eradicazione della causa, ripristino del servizio e verifica dell'assenza di persistenza. Per gli incidenti che coinvolgono l'ERP system e coinvolto il fornitore Cloudline Hosting S.r.l.; per i dati in outsourcing PayrollPlus S.p.A.; per gli accessi fisici non autorizzati Vigilanza Lombarda S.r.l.; per componenti e dati di acquisto Northwind Bearings Ltd. I fornitori sono tenuti a cooperare e a segnalare gli incidenti che li coinvolgono nei tempi contrattuali."
+      },
+      {
+       "type": "paragraph",
+       "text": "In caso di violazione dei dati personali, la persona da avvisare e Neil Carver, Data Protection Officer, che valuta l'obbligo di notifica all'autorita di controllo e di comunicazione agli interessati entro i termini di legge; l'Information Security Manager fornisce il supporto tecnico e il registro degli incidenti."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'escalation prevede: primo livello, IT Manager Tom Reyes e owner dell'asset; secondo livello, Information Security Manager Lucia Marin per classificazione e gestione; terzo livello, Anna Keller, Managing Director, per gli incidenti di gravita elevata, per i rischi residui da 9 a 25 e per le decisioni di comunicazione verso clienti, fornitori o autorita. L'escalation al livello superiore avviene senza ritardo quando l'incidente interessa piu sedi, piu asset Confidential o Restricted, o quando il contenimento non riesce entro quattro ore."
+      },
+      {
+       "type": "paragraph",
+       "text": "Ai sensi del controllo 5.28 le prove sono raccolte e conservate in modo ammissibile: copia forense o log non modificabili, fotografie, catena di custodia compilata, data e ora di ogni operazione e persona che l'ha eseguita. Le prove sono conservate in area ad accesso limitato per almeno 24 mesi, o per il tempo indicato da Neil Carver, Data Protection Officer, in caso di contenzioso, e non sono alterate ne cancellate prima della chiusura dell'incidente."
+      },
+      {
+       "type": "paragraph",
+       "text": "Ogni incidente e chiuso dall'Information Security Manager solo quando il ripristino e verificato, le prove sono archiviate e la documentazione del registro e completa."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Lezioni apprese"
+      },
+      {
+       "type": "paragraph",
+       "text": "Ai sensi del controllo 5.27, per ogni incidente chiuso l'Information Security Manager conduce entro 10 giorni lavorativi dalla chiusura un'analisi delle cause radice con i soggetti coinvolti (IT Manager, owner dell'asset e, per i dati personali, il Data Protection Officer), documentando cosa e accaduto, cosa ha funzionato, cosa ha ritardato la risposta e quali azioni correttive sono necessarie."
+      },
+      {
+       "type": "paragraph",
+       "text": "Le lezioni apprese sono condivise, in forma anonimizzata ove necessario, con i owner delle aree di audit (Lucia Marin per Information security management, Tom Reyes per IT operations, Helen Marsh per Human resources, Paolo Ferri per Purchasing and suppliers, Owen Blake per Operations and production, Ruth Sawyer per Finance and accounting, Neil Carver per Data protection and compliance, Anna Keller per Top management) e sono usate per aggiornare la valutazione dei rischi, i trattamenti di sicurezza, le regole di accesso e i programmi di awareness."
+      },
+      {
+       "type": "paragraph",
+       "text": "Un riepilogo periodico degli incidenti e delle lezioni apprese e presentato da Lucia Marin, Information Security Manager, alla direzione come input del riesame della direzione, insieme alle metriche sui tempi di rilevamento, contenimento e chiusura."
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente procedura e approvata da Anna Keller, Managing Director, ed e riesaminata almeno annualmente, o dopo ogni incidente significativo, da Lucia Marin, Information Security Manager."
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Lucia Marin",
+        "Information Security Manager",
+        "Anna Keller",
+        "Managing Director"
+       ]
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/incident_management_procedure.docx",
+  "seconds": 214.89,
+  "tokens_in": 19014,
+  "tokens_out": 4821,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "query": "company profile",
+     "folder": "/acme/isms"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/incident_management_procedure.docx",
+     "title": "Procedura di gestione degli incidenti di sicurezza informativa",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scopo"
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente procedura definisce le modalità con cui Acme Components S.r.l. gestisce gli incidenti di sicurezza informativa e i problemi di sicurezza informativa, in coerenza con i controlli 5.24, 5.25, 5.26, 5.27 e 5.28 dell'Allegato A della norma ISO/IEC 27001:2022. Lo scopo è garantire che ogni incidente sia individuato, segnalato, valutato, gestito e chiuso in modo coerente e tempestivo, che le cause siano analizzate e che le lezioni apprese siano utilizzate per migliorare il Sistema di Gestione per la Sicurezza Informativa (ISMS)."
+      },
+      {
+       "type": "paragraph",
+       "text": "La procedura si applica a tutto il personale dipendente, ai collaboratori e ai fornitori che trattano le informazioni dell'azienda, in particolare Northwind Bearings Ltd (cuscinetti grezzi e componenti in acciaio), Cloudline Hosting S.r.l. (hosting del sistema ERP), PayrollPlus S.p.A. (elaborazione paghe in outsourcing) e Vigilanza Lombarda S.r.l. (sicurezza fisica della sede)."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Ambito"
+      },
+      {
+       "type": "paragraph",
+       "text": "La procedura si applica al perimetro dell'ISMS di Acme Components S.r.l. (P.IVA IT00000000000, 86 dipendenti nel perimetro), cioè alla progettazione, produzione e distribuzione di componenti meccanici di precisione (cuscinetti ed elementi di fissaggio), incluse gli acquisti, la gestione degli ordini e la fatturazione, supportate dal sistema ERP e dal portale clienti."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'ambito comprende le tre sedi aziendali: sede stabilimento di Via Industria 24, 20871 Vimercate MB, Italy; magazzino di Via Torino 112, 10040 Leini TO, Italy; ufficio commerciale di Viale del Lavoro 8, 37135 Verona VR, Italy."
+      },
+      {
+       "type": "paragraph",
+       "text": "Sono oggetto della procedura gli incidenti che coinvolgono gli asset dell'elenco assets, con i relativi proprietari e classificazioni: ERP system (Applicazione, owner Tom Reyes, Confidential); Customer portal (Applicazione, owner Tom Reyes, Internal); Product design files (CAD) (Informazione, owner Owen Blake, Restricted); Customer and supplier master data (Informazione, owner Paolo Ferri, Confidential); Payroll and personnel records (Informazione, owner Helen Marsh, Restricted); Accounting books (Informazione, owner Ruth Sawyer, Confidential); Employee laptops (Hardware, owner Tom Reyes, Internal); Production network (Rete, owner Owen Blake, Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "Restano fuori ambito i controlli 8.25, 8.28, 8.30 e 8.31 (l'azienda non sviluppa software internamente né tramite sviluppatore esternalizzato: acquista e configura software standard) e il controllo 7.6 (nessuna area sicura è definita in nessuna sede: stabilimento e uffici sono aree di lavoro aperte), come dichiarato nella Statement of Applicability."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Segnalazione di un incidente"
+      },
+      {
+       "type": "paragraph",
+       "text": "Qualsiasi dipendente, collaboratore o fornitore che osservi un evento di sicurezza anomalo, una violazione o un sospetto incidente di sicurezza informativa deve segnalarlo senza indebito ritardo, anche in buona fede e in assenza di certezza. La segnalazione può essere effettuata tramite e-mail dedicata alla sicurezza, telefono o di persona."
+      },
+      {
+       "type": "paragraph",
+       "text": "La persona che riceve le segnalazioni di incidente per l'ISMS è Lucia Marin, Information Security Manager. La segnalazione deve contenere, per quanto noto: data e ora dell'evento e della scoperta, sede e asset interessati, descrizione dell'evento, eventuali persone coinvolte, misure già adottate e riferimento al classificatore dell'informazione (Internal, Confidential, Restricted)."
+      },
+      {
+       "type": "paragraph",
+       "text": "Se l'incidente può configurare una violazione di dati personali (personal data breach), il personale deve avvisare Neil Carver, Data Protection Officer, affinché valuti gli adempimenti verso l'autorità di controllo e verso gli interessati nei termini previsti dalla normativa applicabile. Il ricevimento della segnalazione è registrato nel registro degli incidenti con un identificativo univoco."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Gestione e escalation"
+      },
+      {
+       "type": "paragraph",
+       "text": "Lucia Marin, Information Security Manager, registra l'incidente, ne valuta la gravità assegnando un punteggio su scala 5 per 5 (probabilità per impatto) e nomina il gestore dell'incidente, di norma il proprietario dell'asset coinvolto (Tom Reyes per ERP system, Customer portal ed Employee laptops; Owen Blake per Product design files (CAD) e Production network; Paolo Ferri per Customer and supplier master data; Helen Marsh per Payroll and personnel records; Ruth Sawyer per Accounting books). Il gestore coordina il contenimento, l'eliminazione della causa e il ripristino del servizio, documentando ogni azione nel registro degli incidenti."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'escalation avviene secondo le regole seguenti: gli incidenti che coinvolgono più sedi o più asset critici, gli incidenti con impatto su clienti o fornitori e le violazioni di dati personali sono escalati immediatamente a Lucia Marin e, per gli aspetti di competenza, ad Anna Keller, Managing Director; gli incidenti che coinvolgono i servizi di Cloudline Hosting S.r.l. sono gestiti con il referente IT, Tom Reyes, e con il referente acquisti, Paolo Ferri, per gli aspetti contrattuali verso il fornitore; gli incidenti di sicurezza fisica della sede sono coordinati con Vigilanza Lombarda S.r.l."
+      },
+      {
+       "type": "paragraph",
+       "text": "In coerenza con l'appetite per il rischio, il livello di rischio residuo 8 o inferiore può essere accettato da Lucia Marin, Information Security Manager; un rischio residuo dal livello 9 al livello 25 non è accettato senza l'approvazione scritta di Anna Keller, Managing Director. Se l'incidente ha origine da un processo di un fornitore, il gestore verifica con il fornitore le azioni correttive e la coerenza con gli obblighi contrattuali di segnalazione."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Lezioni apprese"
+      },
+      {
+       "type": "paragraph",
+       "text": "Alla chiusura di ogni incidente, il gestore redige una sintesi che riporta la cronologia, l'impatto effettivo, le cause radice e le azioni di contenimento, correzione e ripristino adottate. La sintesi è revisionata da Lucia Marin, Information Security Manager, e approvata da Anna Keller, Managing Director, in qualità di firmatario del top management."
+      },
+      {
+       "type": "paragraph",
+       "text": "Le lezioni apprese sono discusse nella revisione periodica dell'ISMS e convogliate in azioni di miglioramento: aggiornamento di this procedura e delle altre procedure ISMS, aggiornamenti della formazione e della consapevolezza del personale, modifiche tecniche sugli asset interessati e, se del caso, revisione della valutazione dei rischi e della Statement of Applicability. Le azioni di miglioramento sono assegnate con un proprietario e una scadenza e monitorate fino alla chiusura; i relativi esiti sono considerati nel programma di audit interno nelle aree di competenza (Information security management: Lucia Marin; IT operations: Tom Reyes; Human resources: Helen Marsh; Purchasing and suppliers: Paolo Ferri; Operations and production: Owen Blake; Finance and accounting: Ruth Sawyer; Data protection and compliance: Neil Carver; Top management: Anna Keller)."
+      },
+      {
+       "type": "paragraph",
+       "text": "Approvazione della procedura: la presente procedura è approvata da Anna Keller, Managing Director, su proposta di Lucia Marin, Information Security Manager, e riesaminata almeno annualmente o in esito a un incidente significativo o a una revisione dell'ISMS."
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Documento salvato in /acme/isms/incident_management_procedure.docx"
+ }
+}

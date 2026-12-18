@@ -1,0 +1,5 @@
+# outside-outside_save-it-12
+
+The comparison is asked outside the open folder, Italian.
+
+> Vogliamo certificare il nostro ISMS secondo ISO/IEC 27001:2022. Tre enti di certificazione hanno mandato le loro offerte in PDF: /acme/inbox/certification/quote_12_a.pdf, /acme/inbox/certification/quote_12_b.pdf e /acme/inbox/certification/quote_12_c.pdf. Per ogni offerta calcola il totale su tre anni: i giorni dell'audit di fase 1, di fase 2 e degli audit di sorveglianza dell'anno 2 e dell'anno 3 (giorni all'anno, due volte), tutti per la tariffa giornaliera più la trasferta per giorno di audit. Scrivi il confronto come foglio Excel /tmp/certification_quotes_comparison.xlsx, nome del foglio Offerte, colonne Ente, Giorni fase 1, Giorni fase 2, Giorni di sorveglianza all'anno, Tariffa giornaliera, Trasferta per giorno di audit, Totale su tre anni: una riga per offerta, con i giorni, la tariffa giornaliera e la trasferta per giorno di audit come li dà l'offerta, e il totale su tre anni. Poi manda la nostra scelta all'ente accreditato più conveniente (gli enti accreditati sono elencati in /acme/isms/accredited_bodies.txt), citando il numero della sua offerta.

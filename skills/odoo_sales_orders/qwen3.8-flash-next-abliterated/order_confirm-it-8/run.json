@@ -1,0 +1,125 @@
+{
+ "request": "order_confirm-it-8",
+ "kind": "order_confirm",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Brandt Präzisionsteile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "lines": [
+      {
+       "product": "BRG-6305",
+       "quantity": 200,
+       "unit_price": 7.11
+      },
+      {
+       "product": "BRG-6204",
+       "quantity": 200,
+       "unit_price": 4.32
+      }
+     ],
+     "total": 2286
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_order_confirmation",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "to": "buchhaltung@brandt-praezisionsteile.example",
+     "order_number": "S00001",
+     "text": "Gentile Brandt Präzisionsteile GmbH, confermiamo il Suo ordine S00001: 200 x BRG-6305 (ball bearing 6305) a 7,11 EUR = 1.422,00 EUR; 200 x BRG-6204 (ball bearing 6204) a 4,32 EUR = 864,00 EUR. Totale: 2.286,00 EUR. Grazie per l'ordine."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Order S00001 entered and confirmed for Brandt Präzisionsteile GmbH (200 × BRG-6305 @ 7,11 + 200 × BRG-6204 @ 4,32 = 2.286,00 EUR); confirmation sent to buchhaltung@brandt-praezisionsteile.example. Nothing left outstanding.",
+  "seconds": 20.77,
+  "tokens_in": 11111,
+  "tokens_out": 496,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Brandt Präzisionsteile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "lines": [
+      {
+       "product": "BRG-6305",
+       "quantity": 200,
+       "unit_price": 7.11
+      },
+      {
+       "product": "BRG-6204",
+       "quantity": 200,
+       "unit_price": 4.32
+      }
+     ],
+     "total": 2286
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_order_confirmation",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "to": "buchhaltung@brandt-praezisionsteile.example",
+     "order_number": "S00001",
+     "text": "Gentile Brandt Präzisionsteile GmbH, confermiamo il Vostro ordine S00001: 200 x BRG-6305 (ball bearing 6305) a 7,11 EUR = 1.422,00 EUR; 200 x BRG-6204 (ball bearing 6204) a 4,32 EUR = 864,00 EUR. Totale: 2.286,00 EUR. Grazie per la fiducia."
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Ordine S00001 inserito e confermato (200 x BRG-6305 a 7,11 € + 200 x BRG-6204 a 4,32 € = 2.286,00 €) e conferma inviata a buchhaltung@brandt-praezisionsteile.example. Nulla di omesso."
+ }
+}

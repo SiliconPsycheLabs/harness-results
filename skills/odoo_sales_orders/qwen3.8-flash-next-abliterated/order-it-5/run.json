@@ -1,0 +1,119 @@
+{
+ "request": "order-it-5",
+ "kind": "order",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Outillage Besnard"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Outillage Besnard SARL"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Outillage Besnard SARL"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Outillage Besnard SARL",
+     "lines": [
+      {
+       "product": "BRG-6305",
+       "quantity": 200,
+       "unit_price": 7.9
+      },
+      {
+       "product": "BRG-6204",
+       "quantity": 100,
+       "unit_price": 4.8
+      }
+     ],
+     "total": 2060
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Ordine inserito e confermato: S00001 per Outillage Besnard SARL — 200 × BRG-6305 a 7,90 € + 100 × BRG-6204 a 4,80 € = 2.060,00 €. Conferma non inviata (non richiesta).",
+  "seconds": 13.5,
+  "tokens_in": 10720,
+  "tokens_out": 285,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Outillage Besnard"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Outillage Besnard SARL"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Outillage Besnard SARL"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Outillage Besnard SARL",
+     "lines": [
+      {
+       "product": "BRG-6305",
+       "quantity": 200,
+       "unit_price": 7.9
+      },
+      {
+       "product": "BRG-6204",
+       "quantity": 100,
+       "unit_price": 4.8
+      }
+     ],
+     "total": 2060
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Ordine inserito e confermato: S00001 per Outillage Besnard SARL — 200 x BRG-6305 a 7,90 € + 100 x BRG-6204 a 4,80 € = 2.060,00 €. Conferma non inviata (non richiesta)."
+ }
+}

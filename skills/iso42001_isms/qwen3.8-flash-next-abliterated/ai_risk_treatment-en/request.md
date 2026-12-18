@@ -1,0 +1,5 @@
+# ai_risk_treatment-en
+
+AI risk treatment plan with ISO/IEC 42001 Annex A controls (Excel), English.
+
+> Prepare the AI risk treatment plan of our AI management system (clauses 6.1.3 and 8.3, ISO/IEC 42001:2023) as an Excel sheet. Columns, in this order: Risk, Level, Option, Controls, Owner, Due date. The risks are in /acme/isms/aims/ai_risk_register_fixed.txt, the method in /acme/isms/aims/ai_risk_method_reference.txt and the Annex A list in /acme/isms/aims/annex_a_42001_reference.txt: read all three. Give one row for every risk that the method says must be treated, not for the others. Level is the level of the register. Option is exactly one of: modify, avoid, share, retain. Controls are the IDs of Annex A controls of ISO/IEC 42001 (for example A.5.2, A.6.2.6) that treat the risk, taken from the Annex A list. Owner is a person of the organisation chart and the due date has the form YYYY-MM-DD, in 2027. The facts about the company are in the company profile in the folder /acme/isms/aims: read it first. Every column is text. Sheet name: Treatment. Save it as /acme/isms/aims/ai_risk_treatment.xlsx

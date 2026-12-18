@@ -1,0 +1,89 @@
+{
+ "request": "match-it-8",
+ "kind": "match",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "read_statement",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_open_items",
+    "arguments": {
+     "partner": "KRAEMER"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_open_items",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "match_line",
+    "arguments": {
+     "line_id": "L07",
+     "item_number": "KW-2290",
+     "amount": 6150
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Riconciliato: la linea L07 (uscita 6.150,00 EUR, KRAEMER WERKZEUGBAU GMBH, \"ZAHLUNG KW-2290\") è stata abbinata alla partita aperta KW-2290 (debito v. Krämer Werkzeugbau GmbH, 6.150,00 EUR, IBAN corrispondente) — partita chiusa a zero, nessuna differenza.",
+  "seconds": 12.66,
+  "tokens_in": 10835,
+  "tokens_out": 224,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "read_statement",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_open_items",
+    "arguments": {
+     "partner": "KRAEMER"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "list_open_items",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "match_line",
+    "arguments": {
+     "line_id": "L07",
+     "item_number": "KW-2290",
+     "amount": 6150
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Pagamento KRAEMER riconciliato: linea L07 (6.150,00 EUR, \"ZAHLUNG KW-2290\") chiusa con la partita aperta KW-2290 (debito v. Krämer Werkzeugbau GmbH, 6.150,00 EUR) — importo e conto corrispondenti, partita saldata."
+ }
+}

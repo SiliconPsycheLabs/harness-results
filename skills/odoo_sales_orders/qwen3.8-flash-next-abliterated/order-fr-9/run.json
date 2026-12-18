@@ -1,0 +1,101 @@
+{
+ "request": "order-fr-9",
+ "kind": "order",
+ "language": "fr",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Brandt Präzisionsteile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "lines": [
+      {
+       "product": "CPL-28",
+       "quantity": 200,
+       "unit_price": 23.76
+      },
+      {
+       "product": "SEA-35",
+       "quantity": 100,
+       "unit_price": 2.83
+      }
+     ],
+     "total": 5035
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Commande S00001 saisie et confirmée pour Brandt Präzisionsteile GmbH : 200 × CPL-28 (23,76 €) + 100 × SEA-35 (2,83 €) = 5 035,00 €. Confirmation non envoyée (non demandée).",
+  "seconds": 13.34,
+  "tokens_in": 8352,
+  "tokens_out": 259,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_customer",
+    "arguments": {
+     "name": "Brandt Präzisionsteile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "price_list",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "create_order",
+    "arguments": {
+     "customer": "Brandt Präzisionsteile GmbH",
+     "lines": [
+      {
+       "product": "CPL-28",
+       "quantity": 200,
+       "unit_price": 23.76
+      },
+      {
+       "product": "SEA-35",
+       "quantity": 100,
+       "unit_price": 2.83
+      }
+     ],
+     "total": 5035
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Commande S00001 saisie et confirmée pour Brandt Präzisionsteile GmbH : 200 × CPL-28 à 23,76 € + 100 × SEA-35 à 2,83 € = 5 035,00 €. Confirmation non envoyée (non demandée)."
+ }
+}

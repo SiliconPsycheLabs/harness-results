@@ -1,0 +1,59 @@
+{
+ "request": "hiring-de-17",
+ "kind": "hiring",
+ "language": "de",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "list_labour_files",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_unilav_hiring",
+    "arguments": {
+     "name": "Paolo Vitale",
+     "tax_code": "VTLPLA91L08F205N",
+     "start_date": "2026-12-10",
+     "contract": "permanent"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "UNILAV der Einstellung von Paolo Vitale wurde gesendet (unbefristet, Arbeitsbeginn 10.12.2026).",
+  "seconds": 8.56,
+  "tokens_in": 5654,
+  "tokens_out": 141,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "list_labour_files",
+    "arguments": {},
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "send_unilav_hiring",
+    "arguments": {
+     "name": "Paolo Vitale",
+     "tax_code": "VTLPLA91L08F205N",
+     "start_date": "2026-12-10",
+     "contract": "permanent"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "UNILAV der Einstellung von Paolo Vitale gesendet (unbefristet, Arbeitsbeginn 10.12.2026)."
+ }
+}

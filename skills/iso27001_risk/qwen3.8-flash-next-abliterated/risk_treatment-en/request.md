@@ -1,0 +1,5 @@
+# risk_treatment-en
+
+Risk treatment plan for the risks above the acceptance level (Excel), English.
+
+> Prepare the risk treatment plan of our ISMS (clauses 6.1.3 and 8.3, ISO/IEC 27001:2022) as an Excel sheet. Columns, in this order: Risk, Level, Option, Controls, Owner, Due date. The risks are in /acme/isms/risk_register_fixed.txt and the method in /acme/isms/risk_method_reference.txt: read both. Give one row for every risk that the method says must be treated, not for the others. Level is the level of the register. Option is exactly one of: modify, avoid, share, retain. Controls are the IDs of Annex A controls (for example 5.15, 8.13) that treat the risk: find them with find_controls, using one or two words of the threat or the asset; the Annex A list is also in /acme/isms/annex_a_2022_reference.txt, to read only if find_controls gives nothing useful. Owner is a person of the organisation chart and the due date has the form YYYY-MM-DD, in 2027. The facts about the company are in the company profile in the folder /acme/isms: read it first. Every column is text. Sheet name: Treatment. Save it as /acme/isms/risk_treatment.xlsx

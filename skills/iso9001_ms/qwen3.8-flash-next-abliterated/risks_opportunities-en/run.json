@@ -1,0 +1,351 @@
+{
+ "request": "risks_opportunities-en",
+ "kind": "risks_opportunities",
+ "language": "en",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/aula/qms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/aula/qms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_xlsx",
+    "arguments": {
+     "path": "/aula/qms/risks_and_opportunities.xlsx",
+     "sheet": "Risks",
+     "columns": [
+      {
+       "name": "Process",
+       "type": "text"
+      },
+      {
+       "name": "Type",
+       "type": "text"
+      },
+      {
+       "name": "Description",
+       "type": "text"
+      },
+      {
+       "name": "Action",
+       "type": "text"
+      },
+      {
+       "name": "Owner",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      [
+       "Marketing and enrolment",
+       "Risk",
+       "Enrolments fall short of the places offered for classroom and online courses, leaving sessions under-filled",
+       "Review the promotion plan each quarter against the enrolments against the places offered indicator and adjust the campaigns before the course calendar is confirmed",
+       "Luca Marchetti"
+      ],
+      [
+       "Marketing and enrolment",
+       "Opportunity",
+       "Growing demand from existing customers such as Fonderia Rossetti S.p.A. and Studio Almeida e Associati for further company, safety and language courses",
+       "Offer the new editions of the courses in scope to current customers and propose blended classroom and online formats",
+       "Luca Marchetti"
+      ],
+      [
+       "Course design",
+       "Risk",
+       "A course edition starts before the material has been validated, so the content does not match the learners' needs",
+       "Keep the gate that no edition runs until design validation is closed and track the courses validated before the first edition indicator",
+       "Chiara Valli"
+      ],
+      [
+       "Course design",
+       "Opportunity",
+       "The online campus office in Padova allows new online editions of courses such as Excel for administration and Customer service skills",
+       "Extend the online catalogue by reusing validated e-learning content for the courses already designed",
+       "Chiara Valli"
+      ],
+      [
+       "Course delivery",
+       "Risk",
+       "Sessions are cancelled or rescheduled because hired classrooms from Example Rooms S.r.l. or trainers are not available",
+       "Confirm room and trainer bookings at least fifteen days before each session and monitor the sessions held as planned indicator",
+       "Matteo Bruni"
+      ],
+      [
+       "Course delivery",
+       "Opportunity",
+       "The online learning platform of Example Learning Platform Ltd allows delivery to learners who cannot travel to Bologna",
+       "Increase the share of online delivery for the courses in scope and plan mixed groups across both sites",
+       "Matteo Bruni"
+      ],
+      [
+       "Learner assessment and certification",
+       "Risk",
+       "Learners fail the final check, so attendance certificates are delayed and the pass rate indicator drops",
+       "Standardise the final check for every course and give trainers the assessment criteria before the first session",
+       "Matteo Bruni"
+      ],
+      [
+       "Learner assessment and certification",
+       "Opportunity",
+       "Public funded training for unemployed workers, as with Regione Example Lavoro, requires documented assessment and certification",
+       "Use the existing assessment and certification process to answer calls for public funded training",
+       "Matteo Bruni"
+      ],
+      [
+       "Trainer selection and evaluation",
+       "Risk",
+       "Trainers score below 4 out of 5 in the evaluation, so the qualified pool for a course becomes too small",
+       "Evaluate every trainer after each edition, keep the qualification records up to date and qualify a second trainer for each course",
+       "Elisa Fontana"
+      ],
+      [
+       "Trainer selection and evaluation",
+       "Opportunity",
+       "Qualified professionals in Bologna and Padova can be added as external trainers for the courses in scope",
+       "Run an annual call for new trainers and add them to the approved trainers list after evaluation",
+       "Elisa Fontana"
+      ],
+      [
+       "Purchasing and external providers",
+       "Risk",
+       "An external provider such as Example Rooms S.r.l., Example Learning Platform Ltd or Tipografia Adriatica S.n.c. fails the annual evaluation or stops serving",
+       "Evaluate all providers each year, keep a second approved provider for each critical service and record the results",
+       "Davide Sorrentino"
+      ],
+      [
+       "Purchasing and external providers",
+       "Opportunity",
+       "Long term agreements with providers of classrooms, platform and printing can lower the cost per learner",
+       "Negotiate annual framework agreements with the evaluated providers and track the savings",
+       "Davide Sorrentino"
+      ],
+      [
+       "Customer feedback and complaints",
+       "Risk",
+       "Complaints stay open longer than 15 days, so the complaints closed within 15 days indicator is missed and customers are lost",
+       "Log every complaint on the day it arrives, assign it to the process owner and review open complaints weekly",
+       "Giulia Ferretti"
+      ],
+      [
+       "Customer feedback and complaints",
+       "Opportunity",
+       "Learner survey answers and customer feedback give direct input to improve the courses and the materials",
+       "Review the survey answers and the feedback after every course edition and feed the findings into course design",
+       "Giulia Ferretti"
+      ],
+      [
+       "Administration and invoicing",
+       "Risk",
+       "Invoices are issued later than 5 days after the end of a course, delaying the cash flow of the company",
+       "Check the list of closed courses every day and issue the invoice as soon as the attendance register is complete",
+       "Paola Neri"
+      ],
+      [
+       "Administration and invoicing",
+       "Opportunity",
+       "Electronic invoicing and the funding schemes of public funders can speed up the collection of the amounts due",
+       "Adopt electronic invoicing for all customers and align the invoicing cycle with the reporting deadlines of public funders",
+       "Paola Neri"
+      ]
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/aula/qms/risks_and_opportunities.xlsx",
+  "seconds": 36.81,
+  "tokens_in": 13863,
+  "tokens_out": 1228,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/aula/qms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/aula/qms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_xlsx",
+    "arguments": {
+     "path": "/aula/qms/risks_and_opportunities.xlsx",
+     "sheet": "Risks",
+     "columns": [
+      {
+       "name": "Process",
+       "type": "text"
+      },
+      {
+       "name": "Type",
+       "type": "text"
+      },
+      {
+       "name": "Description",
+       "type": "text"
+      },
+      {
+       "name": "Action",
+       "type": "text"
+      },
+      {
+       "name": "Owner",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      [
+       "Marketing and enrolment",
+       "Risk",
+       "Enrolments fall short of the places offered for classroom courses, so sessions run below the minimum number of learners",
+       "Monitor the indicator enrolments against the places offered each month and open enrolment earlier when a course is below 70% filled",
+       "Roberto Landi"
+      ],
+      [
+       "Marketing and enrolment",
+       "Opportunity",
+       "Growing demand from client companies for online courses such as Excel for administration and Customer service skills",
+       "Launch a targeted campaign towards existing customers Fonderia Rossetti S.p.A., Studio Almeida e Associati and Regione Example Lavoro for the online catalogue",
+       "Luca Marchetti"
+      ],
+      [
+       "Course design",
+       "Risk",
+       "Courses released to the first edition without validation, with content out of date against current regulations",
+       "Keep the gate courses validated before the first edition as a mandatory step of the design workflow before any delivery is scheduled",
+       "Roberto Landi"
+      ],
+      [
+       "Course design",
+       "Opportunity",
+       "The online campus office in Via Garibaldi 31 allows new blended course formats to be designed for the same scope",
+       "Design one new blended edition per year and add it to the validated course catalogue",
+       "Chiara Valli"
+      ],
+      [
+       "Course delivery",
+       "Risk",
+       "Planned sessions cancelled or rescheduled because hired classrooms from Example Rooms S.r.l. or the online platform are not available",
+       "Confirm room and platform availability two weeks before each session and keep a back-up classroom and a back-up online slot",
+       "Roberto Landi"
+      ],
+      [
+       "Course delivery",
+       "Opportunity",
+       "The online campus in Padova lets the same edition of a course reach learners from several client companies at once",
+       "Group small class requests from different customers into single online sessions to raise the indicator sessions held as planned",
+       "Matteo Bruni"
+      ],
+      [
+       "Learner assessment and certification",
+       "Risk",
+       "Learners who fail the final check delay the issue of attendance certificates and the satisfaction of the customer",
+       "Run a mid-course check on learning progress and schedule a recovery session before the certificate is issued",
+       "Roberto Landi"
+      ],
+      [
+       "Learner assessment and certification",
+       "Opportunity",
+       "Digital certificates and online final checks for courses such as Excel for administration shorten the time between the last lesson and the certificate",
+       "Pilot digital assessment and certificate issue on the online courses and extend it to the classroom courses",
+       "Matteo Bruni"
+      ],
+      [
+       "Trainer selection and evaluation",
+       "Risk",
+       "A single trainer covers a single course, so the unavailability of one trainer, for instance Andrea Colombo for Workplace safety for office staff, blocks the edition",
+       "Qualify at least one back-up trainer per course and keep the indicator trainers with an evaluation of at least 4 out of 5 under annual review",
+       "Roberto Landi"
+      ],
+      [
+       "Trainer selection and evaluation",
+       "Opportunity",
+       "Highly rated trainers can mentor new trainers and spread the evaluation method across the whole trainer pool",
+       "Set up a peer observation and mentoring scheme between the trainers in scope to raise the average trainer evaluation",
+       "Elisa Fontana"
+      ],
+      [
+       "Purchasing and external providers",
+       "Risk",
+       "Dependence on single external providers such as Example Learning Platform Ltd for the online platform and Tipografia Adriatica S.n.c. for printed materials",
+       "Evaluate providers each year as the indicator requires and qualify one alternative provider for each critical service",
+       "Roberto Landi"
+      ],
+      [
+       "Purchasing and external providers",
+       "Opportunity",
+       "Long-term agreements with classroom and platform providers can lower the cost per learner",
+       "Negotiate annual framework agreements with Example Rooms S.r.l. and Example Learning Platform Ltd based on the planned training plan",
+       "Davide Sorrentino"
+      ],
+      [
+       "Customer feedback and complaints",
+       "Risk",
+       "Complaints not closed within 15 days damage the relationship with key customers such as Fonderia Rossetti S.p.A. and Regione Example Lavoro",
+       "Log every complaint on receipt with a due date and escalate to the Quality Manager when the 15 days are about to be exceeded",
+       "Roberto Landi"
+      ],
+      [
+       "Customer feedback and complaints",
+       "Opportunity",
+       "Learner survey answers and customer feedback give direct input for the improvement of courses and teaching materials",
+       "Review the survey answers and the complaints at each management review and feed the findings into course design",
+       "Giulia Ferretti"
+      ],
+      [
+       "Administration and invoicing",
+       "Risk",
+       "Invoices issued later than 5 days after the end of a course delay the cash flow and may breach public funding deadlines of Regione Example Lavoro",
+       "Trigger invoicing automatically from the attendance record at the end of every course and check the indicator invoices issued within 5 days weekly",
+       "Roberto Landi"
+      ],
+      [
+       "Administration and invoicing",
+       "Opportunity",
+       "Electronic invoicing and digital record keeping reduce paper handling and speed up the closing of each course",
+       "Move invoicing and course records to a digital workflow shared with the Operations Manager",
+       "Paola Neri"
+      ]
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/aula/qms/risks_and_opportunities.xlsx"
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "request": "policy_access-it",
+ "kind": "policy_access",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/acme/isms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/access_control_policy.docx",
+     "title": "Politica di Controllo degli Accessi",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scopo"
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente politica definisce i principi e le regole di controllo degli accessi del Sistema di Gestione per la Sicurezza delle Informazioni (ISMS) di Acme Components S.r.l., in conformità ai controlli 5.15 (Regole di accesso), 5.18 (Diritti di accesso) e 8.2 (Accessi privilegiati) dell'Allegato A della norma ISO/IEC 27001:2022."
+      },
+      {
+       "type": "paragraph",
+       "text": "Lo scopo è garantire che la creazione, la modifica, la rimozione e la revisione dei diritti di accesso alle informazioni e alle applicazioni siano disciplinate in modo da assicurare che solo il personale autorizzato acceda alle informazioni, in funzione del ruolo ricoperto e della necessità."
+      },
+      {
+       "type": "paragraph",
+       "text": "La politica è adottata da Acme Components S.r.l. (P. IVA IT00000000000), con sede legale e stabilimento in Via Industria 24, 20871 Vimercate MB, Italy, e si applica ai 86 dipendenti in ambito ISMS, oltre che alle parti interessate che trattano le informazioni dell'azienda."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Ambito"
+      },
+      {
+       "type": "paragraph",
+       "text": "La politica si applica all'ambito del sistema di gestione: progettazione, produzione e distribuzione di componenti meccanici di precisione (cuscinetti ed elementi di fissaggio), inclusi acquisti, gestione ordini e fatturazione, supportati dal sistema ERP e dal portale clienti."
+      },
+      {
+       "type": "paragraph",
+       "text": "Le regole di accesso della presente politica coprono le applicazioni elencate nell'elenco degli asset: ERP system (owner: Tom Reyes, classificazione: Confidential) e Customer portal (owner: Tom Reyes, classificazione: Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "La politica si applica inoltre ai siti dell'azienda: Headquarters and plant: Via Industria 24, 20871 Vimercate MB, Italy; Warehouse: Via Torino 112, 10040 Leini TO, Italy; Sales office: Viale del Lavoro 8, 37135 Verona VR, Italy."
+      },
+      {
+       "type": "paragraph",
+       "text": "Sono escluse le attività di sviluppo software, non essendo il software sviluppato internamente o da un sviluppatore esternalizzato: l'azienda acquista e configura software standard."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Regole di accesso"
+      },
+      {
+       "type": "paragraph",
+       "text": "L'accesso alle applicazioni ERP system e Customer portal è consentito solo sulla base di un bisogno documentato e secondo il principio del minimo privilegio e della separazione dei compiti. Le regole di accesso sono documentate, mantenute e riviste dall'IT Manager, Tom Reyes."
+      },
+      {
+       "type": "paragraph",
+       "text": "Le regole di accesso distinguono l'accesso autenticato all'ERP system, che tratta informazioni classificate Confidential, dall'accesso al Customer portal, classificato Internal, e definiscono per ciascuna applicazione i profili di accesso, i requisiti di autenticazione e le condizioni di utilizzo da postazione aziendale (Employee laptops, owner: Tom Reyes, classificazione: Internal) e tramite la Production network (owner: Owen Blake, classificazione: Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "Gli accessi privilegiati (controllo 8.2) alle applicazioni in ambito sono assegnati in numero limitato, registrati e monitorati; le attività degli amministratori sono tracciate e le credenziali privilegiate sono custodite in modo sicuro e cambiate al cambio di ruolo o di incarico."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'accesso alle informazioni collegate alle applicazioni, quali Customer and supplier master data (owner: Paolo Ferri, classificazione: Confidential) e Product design files (CAD) (owner: Owen Blake, classificazione: Restricted), è disciplinato dalle medesime regole di accesso in funzione della classificazione."
+      },
+      {
+       "type": "paragraph",
+       "text": "I fornitori che trattano le informazioni dell'azienda (Northwind Bearings Ltd, Cloudline Hosting S.r.l., PayrollPlus S.p.A., Vigilanza Lombarda S.r.l.) ricevono accesso solo laddove necessario al servizio e nei limiti previsti dai contratti."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Revisione dei diritti di accesso"
+      },
+      {
+       "type": "paragraph",
+       "text": "I diritti di accesso alle applicazioni ERP system e Customer portal sono rivisti periodicamente dall'IT Manager, Tom Reyes, e in occasione di cambi di ruolo, di cessazione del rapporto di lavoro o di variazioni dell'organizzazione."
+      },
+      {
+       "type": "paragraph",
+       "text": "La revisione verifica la corrispondenza tra i diritti assegnati, il ruolo ricoperto e le regole di accesso approvate; i diritti non più necessari sono rimossi senza indebito ritardo. Gli esiti della revisione sono documentati e messi a disposizione dell'Information Security Manager, Lucia Marin."
+      },
+      {
+       "type": "paragraph",
+       "text": "Le non conformità emerse in revisione sono gestite come rischi dell'ISMS: l'ISMS owner può accettare un rischio residuo di livello 8 o inferiore; un rischio residuo dal livello 9 al 25 non è accettato senza l'approvazione scritta della Managing Director, Anna Keller."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Ruoli e approvazione"
+      },
+      {
+       "type": "paragraph",
+       "text": "Tom Reyes, IT Manager, è il responsabile IT che gestisce i diritti di accesso: applica le regole di accesso, assegna, modifica e rimuove i diritti sulle applicazioni ERP system e Customer portal e conduce la revisione periodica dei diritti di accesso."
+      },
+      {
+       "type": "paragraph",
+       "text": "Lucia Marin, Information Security Manager e ISMS owner, propone la politica, ne sorveglia l'attuazione e raccoglie gli esiti delle revisioni."
+      },
+      {
+       "type": "paragraph",
+       "text": "Anna Keller, Managing Director, è la persona che approva la politica in qualità di firmatario del top management."
+      },
+      {
+       "type": "paragraph",
+       "text": "Gli altri ruoli organizzativi rilevanti: Helen Marsh (HR Manager), Paolo Ferri (Purchasing Manager), Owen Blake (Operations Manager), Ruth Sawyer (Finance Manager) e Neil Carver (Data Protection Officer)."
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Anna Keller",
+        "Managing Director",
+        "Acme Components S.r.l."
+       ]
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "/acme/isms/access_control_policy.docx",
+  "seconds": 75.49,
+  "tokens_in": 10626,
+  "tokens_out": 1610,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/acme/isms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/access_control_policy.docx",
+     "title": "Politica di Controllo degli Accessi",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scopo"
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente politica definisce i principi e le regole di controllo degli accessi dell'information security management system (ISMS) di Acme Components S.r.l., in attuazione dei controlli 5.15 (Regole di controllo degli accessi), 5.18 (Revisione dei diritti di accesso) e 8.2 (Accessi privilegiati) dell'Allegato A della norma ISO/IEC 27001:2022. Lo scopo è garantire che l'accesso alle informazioni e alle applicazioni aziendali sia autorizzato, documentato e limitato al necessario, proteggendo la riservatezza, l'integrità e la disponibilità delle informazioni gestite."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'azienda è Acme Components S.r.l., partita IVA IT00000000000, con 86 dipendenti nel perimetro. Il perimetro dei servizi comprende la progettazione, la produzione e la distribuzione di componenti meccanici di precisione (cuscinetti e elementi di fissaggio), incluse gli acquisti, la gestione degli ordini e la fatturazione, supportati dal sistema ERP e dal portale clienti."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Ambito"
+      },
+      {
+       "type": "paragraph",
+       "text": "La politica si applica a tutti i dipendenti, ai collaboratori e ai fornitori che trattano le informazioni dell'azienda, e a tutte le sedi: sede centrale e stabilimento di Via Industria 24, 20871 Vimercate MB, Italy; magazzino di Via Torino 112, 10040 Leini TO, Italy; ufficio commerciale di Viale del Lavoro 8, 37135 Verona VR, Italy."
+      },
+      {
+       "type": "paragraph",
+       "text": "Le regole di accesso della presente politica coprono le applicazioni elencate nell'elenco degli asset: ERP system (owner: Tom Reyes, classificazione: Confidential) e Customer portal (owner: Tom Reyes, classificazione: Internal). La politica si applica inoltre, per gli aspetti di accesso logico, alle informazioni e alle risorse correlate gestite da tali applicazioni, tra cui i dati anagrafici di clienti e fornitori (Customer and supplier master data, owner: Paolo Ferri, classificazione: Confidential) e i file di progettazione di prodotto CAD (Product design files (CAD), owner: Owen Blake, classificazione: Restricted)."
+      },
+      {
+       "type": "paragraph",
+       "text": "Sono coinvolti i fornitori che trattano le informazioni dell'azienda nella misura in cui accedono alle applicazioni in perimetro: Northwind Bearings Ltd (cuscinetti grezzi e componenti in acciaio), Cloudline Hosting S.r.l. (hosting del sistema ERP), PayrollPlus S.p.A. (elaborazione esternalizzata delle paghe) e Vigilanza Lombarda S.r.l. (sicurezza fisica della sede centrale)."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Regole di accesso"
+      },
+      {
+       "type": "paragraph",
+       "text": "L'accesso alle applicazioni ERP system e Customer portal è concesso solo previa identificazione univoca dell'utente e autenticazione, ed è attribuito secondo il principio del minimo privilegio e del need-to-know, in funzione del ruolo ricoperto e delle necessità lavorative documentate."
+      },
+      {
+       "type": "paragraph",
+       "text": "Regole applicate: a) ogni utente dispone di un'identità univoca e condivisa sono vietate le credenziali comuni; b) i diritti di accesso sono concessi per il tempo strettamente necessario e rimossi alla cessazione o al cambiamento di ruolo; c) l'accesso da remoto alle applicazioni è consentito solo tramite i meccanismi autorizzati dall'IT Manager; d) gli accessi dei fornitori sono limitati alle applicazioni e ai dati necessari al servizio erogato e sono regolati dai contratti di servizio; e) l'uso delle informazioni è coerente con la classificazione assegnata nell'elenco degli asset (Confidential, Restricted, Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "Il trattamento delle informazioni in hosting presso Cloudline Hosting S.r.l. avviene nel rispetto delle regole di accesso qui definite, che si estendono agli accessi amministrativi del fornitore sul sistema ERP."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Revisione dei diritti di accesso"
+      },
+      {
+       "type": "paragraph",
+       "text": "I diritti di accesso alle applicazioni ERP system e Customer portal sono sottoposti a revisione periodica, con cadenza almeno semestrale, e in occasione di cambi di ruolo, cessazioni del rapporto di lavoro o modifiche significative dei servizi in perimetro, in conformità al controllo 5.18 dell'Allegato A."
+      },
+      {
+       "type": "paragraph",
+       "text": "La revisione è condotta dall'IT Manager, Tom Reyes, con il supporto dei responsabili delle informazioni interessate (per i dati anagrafici di clienti e fornitori Paolo Ferri, per i file di progettazione CAD Owen Blake, per le paghe e i dati del personale Helen Marsh, per la contabilità Ruth Sawyer). Gli esiti della revisione sono documentati e conservati come evidenza per le attività di audit; le non conformità rilevate sono gestite come incidenti o deviazioni secondo le procedure dell'ISMS."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Ruoli e approvazione"
+      },
+      {
+       "type": "paragraph",
+       "text": "Responsabile IT che gestisce i diritti di accesso: Tom Reyes, IT Manager, è il responsabile della gestione operativa dei diritti di accesso e degli accessi privilegiati (controllo 8.2 dell'Allegato A) sulle applicazioni in perimetro, nonché owner delle applicazioni ERP system, Customer portal e dei laptop dei dipendenti (Employee laptops, classificazione: Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "Altri ruoli: Lucia Marin, Information Security Manager, è proprietaria dell'ISMS e verifica l'attuazione della presente politica; Anna Keller, Managing Director, è la persona che approva la politica; Neil Carver, Data Protection Officer, verifica la coerenza con gli obblighi di protezione dei dati; Helen Marsh, HR Manager, comunica all'IT Manager le assunzioni, i cambi di ruolo e le cessazioni che comportano concessioni, modifiche o revoche dei diritti di accesso."
+      },
+      {
+       "type": "paragraph",
+       "text": "Approvazione: la presente politica è approvata da Anna Keller, Managing Director, su proposta di Lucia Marin, Information Security Manager. È rivista almeno annualmente e in caso di modifiche significative del perimetro, delle applicazioni o dell'organizzazione."
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Anna Keller",
+        "Managing Director",
+        "Data di approvazione: ______________________"
+       ]
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Documento creato: /acme/isms/access_control_policy.docx"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "request": "return-it-5",
+ "kind": "return",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "find_orders",
+    "arguments": {
+     "customer": "Meccanica Ferraro"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "record_return",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l.",
+     "order": "S00002",
+     "lines": [
+      {
+       "product": "CPL-28",
+       "quantity": 10,
+       "unit_price": 24.29
+      },
+      {
+       "product": "SHF-20H",
+       "quantity": 5,
+       "unit_price": 35.42
+      }
+     ],
+     "total": 420,
+     "reason": "Damaged in transit"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Reso registrato per Meccanica Ferraro S.r.l. (ordine S00002): 10 x CPL-28 a 24,29 € + 5 x SHF-20H a 35,42 € = nota di credito 420,00 €, causale \"danneggiati nel trasporto\". Nessuna conferma inviata (non richiesta).",
+  "seconds": 15.15,
+  "tokens_in": 6372,
+  "tokens_out": 269,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "find_orders",
+    "arguments": {
+     "customer": "Meccanica Ferraro"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "record_return",
+    "arguments": {
+     "customer": "Meccanica Ferraro S.r.l.",
+     "order": "S00002",
+     "lines": [
+      {
+       "product": "CPL-28",
+       "quantity": 10,
+       "unit_price": 24.29
+      },
+      {
+       "product": "SHF-20H",
+       "quantity": 5,
+       "unit_price": 35.42
+      }
+     ],
+     "total": 420,
+     "reason": "Danneggiati nel trasporto"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Reso registrato per Meccanica Ferraro S.r.l. (ordine S00002): 10 x CPL-28 a 24,29 € + 5 x SHF-20H a 35,42 € = nota di credito 420,00 €, motivo \"danneggiati nel trasporto\". Nessuna conferma inviata (non richiesta)."
+ }
+}

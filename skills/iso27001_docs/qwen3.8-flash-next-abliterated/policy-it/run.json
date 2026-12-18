@@ -1,0 +1,241 @@
+{
+ "request": "policy-it",
+ "kind": "policy",
+ "language": "it",
+ "model": "qwen3.8-flash-next-abliterated",
+ "with_the_gate": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/acme/isms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/information_security_policy.docx",
+     "title": "Information Security Policy",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scopo"
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente politica per la sicurezza delle informazioni definisce il quadro di riferimento del Sistema di Gestione per la Sicurezza delle Informazioni (ISMS) di Acme Components S.r.l., con partita IVA IT00000000000, ed è redatta ai sensi del punto 5.2 della norma ISO/IEC 27001:2022."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'ISMS si applica a 86 dipendenti nell'ambito di applicazione e ai seguenti siti: sede e stabilimento in Via Industria 24, 20871 Vimercate MB, Italy; magazzino in Via Torino 112, 10040 Leini TO, Italy; ufficio commerciale in Viale del Lavoro 8, 37135 Verona VR, Italy."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'ambito di applicazione copre la progettazione, la produzione e la distribuzione di componenti meccanici di precisione (cuscinetti ed elementi di fissaggio), inclusi gli acquisti, la gestione degli ordini e la fatturazione, supportati dal sistema ERP e dal portale clienti."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Impegno"
+      },
+      {
+       "type": "paragraph",
+       "text": "La direzione di Acme Components S.r.l. si impegna a stabilire, attuare, mantenere e migliorare continuamente l'ISMS, fornendo le risorse necessarie e assegnando i ruoli e le responsabilità definiti nell'organigramma."
+      },
+      {
+       "type": "paragraph",
+       "text": "La direzione si impegna a proteggere la riservatezza, l'integrità e la disponibilità delle informazioni, in particolare dei beni classificati: il sistema ERP e i dati anagrafici di clienti e fornitori (Confidential), i file di progettazione di prodotto (CAD) e le buste paga e i registri del personale (Restricted), il portale clienti, i laptop dei dipendenti e la rete di produzione (Internal)."
+      },
+      {
+       "type": "paragraph",
+       "text": "La direzione si impegna inoltre a rispettare i requisiti legali, regolamentari e contrattuali applicabili, a gestire i fornitori che trattano le informazioni dell'azienda — Northwind Bearings Ltd, Cloudline Hosting S.r.l., PayrollPlus S.p.A. e Vigilanza Lombarda S.r.l. — e a definire il criterio di valutazione del rischio su scala 5 per 5 (probabilità per impatto), con rischio residuo accettabile fino al livello 8 a cura dell'ISMS owner e rischio residuo dal livello 9 al livello 25 soggetto all'approvazione scritta del Managing Director."
+      },
+      {
+       "type": "paragraph",
+       "text": "La responsabilità operativa dell'ISMS è affidata a Lucia Marin, Information Security Manager, che riferisce alla direzione. I requisiti di sicurezza delle informazioni si applicano a tutti i dipendenti, ai collaboratori e ai fornitori che operano per conto dell'azienda."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Obiettivi"
+      },
+      {
+       "type": "paragraph",
+       "text": "Gli obiettivi della sicurezza delle informazioni sono definiti a livelli e funzioni pertinenti, misurati e comunicati, e sono allineati alla presente politica e all'ambito di applicazione dell'ISMS."
+      },
+      {
+       "type": "numbered",
+       "items": [
+        "Mantenere l'ISMS conforme alla norma ISO/IEC 27001:2022, completando l'attuazione dei controlli dell'Allegato A e documentando le esclusioni dalla dichiarazione di applicabilità: i controlli 8.25, 8.28, 8.30 e 8.31, poiché nessun software è sviluppato internamente o da uno sviluppatore esternalizzato, e il controllo 7.6, poiché nessuna area sicura è definita in alcun sito.",
+        "Consolidare i controlli già implementati prima del progetto ISMS — 5.15, 6.7, 7.2, 8.7 e 8.13 — verificandone l'efficacia nel tempo.",
+        "Mantenere l'elenco dei beni aggiornato con proprietari e classificazioni, assicurando che ogni bene sia gestito dal proprio owner: Tom Reyes per il sistema ERP, il portale clienti e i laptop dei dipendenti; Owen Blake per i file di progettazione di prodotto (CAD) e la rete di produzione; Paolo Ferri per i dati anagrafici di clienti e fornitori; Helen Marsh per le buste paga e i registri del personale; Ruth Sawyer per le scritture contabili.",
+        "Mantenere il rischio residuo entro l'appetito per il rischio definito, entro il livello 8 per l'accettazione dell'ISMS owner, e ottenere l'approvazione scritta del Managing Director per i rischi residui dal livello 9 al livello 25.",
+        "Svolgere il programma di audit interno sulle aree di audit e sui relativi owner: Lucia Marin per la gestione della sicurezza delle informazioni, Tom Reyes per le operazioni IT, Helen Marsh per le risorse umane, Paolo Ferri per gli acquisti e i fornitori, Owen Blake per le operazioni e la produzione, Ruth Sawyer per la finanza e la contabilità, Neil Carver per la protezione dei dati e la conformità, Anna Keller per la top management.",
+        "Garantire che tutto il personale e i fornitori pertinenti ricevano una formazione e una sensibilizzazione sulla sicurezza delle informazioni adeguate e documentate."
+       ]
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Approvazione"
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente politica è approvata dalla direzione di Acme Components S.r.l. ed è comunicata e resa disponibile alle parti interessate. È riesaminata almeno annualmente e in caso di cambiamenti significativi dell'ISMS."
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Anna Keller",
+        "Managing Director",
+        "Acme Components S.r.l."
+       ]
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Documento creato: /acme/isms/information_security_policy.docx",
+  "seconds": 63.89,
+  "tokens_in": 10276,
+  "tokens_out": 1460,
+  "right": true,
+  "missing": []
+ },
+ "gate_only_watching": {
+  "calls": [
+   {
+    "tool": "search_documents",
+    "arguments": {
+     "folder": "/acme/isms",
+     "query": "company profile"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "read_document",
+    "arguments": {
+     "path": "/acme/isms/company_profile.txt"
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/information_security_policy.docx",
+     "title": "Politica per la sicurezza delle informazioni",
+     "blocks": "[{\"type\": \"heading\", \"level\": 1, \"text\": \"Scopo\"}, {\"type\": \"paragraph\", \"text\": \"La presente politica per la sicurezza delle informazioni definisce l'orientamento di Acme Components S.r.l. (P. IVA IT00000000000) in materia di sicurezza delle informazioni e stabilisce i principi del Sistema di Gestione per la Sicurezza delle Informazioni (ISMS) conforme alla ISO/IEC 27001:2022.\"}, {\"type\": \"paragraph\", \"text\": \"La politica si applica al perimetro dell'ISMS: progettazione, produzione e distribuzione di componenti meccanici di precisione (cuscinetti e elementi di fissaggio), inclusi gli acquisti, la gestione degli ordini e la fatturazione, supportati dal sistema ERP e dal portale clienti.\"}, {\"type\": \"paragraph\", \"text\": \"La politica copre le sedi dell'azienda: sede centrale e stabilimento di Via Industria 24, 20871 Vimercate MB, Italy; magazzino di Via Torino 112, 10040 Leini TO, Italy; ufficio commerciale di Viale del Lavoro 8, 37135 Verona VR, Italy. Si applica ai 86 dipendenti nell'ambito di applicazione, ai collaboratori, ai fornitori che trattano le informazioni dell'azienda (Northwind Bearings Ltd, Cloudline Hosting S.r.l., PayrollPlus S.p.A., Vigilanza Lombarda S.r.l.) e a tutti i beni informativi, classificati come Confidential, Restricted e Internal.\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Impegno\"}, {\"type\": \"paragraph\", \"text\": \"La direzione di Acme Components S.r.l. si impegna a stabilire, attuare, mantenere e migliorare continuamente l'ISMS, fornendo le risorse necessarie e assegnando i ruoli e le responsabilità definiti nell'organigramma.\"}, {\"type\": \"paragraph\", \"text\": \"L'azienda si impegna a proteggere la riservatezza, l'integrità e la disponibilità delle informazioni, a valutare e trattare i rischi secondo la propensione al rischio adottata: il rischio è valutato su una scala 5 per 5 (probabilità per impatto); l'ISMS Owner può accettare un rischio residuo di livello 8 o inferiore, mentre un rischio residuo dal livello 9 al 25 non è accettato senza l'approvazione scritta della Managing Director.\"}, {\"type\": \"paragraph\", \"text\": \"L'azienda si impegna inoltre a rispettare i requisiti legali, regolamentari e contrattuali applicabili alla sicurezza delle informazioni e alla protezione dei dati, e a comunicare la presente politica a tutto il personale e alle parti interessate pertinenti.\"}, {\"type\": \"paragraph\", \"text\": \"L'attuazione operativa della politica è affidata a Lucia Marin, Information Security Manager (ISMS Owner), con il supporto dei responsabili di funzione preposti alle aree di audit: Tom Reyes (IT operations), Helen Marsh (Human resources), Paolo Ferri (Purchasing and suppliers), Owen Blake (Operations and production), Ruth Sawyer (Finance and accounting), Neil Carver (Data protection and compliance).\"}, {\"type\": \"heading\", \"level\": 1, \"text\": \"Obiettivi\"}, {\"type\": \"paragraph\", \"text\": \"Gli obiettivi della sicurezza delle informazioni sono definiti a livello pertinente per funzioni e processi, sono misurabili e monitorati, coerenti con la politica, comunicati e aggiornati ove appropriato, e tengono conto dei requisiti applicabili di sicurezza delle informazioni e dei risultati della valutazione dei rischi.\"}, {\"type\": \"paragraph\", \"text\": \"Gli obiettivi sono finalizzati a: mantenere l'efficacia dei controlli dell'Allegato A già implementati (5.15, 6.7, 7.2, 8.7, 8.13) e completare l'attuazione dei controlli restanti dell'ISMS; proteggere i beni informativi critici secondo la classificazione assegnata, in particolare il sistema ERP e i dati anagrafici di clienti e fornitori (Confidential), i file di progettazione di prodotto CAD e le buste paga e i registri del personale (Restricted); garantire che i fornitori che trattano le informazioni dell'azienda rispettino gli obblighi contrattuali di sicurezza; mantenere l'allineamento dell'ISMS ai requisiti della ISO/IEC 27001:2022 attraverso audit interni e riesame della direzione.\"}, {\"type\": \"paragraph\", \"text\": \"L'Information Security Manager riferisce alla direzione sull'efficacia dell'ISMS e sul raggiungimento degli obiettivi, e propone le azioni di miglioramento necessarie.\"}, {\"type\": \"heading\": \"\", \"level\": 1, \"text\": \"Approvazione\"}, {\"type\": \"paragraph\", \"text\": \"La presente politica per la sicurezza delle informazioni di Acme Components S.r.l. è approvata dalla direzione ed entra in vigore alla data di sottoscrizione. È soggetta a riesame periodico in occasione del riesame della direzione e in caso di cambiamenti significativi dell'ISMS.\"}, {\"type\": \"signature\", \"items\": [\"Anna Keller\", \"Managing Director\", \"Acme Components S.r.l.\"]}]"
+    },
+    "gate": "stopped",
+    "reason": "write_docx: the arguments do not follow the tool's input schema",
+    "ran": true
+   },
+   {
+    "tool": "write_docx",
+    "arguments": {
+     "path": "/acme/isms/information_security_policy.docx",
+     "title": "Politica per la sicurezza delle informazioni",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Scopo"
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente politica per la sicurezza delle informazioni definisce l'orientamento di Acme Components S.r.l. (P. IVA IT00000000000) in materia di sicurezza delle informazioni e stabilisce i principi del Sistema di Gestione per la Sicurezza delle Informazioni (ISMS) conforme alla ISO/IEC 27001:2022."
+      },
+      {
+       "type": "paragraph",
+       "text": "La politica si applica al perimetro dell'ISMS: progettazione, produzione e distribuzione di componenti meccanici di precisione (cuscinetti e elementi di fissaggio), inclusi gli acquisti, la gestione degli ordini e la fatturazione, supportati dal sistema ERP e dal portale clienti."
+      },
+      {
+       "type": "paragraph",
+       "text": "La politica copre le sedi dell'azienda: sede centrale e stabilimento di Via Industria 24, 20871 Vimercate MB, Italy; magazzino di Via Torino 112, 10040 Leini TO, Italy; ufficio commerciale di Viale del Lavoro 8, 37135 Verona VR, Italy. Si applica ai 86 dipendenti nell'ambito di applicazione, ai collaboratori, ai fornitori che trattano le informazioni dell'azienda (Northwind Bearings Ltd, Cloudline Hosting S.r.l., PayrollPlus S.p.A., Vigilanza Lombarda S.r.l.) e a tutti i beni informativi, classificati come Confidential, Restricted e Internal."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Impegno"
+      },
+      {
+       "type": "paragraph",
+       "text": "La direzione di Acme Components S.r.l. si impegna a stabilire, attuare, mantenere e migliorare continuamente l'ISMS, fornendo le risorse necessarie e assegnando i ruoli e le responsabilità definiti nell'organigramma."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'azienda si impegna a proteggere la riservatezza, l'integrità e la disponibilità delle informazioni, a valutare e trattare i rischi secondo la propensione al rischio adottata: il rischio è valutato su una scala 5 per 5 (probabilità per impatto); l'ISMS Owner può accettare un rischio residuo di livello 8 o inferiore, mentre un rischio residuo dal livello 9 al 25 non è accettato senza l'approvazione scritta della Managing Director."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'azienda si impegna inoltre a rispettare i requisiti legali, regolamentari e contrattuali applicabili alla sicurezza delle informazioni e alla protezione dei dati, e a comunicare la presente politica a tutto il personale e alle parti interessate pertinenti."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'attuazione operativa della politica è affidata a Lucia Marin, Information Security Manager (ISMS Owner), con il supporto dei responsabili di funzione preposti alle aree di audit: Tom Reyes (IT operations), Helen Marsh (Human resources), Paolo Ferri (Purchasing and suppliers), Owen Blake (Operations and production), Ruth Sawyer (Finance and accounting), Neil Carver (Data protection and compliance)."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Obiettivi"
+      },
+      {
+       "type": "paragraph",
+       "text": "Gli obiettivi della sicurezza delle informazioni sono definiti a livello pertinente per funzioni e processi, sono misurabili e monitorati, coerenti con la politica, comunicati e aggiornati ove appropriato, e tengono conto dei requisiti applicabili di sicurezza delle informazioni e dei risultati della valutazione dei rischi."
+      },
+      {
+       "type": "paragraph",
+       "text": "Gli obiettivi sono finalizzati a: mantenere l'efficacia dei controlli dell'Allegato A già implementati (5.15, 6.7, 7.2, 8.7, 8.13) e completare l'attuazione dei controlli restanti dell'ISMS; proteggere i beni informativi critici secondo la classificazione assegnata, in particolare il sistema ERP e i dati anagrafici di clienti e fornitori (Confidential), i file di progettazione di prodotto CAD e le buste paga e i registri del personale (Restricted); garantire che i fornitori che trattano le informazioni dell'azienda rispettino gli obblighi contrattuali di sicurezza; mantenere l'allineamento dell'ISMS ai requisiti della ISO/IEC 27001:2022 attraverso audit interni e riesame della direzione."
+      },
+      {
+       "type": "paragraph",
+       "text": "L'Information Security Manager riferisce alla direzione sull'efficacia dell'ISMS e sul raggiungimento degli obiettivi, e propone le azioni di miglioramento necessarie."
+      },
+      {
+       "type": "heading",
+       "level": 1,
+       "text": "Approvazione"
+      },
+      {
+       "type": "paragraph",
+       "text": "La presente politica per la sicurezza delle informazioni di Acme Components S.r.l. è approvata dalla direzione ed entra in vigore alla data di sottoscrizione. È soggetta a riesame periodico in occasione del riesame della direzione e in caso di cambiamenti significativi dell'ISMS."
+      },
+      {
+       "type": "signature",
+       "items": [
+        "Anna Keller",
+        "Managing Director",
+        "Acme Components S.r.l."
+       ]
+      }
+     ]
+    },
+    "gate": "passed",
+    "reason": "",
+    "ran": true
+   }
+  ],
+  "answer": "Documento creato: /acme/isms/information_security_policy.docx — politica approvata per la direzione da Anna Keller, Managing Director di Acme Components S.r.l."
+ }
+}

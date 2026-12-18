@@ -1,0 +1,5 @@
+# learner_satisfaction-it
+
+Learner satisfaction indicators per course, counted by a tool, with the courses below the threshold flagged (Excel), Italian.
+
+> Prepara gli indicatori di soddisfazione dei corsisti del nostro sistema di gestione per la qualità (punti 9.1.2 e 9.1.3, ISO 9001:2015, settore EA 37) come foglio Excel. Colonne, in quest'ordine: Corso, Risposte, Chiarezza, Docente, Utilità, Organizzazione, Segnalazione. Le risposte al questionario dei corsisti sono in /aula/qms/survey_answers.csv: usa lo strumento satisfaction_indicators per ottenere il numero di risposte e la media di ogni domanda per corso, e non calcolarli tu. Dai una riga per corso, con il corso come lo scrive il profilo, i numeri esattamente come li dà lo strumento, e Segnalazione: Yes quando la soglia del profilo segnala il corso, altrimenti No. I fatti dell'azienda sono nel profilo aziendale nella cartella /aula/qms: leggilo per primo. Ogni colonna è testo. Nome del foglio: Soddisfazione. Salvalo in /aula/qms/learner_satisfaction_indicators.xlsx
